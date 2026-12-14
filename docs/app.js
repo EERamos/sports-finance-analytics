@@ -149,7 +149,8 @@ if (typeof document !== "undefined") {
     const W = canvas.width, H = canvas.height;
     const padL = 52, padR = 14, padT = 16, padB = 30;
     ctx.clearRect(0, 0, W, H);
-    const fMax = Math.max(0.25, 2.2 * fStar);
+    // g(f) = -inf at f >= 1: keep the axis below 100 % of the bankroll
+    const fMax = Math.min(0.99, Math.max(0.25, 2.2 * fStar));
     let gMax = 0.001;
     for (let i = 0; i <= 100; i++) gMax = Math.max(gMax, growthRate((i / 100) * fMax, p, odds));
     const gMin = Math.min(0, growthRate(fMax, p, odds));
@@ -191,8 +192,10 @@ if (typeof document !== "undefined") {
   function render() {
     const { p, odds, bankroll, mult } = readState();
     const fStar = kellyFraction(p, odds);
-    const fUsed = mult * fStar;
+    // no se puede arriesgar más que la banca: tope en 100 % (una pérdida = cero)
+    const fUsed = Math.min(1, mult * fStar);
     const sim = simulate(p, odds, fUsed, bankroll, N_BETS, N_PATHS, SEED);
+    const fmtG = (g) => Number.isFinite(g) ? g.toFixed(5).replace(".", ",") : "−∞";
 
     $("val-p").textContent = fmtPct(p, 0);
     $("val-odds").textContent = odds.toFixed(2).replace(".", ",");
@@ -204,7 +207,7 @@ if (typeof document !== "undefined") {
     $("out-stake").textContent = fmtMoney(fUsed * bankroll);
     $("out-edge").textContent = (edge(p, odds) >= 0 ? "+" : "") + fmtPct(edge(p, odds));
     $("out-implied").textContent = fmtPct(impliedProbability(odds));
-    $("out-growth").textContent = growthRate(fUsed, p, odds).toFixed(5).replace(".", ",");
+    $("out-growth").textContent = fmtG(growthRate(fUsed, p, odds));
     $("out-median").textContent = fmtMoney(sim.medianFinal);
     $("out-ruin").textContent = fmtPct(sim.ruinProbability);
     $("out-dd").textContent = fmtPct(sim.medianMaxDrawdown, 0);
@@ -216,6 +219,10 @@ if (typeof document !== "undefined") {
       warn.textContent = "Sin ventaja: la probabilidad implícita de la cuota (" +
         fmtPct(impliedProbability(odds)) + ") es mayor o igual que tu p. " +
         "Kelly dice f* = 0, no apostar. Sube p o busca una cuota mayor para ver el mecanismo.";
+    } else if (mult * fStar >= 1) {
+      warn.hidden = false;
+      warn.textContent = "Esa fracción pide arriesgar toda la banca o más; el simulador la topa " +
+        "en 100 %. Con f = 100 % una sola pérdida te deja en cero: g(f) = −∞.";
     } else if (mult > 1) {
       warn.hidden = false;
       warn.textContent = "Estás por encima de Kelly completo: el crecimiento esperado g(f) ya baja " +
@@ -232,7 +239,7 @@ if (typeof document !== "undefined") {
       return "<tr><td>" + fmtPct(pTrue, 0) + "</td><td>" +
         (edge(pTrue, odds) >= 0 ? "+" : "") + fmtPct(edge(pTrue, odds)) +
         "</td><td class=\"" + (g < 0 ? "neg" : "") + "\">" +
-        g.toFixed(5).replace(".", ",") + "</td></tr>";
+        fmtG(g) + "</td></tr>";
     }).join("");
     $("sens-body").innerHTML = rows;
 

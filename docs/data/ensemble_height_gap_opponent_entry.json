@@ -1,0 +1,507 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "winner_ht/loser_ht (cm, plausible 150-220) y winner_entry/loser_entry del rival (no favorito) reales de la fuente, sin proxy; brecha de altura firmada del favorito",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19695,
+ "signed": [
+  {
+   "label": "favorito 7+ cm más alto rival directo",
+   "height_cat": "alto7",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 1889,
+   "brier": 0.201106,
+   "fav_win_rate": 0.6924,
+   "mean_p_fav": 0.6491,
+   "gap": 0.0433
+  },
+  {
+   "label": "favorito 7+ cm más alto rival Q",
+   "height_cat": "alto7",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 358,
+   "brier": 0.213689,
+   "fav_win_rate": 0.662,
+   "mean_p_fav": 0.6727,
+   "gap": -0.0107
+  },
+  {
+   "label": "favorito 7+ cm más alto rival WC",
+   "height_cat": "alto7",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 145,
+   "brier": 0.19958,
+   "fav_win_rate": 0.6897,
+   "mean_p_fav": 0.6772,
+   "gap": 0.0125
+  },
+  {
+   "label": "favorito 7+ cm más alto rival LL",
+   "height_cat": "alto7",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 89,
+   "brier": 0.17478,
+   "fav_win_rate": 0.7753,
+   "mean_p_fav": 0.6828,
+   "gap": 0.0925
+  },
+  {
+   "label": "brecha menor de 7 cm rival directo",
+   "height_cat": "media",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 3093,
+   "brier": 0.217271,
+   "fav_win_rate": 0.6469,
+   "mean_p_fav": 0.6295,
+   "gap": 0.0174
+  },
+  {
+   "label": "brecha menor de 7 cm rival Q",
+   "height_cat": "media",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 596,
+   "brier": 0.214305,
+   "fav_win_rate": 0.6426,
+   "mean_p_fav": 0.6529,
+   "gap": -0.0103
+  },
+  {
+   "label": "brecha menor de 7 cm rival WC",
+   "height_cat": "media",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 257,
+   "brier": 0.206146,
+   "fav_win_rate": 0.6732,
+   "mean_p_fav": 0.6576,
+   "gap": 0.0156
+  },
+  {
+   "label": "brecha menor de 7 cm rival LL",
+   "height_cat": "media",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 141,
+   "brier": 0.221297,
+   "fav_win_rate": 0.6738,
+   "mean_p_fav": 0.6549,
+   "gap": 0.0189
+  },
+  {
+   "label": "favorito 7+ cm más bajo rival directo",
+   "height_cat": "bajo7",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 1341,
+   "brier": 0.223413,
+   "fav_win_rate": 0.6152,
+   "mean_p_fav": 0.6235,
+   "gap": -0.0083
+  },
+  {
+   "label": "favorito 7+ cm más bajo rival Q",
+   "height_cat": "bajo7",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 220,
+   "brier": 0.230668,
+   "fav_win_rate": 0.5909,
+   "mean_p_fav": 0.644,
+   "gap": -0.0531
+  },
+  {
+   "label": "favorito 7+ cm más bajo rival WC",
+   "height_cat": "bajo7",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 95,
+   "brier": 0.246438,
+   "fav_win_rate": 0.5789,
+   "mean_p_fav": 0.6245,
+   "gap": -0.0456
+  },
+  {
+   "label": "favorito 7+ cm más bajo rival LL",
+   "height_cat": "bajo7",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 43,
+   "brier": 0.219483,
+   "fav_win_rate": 0.6744,
+   "mean_p_fav": 0.6276,
+   "gap": 0.0468
+  },
+  {
+   "label": "favorito 7+ cm más alto rival directo",
+   "height_cat": "alto7",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 2576,
+   "brier": 0.203339,
+   "fav_win_rate": 0.6844,
+   "mean_p_fav": 0.6538,
+   "gap": 0.0306
+  },
+  {
+   "label": "favorito 7+ cm más alto rival Q",
+   "height_cat": "alto7",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 505,
+   "brier": 0.207401,
+   "fav_win_rate": 0.6812,
+   "mean_p_fav": 0.6827,
+   "gap": -0.0015
+  },
+  {
+   "label": "favorito 7+ cm más alto rival WC",
+   "height_cat": "alto7",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 221,
+   "brier": 0.210555,
+   "fav_win_rate": 0.6516,
+   "mean_p_fav": 0.6889,
+   "gap": -0.0373
+  },
+  {
+   "label": "favorito 7+ cm más alto rival LL",
+   "height_cat": "alto7",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 118,
+   "brier": 0.222276,
+   "fav_win_rate": 0.661,
+   "mean_p_fav": 0.6839,
+   "gap": -0.0229
+  },
+  {
+   "label": "brecha menor de 7 cm rival directo",
+   "height_cat": "media",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 4361,
+   "brier": 0.215778,
+   "fav_win_rate": 0.6391,
+   "mean_p_fav": 0.6353,
+   "gap": 0.0038
+  },
+  {
+   "label": "brecha menor de 7 cm rival Q",
+   "height_cat": "media",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 757,
+   "brier": 0.224511,
+   "fav_win_rate": 0.6248,
+   "mean_p_fav": 0.6636,
+   "gap": -0.0388
+  },
+  {
+   "label": "brecha menor de 7 cm rival WC",
+   "height_cat": "media",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 396,
+   "brier": 0.209744,
+   "fav_win_rate": 0.6818,
+   "mean_p_fav": 0.6431,
+   "gap": 0.0387
+  },
+  {
+   "label": "brecha menor de 7 cm rival LL",
+   "height_cat": "media",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 208,
+   "brier": 0.211233,
+   "fav_win_rate": 0.6875,
+   "mean_p_fav": 0.6592,
+   "gap": 0.0283
+  },
+  {
+   "label": "favorito 7+ cm más bajo rival directo",
+   "height_cat": "bajo7",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 1473,
+   "brier": 0.220689,
+   "fav_win_rate": 0.6382,
+   "mean_p_fav": 0.6187,
+   "gap": 0.0195
+  },
+  {
+   "label": "favorito 7+ cm más bajo rival Q",
+   "height_cat": "bajo7",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 263,
+   "brier": 0.231158,
+   "fav_win_rate": 0.5779,
+   "mean_p_fav": 0.64,
+   "gap": -0.0621
+  },
+  {
+   "label": "favorito 7+ cm más bajo rival WC",
+   "height_cat": "bajo7",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 104,
+   "brier": 0.228616,
+   "fav_win_rate": 0.6058,
+   "mean_p_fav": 0.6045,
+   "gap": 0.0013
+  },
+  {
+   "label": "favorito 7+ cm más bajo rival LL",
+   "height_cat": "bajo7",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 66,
+   "brier": 0.221646,
+   "fav_win_rate": 0.6061,
+   "mean_p_fav": 0.6329,
+   "gap": -0.0268
+  }
+ ],
+ "excluded_other": {
+  "validación 2018-2021": 175,
+  "test 2022-2026": 205
+ },
+ "bins": [
+  {
+   "label": "favorito 7+ cm más alto rival directo",
+   "height_cat": "alto7",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 1889,
+   "brier": 0.201106,
+   "fav_win_rate": 0.6924,
+   "mean_p_fav": 0.6491,
+   "gap": 0.0433
+  },
+  {
+   "label": "favorito 7+ cm más alto rival Q",
+   "height_cat": "alto7",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 358,
+   "brier": 0.213689,
+   "fav_win_rate": 0.662,
+   "mean_p_fav": 0.6727,
+   "gap": -0.0107
+  },
+  {
+   "label": "favorito 7+ cm más alto rival WC",
+   "height_cat": "alto7",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 145,
+   "brier": 0.19958,
+   "fav_win_rate": 0.6897,
+   "mean_p_fav": 0.6772,
+   "gap": 0.0125
+  },
+  {
+   "label": "favorito 7+ cm más alto rival LL",
+   "height_cat": "alto7",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 89,
+   "brier": 0.17478,
+   "fav_win_rate": 0.7753,
+   "mean_p_fav": 0.6828,
+   "gap": 0.0925
+  },
+  {
+   "label": "favorito 7+ cm más alto rival directo",
+   "height_cat": "alto7",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 2576,
+   "brier": 0.203339,
+   "fav_win_rate": 0.6844,
+   "mean_p_fav": 0.6538,
+   "gap": 0.0306
+  },
+  {
+   "label": "favorito 7+ cm más alto rival Q",
+   "height_cat": "alto7",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 505,
+   "brier": 0.207401,
+   "fav_win_rate": 0.6812,
+   "mean_p_fav": 0.6827,
+   "gap": -0.0015
+  },
+  {
+   "label": "favorito 7+ cm más alto rival WC",
+   "height_cat": "alto7",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 221,
+   "brier": 0.210555,
+   "fav_win_rate": 0.6516,
+   "mean_p_fav": 0.6889,
+   "gap": -0.0373
+  },
+  {
+   "label": "favorito 7+ cm más alto rival LL",
+   "height_cat": "alto7",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 118,
+   "brier": 0.222276,
+   "fav_win_rate": 0.661,
+   "mean_p_fav": 0.6839,
+   "gap": -0.0229
+  }
+ ],
+ "headline": [
+  {
+   "label": "favorito 7+ cm más alto rival directo",
+   "height_cat": "alto7",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 2576,
+   "brier": 0.203339,
+   "fav_win_rate": 0.6844,
+   "mean_p_fav": 0.6538,
+   "gap": 0.0306
+  },
+  {
+   "label": "favorito 7+ cm más alto rival Q",
+   "height_cat": "alto7",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 505,
+   "brier": 0.207401,
+   "fav_win_rate": 0.6812,
+   "mean_p_fav": 0.6827,
+   "gap": -0.0015
+  },
+  {
+   "label": "favorito 7+ cm más alto rival WC",
+   "height_cat": "alto7",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 221,
+   "brier": 0.210555,
+   "fav_win_rate": 0.6516,
+   "mean_p_fav": 0.6889,
+   "gap": -0.0373
+  },
+  {
+   "label": "favorito 7+ cm más alto rival LL",
+   "height_cat": "alto7",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 118,
+   "brier": 0.222276,
+   "fav_win_rate": 0.661,
+   "mean_p_fav": 0.6839,
+   "gap": -0.0229
+  },
+  {
+   "label": "brecha menor de 7 cm rival directo",
+   "height_cat": "media",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 4361,
+   "brier": 0.215778,
+   "fav_win_rate": 0.6391,
+   "mean_p_fav": 0.6353,
+   "gap": 0.0038
+  },
+  {
+   "label": "brecha menor de 7 cm rival Q",
+   "height_cat": "media",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 757,
+   "brier": 0.224511,
+   "fav_win_rate": 0.6248,
+   "mean_p_fav": 0.6636,
+   "gap": -0.0388
+  },
+  {
+   "label": "brecha menor de 7 cm rival WC",
+   "height_cat": "media",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 396,
+   "brier": 0.209744,
+   "fav_win_rate": 0.6818,
+   "mean_p_fav": 0.6431,
+   "gap": 0.0387
+  },
+  {
+   "label": "brecha menor de 7 cm rival LL",
+   "height_cat": "media",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 208,
+   "brier": 0.211233,
+   "fav_win_rate": 0.6875,
+   "mean_p_fav": 0.6592,
+   "gap": 0.0283
+  },
+  {
+   "label": "favorito 7+ cm más bajo rival directo",
+   "height_cat": "bajo7",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 1473,
+   "brier": 0.220689,
+   "fav_win_rate": 0.6382,
+   "mean_p_fav": 0.6187,
+   "gap": 0.0195
+  },
+  {
+   "label": "favorito 7+ cm más bajo rival Q",
+   "height_cat": "bajo7",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 263,
+   "brier": 0.231158,
+   "fav_win_rate": 0.5779,
+   "mean_p_fav": 0.64,
+   "gap": -0.0621
+  },
+  {
+   "label": "favorito 7+ cm más bajo rival WC",
+   "height_cat": "bajo7",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 104,
+   "brier": 0.228616,
+   "fav_win_rate": 0.6058,
+   "mean_p_fav": 0.6045,
+   "gap": 0.0013
+  },
+  {
+   "label": "favorito 7+ cm más bajo rival LL",
+   "height_cat": "bajo7",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 66,
+   "brier": 0.221646,
+   "fav_win_rate": 0.6061,
+   "mean_p_fav": 0.6329,
+   "gap": -0.0268
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "source": "nflverse open data (play-by-play nflfastR) vía repo hermano sports-analytics, temporada regular 2021-2025, sede no neutral; CC-BY 4.0 (salvo FTN, no usado aquí)",
+ "note": "Empate = media victoria. Equivalencia Elo descriptiva entre iguales; no causal (sin control de calendario, descanso ni viaje).",
+ "nfl_home": {
+  "seasons": "2021-2025",
+  "games": 1333,
+  "home_wins": 717,
+  "away_wins": 612,
+  "ties": 4,
+  "neutral_excluded": 26,
+  "p_home": 0.5394,
+  "elo_equivalent": 27.4,
+  "mean_margin": 2.06,
+  "se_pp": 1.37
+ }
+}

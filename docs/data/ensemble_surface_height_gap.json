@@ -1,0 +1,382 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "surface y winner_ht/loser_ht reales de la fuente (cm, plausible 150-220); sin proxy",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19695,
+ "signed": [
+  {
+   "label": "dura favorito 7+ cm más alto",
+   "surface": "Hard",
+   "height_cat": "alto7",
+   "period": "validación 2018-2021",
+   "n": 1640,
+   "brier": 0.197627,
+   "fav_win_rate": 0.7018,
+   "mean_p_fav": 0.6603,
+   "gap": 0.0415
+  },
+  {
+   "label": "dura brecha menor de 7 cm",
+   "surface": "Hard",
+   "height_cat": "media",
+   "period": "validación 2018-2021",
+   "n": 2440,
+   "brier": 0.217255,
+   "fav_win_rate": 0.6426,
+   "mean_p_fav": 0.6412,
+   "gap": 0.0014
+  },
+  {
+   "label": "dura favorito 7+ cm más bajo",
+   "surface": "Hard",
+   "height_cat": "bajo7",
+   "period": "validación 2018-2021",
+   "n": 1071,
+   "brier": 0.223949,
+   "fav_win_rate": 0.6228,
+   "mean_p_fav": 0.6268,
+   "gap": -0.004
+  },
+  {
+   "label": "arcilla favorito 7+ cm más alto",
+   "surface": "Clay",
+   "height_cat": "alto7",
+   "period": "validación 2018-2021",
+   "n": 634,
+   "brier": 0.216129,
+   "fav_win_rate": 0.6467,
+   "mean_p_fav": 0.6421,
+   "gap": 0.0046
+  },
+  {
+   "label": "arcilla brecha menor de 7 cm",
+   "surface": "Clay",
+   "height_cat": "media",
+   "period": "validación 2018-2021",
+   "n": 1320,
+   "brier": 0.216723,
+   "fav_win_rate": 0.6515,
+   "mean_p_fav": 0.6273,
+   "gap": 0.0242
+  },
+  {
+   "label": "arcilla favorito 7+ cm más bajo",
+   "surface": "Clay",
+   "height_cat": "bajo7",
+   "period": "validación 2018-2021",
+   "n": 482,
+   "brier": 0.225525,
+   "fav_win_rate": 0.6017,
+   "mean_p_fav": 0.6265,
+   "gap": -0.0248
+  },
+  {
+   "label": "hierba favorito 7+ cm más alto",
+   "surface": "Grass",
+   "height_cat": "alto7",
+   "period": "validación 2018-2021",
+   "n": 269,
+   "brier": 0.199156,
+   "fav_win_rate": 0.7138,
+   "mean_p_fav": 0.6523,
+   "gap": 0.0615
+  },
+  {
+   "label": "hierba brecha menor de 7 cm",
+   "surface": "Grass",
+   "height_cat": "media",
+   "period": "validación 2018-2021",
+   "n": 406,
+   "brier": 0.208457,
+   "fav_win_rate": 0.6773,
+   "mean_p_fav": 0.6294,
+   "gap": 0.0479
+  },
+  {
+   "label": "hierba favorito 7+ cm más bajo",
+   "surface": "Grass",
+   "height_cat": "bajo7",
+   "period": "validación 2018-2021",
+   "n": 180,
+   "brier": 0.238332,
+   "fav_win_rate": 0.5611,
+   "mean_p_fav": 0.621,
+   "gap": -0.0599
+  },
+  {
+   "label": "dura favorito 7+ cm más alto",
+   "surface": "Hard",
+   "height_cat": "alto7",
+   "period": "test 2022-2026",
+   "n": 2088,
+   "brier": 0.204308,
+   "fav_win_rate": 0.6863,
+   "mean_p_fav": 0.6663,
+   "gap": 0.02
+  },
+  {
+   "label": "dura brecha menor de 7 cm",
+   "surface": "Hard",
+   "height_cat": "media",
+   "period": "test 2022-2026",
+   "n": 3454,
+   "brier": 0.214079,
+   "fav_win_rate": 0.6465,
+   "mean_p_fav": 0.6441,
+   "gap": 0.0024
+  },
+  {
+   "label": "dura favorito 7+ cm más bajo",
+   "surface": "Hard",
+   "height_cat": "bajo7",
+   "period": "test 2022-2026",
+   "n": 1093,
+   "brier": 0.225211,
+   "fav_win_rate": 0.624,
+   "mean_p_fav": 0.6267,
+   "gap": -0.0027
+  },
+  {
+   "label": "arcilla favorito 7+ cm más alto",
+   "surface": "Clay",
+   "height_cat": "alto7",
+   "period": "test 2022-2026",
+   "n": 1024,
+   "brier": 0.209378,
+   "fav_win_rate": 0.6543,
+   "mean_p_fav": 0.655,
+   "gap": -0.0007
+  },
+  {
+   "label": "arcilla brecha menor de 7 cm",
+   "surface": "Clay",
+   "height_cat": "media",
+   "period": "test 2022-2026",
+   "n": 1827,
+   "brier": 0.223951,
+   "fav_win_rate": 0.6218,
+   "mean_p_fav": 0.6342,
+   "gap": -0.0124
+  },
+  {
+   "label": "arcilla favorito 7+ cm más bajo",
+   "surface": "Clay",
+   "height_cat": "bajo7",
+   "period": "test 2022-2026",
+   "n": 654,
+   "brier": 0.213634,
+   "fav_win_rate": 0.6575,
+   "mean_p_fav": 0.6168,
+   "gap": 0.0407
+  },
+  {
+   "label": "hierba favorito 7+ cm más alto",
+   "surface": "Grass",
+   "height_cat": "alto7",
+   "period": "test 2022-2026",
+   "n": 358,
+   "brier": 0.196953,
+   "fav_win_rate": 0.7263,
+   "mean_p_fav": 0.6479,
+   "gap": 0.0784
+  },
+  {
+   "label": "hierba brecha menor de 7 cm",
+   "surface": "Grass",
+   "height_cat": "media",
+   "period": "test 2022-2026",
+   "n": 553,
+   "brier": 0.205782,
+   "fav_win_rate": 0.6835,
+   "mean_p_fav": 0.6359,
+   "gap": 0.0476
+  },
+  {
+   "label": "hierba favorito 7+ cm más bajo",
+   "surface": "Grass",
+   "height_cat": "bajo7",
+   "period": "test 2022-2026",
+   "n": 202,
+   "brier": 0.238244,
+   "fav_win_rate": 0.5594,
+   "mean_p_fav": 0.6068,
+   "gap": -0.0474
+  }
+ ],
+ "bins": [
+  {
+   "label": "dura favorito 7+ cm más alto",
+   "surface": "Hard",
+   "height_cat": "alto7",
+   "period": "validación 2018-2021",
+   "n": 1640,
+   "brier": 0.197627,
+   "fav_win_rate": 0.7018,
+   "mean_p_fav": 0.6603,
+   "gap": 0.0415
+  },
+  {
+   "label": "arcilla favorito 7+ cm más alto",
+   "surface": "Clay",
+   "height_cat": "alto7",
+   "period": "validación 2018-2021",
+   "n": 634,
+   "brier": 0.216129,
+   "fav_win_rate": 0.6467,
+   "mean_p_fav": 0.6421,
+   "gap": 0.0046
+  },
+  {
+   "label": "hierba favorito 7+ cm más alto",
+   "surface": "Grass",
+   "height_cat": "alto7",
+   "period": "validación 2018-2021",
+   "n": 269,
+   "brier": 0.199156,
+   "fav_win_rate": 0.7138,
+   "mean_p_fav": 0.6523,
+   "gap": 0.0615
+  },
+  {
+   "label": "dura favorito 7+ cm más alto",
+   "surface": "Hard",
+   "height_cat": "alto7",
+   "period": "test 2022-2026",
+   "n": 2088,
+   "brier": 0.204308,
+   "fav_win_rate": 0.6863,
+   "mean_p_fav": 0.6663,
+   "gap": 0.02
+  },
+  {
+   "label": "arcilla favorito 7+ cm más alto",
+   "surface": "Clay",
+   "height_cat": "alto7",
+   "period": "test 2022-2026",
+   "n": 1024,
+   "brier": 0.209378,
+   "fav_win_rate": 0.6543,
+   "mean_p_fav": 0.655,
+   "gap": -0.0007
+  },
+  {
+   "label": "hierba favorito 7+ cm más alto",
+   "surface": "Grass",
+   "height_cat": "alto7",
+   "period": "test 2022-2026",
+   "n": 358,
+   "brier": 0.196953,
+   "fav_win_rate": 0.7263,
+   "mean_p_fav": 0.6479,
+   "gap": 0.0784
+  }
+ ],
+ "headline": [
+  {
+   "label": "dura favorito 7+ cm más alto",
+   "surface": "Hard",
+   "height_cat": "alto7",
+   "period": "test 2022-2026",
+   "n": 2088,
+   "brier": 0.204308,
+   "fav_win_rate": 0.6863,
+   "mean_p_fav": 0.6663,
+   "gap": 0.02
+  },
+  {
+   "label": "dura brecha menor de 7 cm",
+   "surface": "Hard",
+   "height_cat": "media",
+   "period": "test 2022-2026",
+   "n": 3454,
+   "brier": 0.214079,
+   "fav_win_rate": 0.6465,
+   "mean_p_fav": 0.6441,
+   "gap": 0.0024
+  },
+  {
+   "label": "dura favorito 7+ cm más bajo",
+   "surface": "Hard",
+   "height_cat": "bajo7",
+   "period": "test 2022-2026",
+   "n": 1093,
+   "brier": 0.225211,
+   "fav_win_rate": 0.624,
+   "mean_p_fav": 0.6267,
+   "gap": -0.0027
+  },
+  {
+   "label": "arcilla favorito 7+ cm más alto",
+   "surface": "Clay",
+   "height_cat": "alto7",
+   "period": "test 2022-2026",
+   "n": 1024,
+   "brier": 0.209378,
+   "fav_win_rate": 0.6543,
+   "mean_p_fav": 0.655,
+   "gap": -0.0007
+  },
+  {
+   "label": "arcilla brecha menor de 7 cm",
+   "surface": "Clay",
+   "height_cat": "media",
+   "period": "test 2022-2026",
+   "n": 1827,
+   "brier": 0.223951,
+   "fav_win_rate": 0.6218,
+   "mean_p_fav": 0.6342,
+   "gap": -0.0124
+  },
+  {
+   "label": "arcilla favorito 7+ cm más bajo",
+   "surface": "Clay",
+   "height_cat": "bajo7",
+   "period": "test 2022-2026",
+   "n": 654,
+   "brier": 0.213634,
+   "fav_win_rate": 0.6575,
+   "mean_p_fav": 0.6168,
+   "gap": 0.0407
+  },
+  {
+   "label": "hierba favorito 7+ cm más alto",
+   "surface": "Grass",
+   "height_cat": "alto7",
+   "period": "test 2022-2026",
+   "n": 358,
+   "brier": 0.196953,
+   "fav_win_rate": 0.7263,
+   "mean_p_fav": 0.6479,
+   "gap": 0.0784
+  },
+  {
+   "label": "hierba brecha menor de 7 cm",
+   "surface": "Grass",
+   "height_cat": "media",
+   "period": "test 2022-2026",
+   "n": 553,
+   "brier": 0.205782,
+   "fav_win_rate": 0.6835,
+   "mean_p_fav": 0.6359,
+   "gap": 0.0476
+  },
+  {
+   "label": "hierba favorito 7+ cm más bajo",
+   "surface": "Grass",
+   "height_cat": "bajo7",
+   "period": "test 2022-2026",
+   "n": 202,
+   "brier": 0.238244,
+   "fav_win_rate": 0.5594,
+   "mean_p_fav": 0.6068,
+   "gap": -0.0474
+  }
+ ]
+}

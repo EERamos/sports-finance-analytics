@@ -1,0 +1,173 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "best_of real; indoor/outdoor por tourney_name, lista declarada INDOOR_NAMES (ola 46); resto = proxy outdoor/no clasificado",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "Bo3 indoor proxy (nombre)",
+   "format": 3,
+   "indoor_proxy": true,
+   "period": "validación 2018-2021",
+   "n": 1500,
+   "brier": 0.214709,
+   "fav_win_rate": 0.6613,
+   "mean_p_fav": 0.6349,
+   "gap": 0.0264
+  },
+  {
+   "label": "Bo3 resto (proxy outdoor/no clasificado)",
+   "format": 3,
+   "indoor_proxy": false,
+   "period": "validación 2018-2021",
+   "n": 5211,
+   "brier": 0.22385,
+   "fav_win_rate": 0.6268,
+   "mean_p_fav": 0.6309,
+   "gap": -0.0041
+  },
+  {
+   "label": "Bo5 resto (proxy outdoor/no clasificado)",
+   "format": 5,
+   "indoor_proxy": false,
+   "period": "validación 2018-2021",
+   "n": 1734,
+   "brier": 0.183862,
+   "fav_win_rate": 0.7261,
+   "mean_p_fav": 0.6694,
+   "gap": 0.0567
+  },
+  {
+   "label": "Bo3 indoor proxy (nombre)",
+   "format": 3,
+   "indoor_proxy": true,
+   "period": "test 2022-2026",
+   "n": 1487,
+   "brier": 0.212524,
+   "fav_win_rate": 0.6624,
+   "mean_p_fav": 0.6455,
+   "gap": 0.0169
+  },
+  {
+   "label": "Bo3 resto (proxy outdoor/no clasificado)",
+   "format": 3,
+   "indoor_proxy": false,
+   "period": "test 2022-2026",
+   "n": 7758,
+   "brier": 0.221923,
+   "fav_win_rate": 0.6319,
+   "mean_p_fav": 0.6367,
+   "gap": -0.0048
+  },
+  {
+   "label": "Bo5 indoor proxy (nombre)",
+   "format": 5,
+   "indoor_proxy": true,
+   "period": "test 2022-2026",
+   "n": 44,
+   "brier": 0.227271,
+   "fav_win_rate": 0.6364,
+   "mean_p_fav": 0.6221,
+   "gap": 0.0143
+  },
+  {
+   "label": "Bo5 resto (proxy outdoor/no clasificado)",
+   "format": 5,
+   "indoor_proxy": false,
+   "period": "test 2022-2026",
+   "n": 1998,
+   "brier": 0.183189,
+   "fav_win_rate": 0.7237,
+   "mean_p_fav": 0.668,
+   "gap": 0.0557
+  }
+ ],
+ "bins": [
+  {
+   "label": "Bo3 indoor proxy (nombre)",
+   "format": 3,
+   "indoor_proxy": true,
+   "period": "validación 2018-2021",
+   "n": 1500,
+   "brier": 0.214709,
+   "fav_win_rate": 0.6613,
+   "mean_p_fav": 0.6349,
+   "gap": 0.0264
+  },
+  {
+   "label": "Bo3 indoor proxy (nombre)",
+   "format": 3,
+   "indoor_proxy": true,
+   "period": "test 2022-2026",
+   "n": 1487,
+   "brier": 0.212524,
+   "fav_win_rate": 0.6624,
+   "mean_p_fav": 0.6455,
+   "gap": 0.0169
+  },
+  {
+   "label": "Bo5 indoor proxy (nombre)",
+   "format": 5,
+   "indoor_proxy": true,
+   "period": "test 2022-2026",
+   "n": 44,
+   "brier": 0.227271,
+   "fav_win_rate": 0.6364,
+   "mean_p_fav": 0.6221,
+   "gap": 0.0143
+  }
+ ],
+ "headline": [
+  {
+   "label": "Bo3 indoor proxy (nombre)",
+   "format": 3,
+   "indoor_proxy": true,
+   "period": "test 2022-2026",
+   "n": 1487,
+   "brier": 0.212524,
+   "fav_win_rate": 0.6624,
+   "mean_p_fav": 0.6455,
+   "gap": 0.0169
+  },
+  {
+   "label": "Bo3 resto (proxy outdoor/no clasificado)",
+   "format": 3,
+   "indoor_proxy": false,
+   "period": "test 2022-2026",
+   "n": 7758,
+   "brier": 0.221923,
+   "fav_win_rate": 0.6319,
+   "mean_p_fav": 0.6367,
+   "gap": -0.0048
+  },
+  {
+   "label": "Bo5 indoor proxy (nombre)",
+   "format": 5,
+   "indoor_proxy": true,
+   "period": "test 2022-2026",
+   "n": 44,
+   "brier": 0.227271,
+   "fav_win_rate": 0.6364,
+   "mean_p_fav": 0.6221,
+   "gap": 0.0143
+  },
+  {
+   "label": "Bo5 resto (proxy outdoor/no clasificado)",
+   "format": 5,
+   "indoor_proxy": false,
+   "period": "test 2022-2026",
+   "n": 1998,
+   "brier": 0.183189,
+   "fav_win_rate": 0.7237,
+   "mean_p_fav": 0.668,
+   "gap": 0.0557
+  }
+ ]
+}

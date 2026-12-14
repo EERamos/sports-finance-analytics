@@ -1,0 +1,331 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "indoor/outdoor por tourney_name, lista declarada INDOOR_NAMES (ola 46); resto = proxy outdoor/no clasificado; winner_entry/loser_entry del rival (no favorito) reales de la fuente",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "indoor proxy (nombre) rival directo",
+   "indoor_bin": "indoor proxy (nombre)",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 1055,
+   "brier": 0.215275,
+   "fav_win_rate": 0.6664,
+   "mean_p_fav": 0.6253,
+   "gap": 0.0411
+  },
+  {
+   "label": "indoor proxy (nombre) rival Q",
+   "indoor_bin": "indoor proxy (nombre)",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 239,
+   "brier": 0.215738,
+   "fav_win_rate": 0.6318,
+   "mean_p_fav": 0.654,
+   "gap": -0.0222
+  },
+  {
+   "label": "indoor proxy (nombre) rival WC",
+   "indoor_bin": "indoor proxy (nombre)",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 89,
+   "brier": 0.206816,
+   "fav_win_rate": 0.6854,
+   "mean_p_fav": 0.662,
+   "gap": 0.0234
+  },
+  {
+   "label": "indoor proxy (nombre) rival LL",
+   "indoor_bin": "indoor proxy (nombre)",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 66,
+   "brier": 0.206465,
+   "fav_win_rate": 0.6818,
+   "mean_p_fav": 0.6845,
+   "gap": -0.0027
+  },
+  {
+   "label": "resto (proxy outdoor/no clasificado) rival directo",
+   "indoor_bin": "resto (proxy outdoor/no clasificado)",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 5271,
+   "brier": 0.21339,
+   "fav_win_rate": 0.6515,
+   "mean_p_fav": 0.6358,
+   "gap": 0.0157
+  },
+  {
+   "label": "resto (proxy outdoor/no clasificado) rival Q",
+   "indoor_bin": "resto (proxy outdoor/no clasificado)",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 935,
+   "brier": 0.217553,
+   "fav_win_rate": 0.6406,
+   "mean_p_fav": 0.6581,
+   "gap": -0.0175
+  },
+  {
+   "label": "resto (proxy outdoor/no clasificado) rival WC",
+   "indoor_bin": "resto (proxy outdoor/no clasificado)",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 408,
+   "brier": 0.213048,
+   "fav_win_rate": 0.6544,
+   "mean_p_fav": 0.6559,
+   "gap": -0.0015
+  },
+  {
+   "label": "resto (proxy outdoor/no clasificado) rival LL",
+   "indoor_bin": "resto (proxy outdoor/no clasificado)",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 207,
+   "brier": 0.20565,
+   "fav_win_rate": 0.715,
+   "mean_p_fav": 0.6518,
+   "gap": 0.0632
+  },
+  {
+   "label": "indoor proxy (nombre) rival directo",
+   "indoor_bin": "indoor proxy (nombre)",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 1109,
+   "brier": 0.215024,
+   "fav_win_rate": 0.6592,
+   "mean_p_fav": 0.6365,
+   "gap": 0.0227
+  },
+  {
+   "label": "indoor proxy (nombre) rival Q",
+   "indoor_bin": "indoor proxy (nombre)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 198,
+   "brier": 0.204942,
+   "fav_win_rate": 0.6869,
+   "mean_p_fav": 0.674,
+   "gap": 0.0129
+  },
+  {
+   "label": "indoor proxy (nombre) rival WC",
+   "indoor_bin": "indoor proxy (nombre)",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 137,
+   "brier": 0.208279,
+   "fav_win_rate": 0.6423,
+   "mean_p_fav": 0.6652,
+   "gap": -0.0229
+  },
+  {
+   "label": "indoor proxy (nombre) rival LL",
+   "indoor_bin": "indoor proxy (nombre)",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 56,
+   "brier": 0.211004,
+   "fav_win_rate": 0.6786,
+   "mean_p_fav": 0.6693,
+   "gap": 0.0093
+  },
+  {
+   "label": "resto (proxy outdoor/no clasificado) rival directo",
+   "indoor_bin": "resto (proxy outdoor/no clasificado)",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 7320,
+   "brier": 0.212338,
+   "fav_win_rate": 0.6523,
+   "mean_p_fav": 0.6383,
+   "gap": 0.014
+  },
+  {
+   "label": "resto (proxy outdoor/no clasificado) rival Q",
+   "indoor_bin": "resto (proxy outdoor/no clasificado)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 1331,
+   "brier": 0.22227,
+   "fav_win_rate": 0.6281,
+   "mean_p_fav": 0.6646,
+   "gap": -0.0365
+  },
+  {
+   "label": "resto (proxy outdoor/no clasificado) rival WC",
+   "indoor_bin": "resto (proxy outdoor/no clasificado)",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 594,
+   "brier": 0.213225,
+   "fav_win_rate": 0.665,
+   "mean_p_fav": 0.6481,
+   "gap": 0.0169
+  },
+  {
+   "label": "resto (proxy outdoor/no clasificado) rival LL",
+   "indoor_bin": "resto (proxy outdoor/no clasificado)",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 337,
+   "brier": 0.217071,
+   "fav_win_rate": 0.6647,
+   "mean_p_fav": 0.6608,
+   "gap": 0.0039
+  }
+ ],
+ "excluded_other": {
+  "validación 2018-2021": 175,
+  "test 2022-2026": 205
+ },
+ "bins": [
+  {
+   "label": "indoor proxy (nombre) rival Q",
+   "indoor_bin": "indoor proxy (nombre)",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 239,
+   "brier": 0.215738,
+   "fav_win_rate": 0.6318,
+   "mean_p_fav": 0.654,
+   "gap": -0.0222
+  },
+  {
+   "label": "resto (proxy outdoor/no clasificado) rival Q",
+   "indoor_bin": "resto (proxy outdoor/no clasificado)",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 935,
+   "brier": 0.217553,
+   "fav_win_rate": 0.6406,
+   "mean_p_fav": 0.6581,
+   "gap": -0.0175
+  },
+  {
+   "label": "indoor proxy (nombre) rival Q",
+   "indoor_bin": "indoor proxy (nombre)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 198,
+   "brier": 0.204942,
+   "fav_win_rate": 0.6869,
+   "mean_p_fav": 0.674,
+   "gap": 0.0129
+  },
+  {
+   "label": "resto (proxy outdoor/no clasificado) rival Q",
+   "indoor_bin": "resto (proxy outdoor/no clasificado)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 1331,
+   "brier": 0.22227,
+   "fav_win_rate": 0.6281,
+   "mean_p_fav": 0.6646,
+   "gap": -0.0365
+  }
+ ],
+ "headline": [
+  {
+   "label": "indoor proxy (nombre) rival directo",
+   "indoor_bin": "indoor proxy (nombre)",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 1109,
+   "brier": 0.215024,
+   "fav_win_rate": 0.6592,
+   "mean_p_fav": 0.6365,
+   "gap": 0.0227
+  },
+  {
+   "label": "indoor proxy (nombre) rival Q",
+   "indoor_bin": "indoor proxy (nombre)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 198,
+   "brier": 0.204942,
+   "fav_win_rate": 0.6869,
+   "mean_p_fav": 0.674,
+   "gap": 0.0129
+  },
+  {
+   "label": "indoor proxy (nombre) rival WC",
+   "indoor_bin": "indoor proxy (nombre)",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 137,
+   "brier": 0.208279,
+   "fav_win_rate": 0.6423,
+   "mean_p_fav": 0.6652,
+   "gap": -0.0229
+  },
+  {
+   "label": "indoor proxy (nombre) rival LL",
+   "indoor_bin": "indoor proxy (nombre)",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 56,
+   "brier": 0.211004,
+   "fav_win_rate": 0.6786,
+   "mean_p_fav": 0.6693,
+   "gap": 0.0093
+  },
+  {
+   "label": "resto (proxy outdoor/no clasificado) rival directo",
+   "indoor_bin": "resto (proxy outdoor/no clasificado)",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 7320,
+   "brier": 0.212338,
+   "fav_win_rate": 0.6523,
+   "mean_p_fav": 0.6383,
+   "gap": 0.014
+  },
+  {
+   "label": "resto (proxy outdoor/no clasificado) rival Q",
+   "indoor_bin": "resto (proxy outdoor/no clasificado)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 1331,
+   "brier": 0.22227,
+   "fav_win_rate": 0.6281,
+   "mean_p_fav": 0.6646,
+   "gap": -0.0365
+  },
+  {
+   "label": "resto (proxy outdoor/no clasificado) rival WC",
+   "indoor_bin": "resto (proxy outdoor/no clasificado)",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 594,
+   "brier": 0.213225,
+   "fav_win_rate": 0.665,
+   "mean_p_fav": 0.6481,
+   "gap": 0.0169
+  },
+  {
+   "label": "resto (proxy outdoor/no clasificado) rival LL",
+   "indoor_bin": "resto (proxy outdoor/no clasificado)",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 337,
+   "brier": 0.217071,
+   "fav_win_rate": 0.6647,
+   "mean_p_fav": 0.6608,
+   "gap": 0.0039
+  }
+ ]
+}

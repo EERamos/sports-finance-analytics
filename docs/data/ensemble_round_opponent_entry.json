@@ -1,0 +1,518 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "sin proxy: round real agrupado en tramos temprana/media/tardia/resto como ola 44; winner_entry/loser_entry del rival (no favorito) reales de la fuente",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "temprana (R128+R64) rival directo",
+   "round_bin": "temprana (R128+R64)",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 1686,
+   "brier": 0.202834,
+   "fav_win_rate": 0.6785,
+   "mean_p_fav": 0.6403,
+   "gap": 0.0382
+  },
+  {
+   "label": "temprana (R128+R64) rival Q",
+   "round_bin": "temprana (R128+R64)",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 389,
+   "brier": 0.215593,
+   "fav_win_rate": 0.6504,
+   "mean_p_fav": 0.6553,
+   "gap": -0.0049
+  },
+  {
+   "label": "temprana (R128+R64) rival WC",
+   "round_bin": "temprana (R128+R64)",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 122,
+   "brier": 0.218598,
+   "fav_win_rate": 0.6148,
+   "mean_p_fav": 0.6548,
+   "gap": -0.04
+  },
+  {
+   "label": "temprana (R128+R64) rival LL",
+   "round_bin": "temprana (R128+R64)",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 72,
+   "brier": 0.205779,
+   "fav_win_rate": 0.7083,
+   "mean_p_fav": 0.659,
+   "gap": 0.0493
+  },
+  {
+   "label": "media (R32+R16) rival directo",
+   "round_bin": "media (R32+R16)",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 2967,
+   "brier": 0.22014,
+   "fav_win_rate": 0.6343,
+   "mean_p_fav": 0.6293,
+   "gap": 0.005
+  },
+  {
+   "label": "media (R32+R16) rival Q",
+   "round_bin": "media (R32+R16)",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 637,
+   "brier": 0.215799,
+   "fav_win_rate": 0.6421,
+   "mean_p_fav": 0.6594,
+   "gap": -0.0173
+  },
+  {
+   "label": "media (R32+R16) rival WC",
+   "round_bin": "media (R32+R16)",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 324,
+   "brier": 0.206374,
+   "fav_win_rate": 0.6821,
+   "mean_p_fav": 0.6606,
+   "gap": 0.0215
+  },
+  {
+   "label": "media (R32+R16) rival LL",
+   "round_bin": "media (R32+R16)",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 169,
+   "brier": 0.204194,
+   "fav_win_rate": 0.7219,
+   "mean_p_fav": 0.6557,
+   "gap": 0.0662
+  },
+  {
+   "label": "tardía (QF+SF+F) rival directo",
+   "round_bin": "tardía (QF+SF+F)",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 1240,
+   "brier": 0.21749,
+   "fav_win_rate": 0.654,
+   "mean_p_fav": 0.6321,
+   "gap": 0.0219
+  },
+  {
+   "label": "tardía (QF+SF+F) rival Q",
+   "round_bin": "tardía (QF+SF+F)",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 148,
+   "brier": 0.227324,
+   "fav_win_rate": 0.5946,
+   "mean_p_fav": 0.6532,
+   "gap": -0.0586
+  },
+  {
+   "label": "tardía (QF+SF+F) rival WC",
+   "round_bin": "tardía (QF+SF+F)",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 51,
+   "brier": 0.2313,
+   "fav_win_rate": 0.6275,
+   "mean_p_fav": 0.6396,
+   "gap": -0.0121
+  },
+  {
+   "label": "tardía (QF+SF+F) rival LL",
+   "round_bin": "tardía (QF+SF+F)",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 32,
+   "brier": 0.214728,
+   "fav_win_rate": 0.625,
+   "mean_p_fav": 0.6825,
+   "gap": -0.0575
+  },
+  {
+   "label": "resto (RR o BR) rival directo",
+   "round_bin": "resto (RR o BR)",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 433,
+   "brier": 0.201091,
+   "fav_win_rate": 0.6928,
+   "mean_p_fav": 0.6481,
+   "gap": 0.0447
+  },
+  {
+   "label": "temprana (R128+R64) rival directo",
+   "round_bin": "temprana (R128+R64)",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 2433,
+   "brier": 0.20675,
+   "fav_win_rate": 0.6687,
+   "mean_p_fav": 0.6417,
+   "gap": 0.027
+  },
+  {
+   "label": "temprana (R128+R64) rival Q",
+   "round_bin": "temprana (R128+R64)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 537,
+   "brier": 0.223474,
+   "fav_win_rate": 0.6089,
+   "mean_p_fav": 0.6662,
+   "gap": -0.0573
+  },
+  {
+   "label": "temprana (R128+R64) rival WC",
+   "round_bin": "temprana (R128+R64)",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 209,
+   "brier": 0.228659,
+   "fav_win_rate": 0.6316,
+   "mean_p_fav": 0.6558,
+   "gap": -0.0242
+  },
+  {
+   "label": "temprana (R128+R64) rival LL",
+   "round_bin": "temprana (R128+R64)",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 117,
+   "brier": 0.219246,
+   "fav_win_rate": 0.7094,
+   "mean_p_fav": 0.6542,
+   "gap": 0.0552
+  },
+  {
+   "label": "media (R32+R16) rival directo",
+   "round_bin": "media (R32+R16)",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 3768,
+   "brier": 0.21415,
+   "fav_win_rate": 0.6505,
+   "mean_p_fav": 0.6356,
+   "gap": 0.0149
+  },
+  {
+   "label": "media (R32+R16) rival Q",
+   "round_bin": "media (R32+R16)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 854,
+   "brier": 0.2195,
+   "fav_win_rate": 0.644,
+   "mean_p_fav": 0.6627,
+   "gap": -0.0187
+  },
+  {
+   "label": "media (R32+R16) rival WC",
+   "round_bin": "media (R32+R16)",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 444,
+   "brier": 0.204239,
+   "fav_win_rate": 0.6802,
+   "mean_p_fav": 0.6479,
+   "gap": 0.0323
+  },
+  {
+   "label": "media (R32+R16) rival LL",
+   "round_bin": "media (R32+R16)",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 231,
+   "brier": 0.223257,
+   "fav_win_rate": 0.6234,
+   "mean_p_fav": 0.6643,
+   "gap": -0.0409
+  },
+  {
+   "label": "tardía (QF+SF+F) rival directo",
+   "round_bin": "tardía (QF+SF+F)",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 1615,
+   "brier": 0.21603,
+   "fav_win_rate": 0.6421,
+   "mean_p_fav": 0.6357,
+   "gap": 0.0064
+  },
+  {
+   "label": "tardía (QF+SF+F) rival Q",
+   "round_bin": "tardía (QF+SF+F)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 138,
+   "brier": 0.209863,
+   "fav_win_rate": 0.6884,
+   "mean_p_fav": 0.6834,
+   "gap": 0.005
+  },
+  {
+   "label": "tardía (QF+SF+F) rival WC",
+   "round_bin": "tardía (QF+SF+F)",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 78,
+   "brier": 0.214336,
+   "fav_win_rate": 0.6282,
+   "mean_p_fav": 0.6584,
+   "gap": -0.0302
+  },
+  {
+   "label": "tardía (QF+SF+F) rival LL",
+   "round_bin": "tardía (QF+SF+F)",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 45,
+   "brier": 0.17211,
+   "fav_win_rate": 0.7778,
+   "mean_p_fav": 0.6708,
+   "gap": 0.107
+  },
+  {
+   "label": "resto (RR o BR) rival directo",
+   "round_bin": "resto (RR o BR)",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 613,
+   "brier": 0.218512,
+   "fav_win_rate": 0.6378,
+   "mean_p_fav": 0.645,
+   "gap": -0.0072
+  }
+ ],
+ "excluded_other": {
+  "validación 2018-2021": 175,
+  "test 2022-2026": 205
+ },
+ "bins": [
+  {
+   "label": "temprana (R128+R64) rival Q",
+   "round_bin": "temprana (R128+R64)",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 389,
+   "brier": 0.215593,
+   "fav_win_rate": 0.6504,
+   "mean_p_fav": 0.6553,
+   "gap": -0.0049
+  },
+  {
+   "label": "media (R32+R16) rival Q",
+   "round_bin": "media (R32+R16)",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 637,
+   "brier": 0.215799,
+   "fav_win_rate": 0.6421,
+   "mean_p_fav": 0.6594,
+   "gap": -0.0173
+  },
+  {
+   "label": "tardía (QF+SF+F) rival Q",
+   "round_bin": "tardía (QF+SF+F)",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 148,
+   "brier": 0.227324,
+   "fav_win_rate": 0.5946,
+   "mean_p_fav": 0.6532,
+   "gap": -0.0586
+  },
+  {
+   "label": "temprana (R128+R64) rival Q",
+   "round_bin": "temprana (R128+R64)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 537,
+   "brier": 0.223474,
+   "fav_win_rate": 0.6089,
+   "mean_p_fav": 0.6662,
+   "gap": -0.0573
+  },
+  {
+   "label": "media (R32+R16) rival Q",
+   "round_bin": "media (R32+R16)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 854,
+   "brier": 0.2195,
+   "fav_win_rate": 0.644,
+   "mean_p_fav": 0.6627,
+   "gap": -0.0187
+  },
+  {
+   "label": "tardía (QF+SF+F) rival Q",
+   "round_bin": "tardía (QF+SF+F)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 138,
+   "brier": 0.209863,
+   "fav_win_rate": 0.6884,
+   "mean_p_fav": 0.6834,
+   "gap": 0.005
+  }
+ ],
+ "headline": [
+  {
+   "label": "temprana (R128+R64) rival directo",
+   "round_bin": "temprana (R128+R64)",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 2433,
+   "brier": 0.20675,
+   "fav_win_rate": 0.6687,
+   "mean_p_fav": 0.6417,
+   "gap": 0.027
+  },
+  {
+   "label": "temprana (R128+R64) rival Q",
+   "round_bin": "temprana (R128+R64)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 537,
+   "brier": 0.223474,
+   "fav_win_rate": 0.6089,
+   "mean_p_fav": 0.6662,
+   "gap": -0.0573
+  },
+  {
+   "label": "temprana (R128+R64) rival WC",
+   "round_bin": "temprana (R128+R64)",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 209,
+   "brier": 0.228659,
+   "fav_win_rate": 0.6316,
+   "mean_p_fav": 0.6558,
+   "gap": -0.0242
+  },
+  {
+   "label": "temprana (R128+R64) rival LL",
+   "round_bin": "temprana (R128+R64)",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 117,
+   "brier": 0.219246,
+   "fav_win_rate": 0.7094,
+   "mean_p_fav": 0.6542,
+   "gap": 0.0552
+  },
+  {
+   "label": "media (R32+R16) rival directo",
+   "round_bin": "media (R32+R16)",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 3768,
+   "brier": 0.21415,
+   "fav_win_rate": 0.6505,
+   "mean_p_fav": 0.6356,
+   "gap": 0.0149
+  },
+  {
+   "label": "media (R32+R16) rival Q",
+   "round_bin": "media (R32+R16)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 854,
+   "brier": 0.2195,
+   "fav_win_rate": 0.644,
+   "mean_p_fav": 0.6627,
+   "gap": -0.0187
+  },
+  {
+   "label": "media (R32+R16) rival WC",
+   "round_bin": "media (R32+R16)",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 444,
+   "brier": 0.204239,
+   "fav_win_rate": 0.6802,
+   "mean_p_fav": 0.6479,
+   "gap": 0.0323
+  },
+  {
+   "label": "media (R32+R16) rival LL",
+   "round_bin": "media (R32+R16)",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 231,
+   "brier": 0.223257,
+   "fav_win_rate": 0.6234,
+   "mean_p_fav": 0.6643,
+   "gap": -0.0409
+  },
+  {
+   "label": "tardía (QF+SF+F) rival directo",
+   "round_bin": "tardía (QF+SF+F)",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 1615,
+   "brier": 0.21603,
+   "fav_win_rate": 0.6421,
+   "mean_p_fav": 0.6357,
+   "gap": 0.0064
+  },
+  {
+   "label": "tardía (QF+SF+F) rival Q",
+   "round_bin": "tardía (QF+SF+F)",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 138,
+   "brier": 0.209863,
+   "fav_win_rate": 0.6884,
+   "mean_p_fav": 0.6834,
+   "gap": 0.005
+  },
+  {
+   "label": "tardía (QF+SF+F) rival WC",
+   "round_bin": "tardía (QF+SF+F)",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 78,
+   "brier": 0.214336,
+   "fav_win_rate": 0.6282,
+   "mean_p_fav": 0.6584,
+   "gap": -0.0302
+  },
+  {
+   "label": "tardía (QF+SF+F) rival LL",
+   "round_bin": "tardía (QF+SF+F)",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 45,
+   "brier": 0.17211,
+   "fav_win_rate": 0.7778,
+   "mean_p_fav": 0.6708,
+   "gap": 0.107
+  },
+  {
+   "label": "resto (RR o BR) rival directo",
+   "round_bin": "resto (RR o BR)",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 613,
+   "brier": 0.218512,
+   "fav_win_rate": 0.6378,
+   "mean_p_fav": 0.645,
+   "gap": -0.0072
+  }
+ ]
+}

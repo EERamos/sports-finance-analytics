@@ -1,0 +1,338 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "best_of real; transicion = mes de inicio del torneo (tourney_date) declarado de transicion de superficie: abril dura->arcilla, junio arcilla->cesped, julio salida del cesped (mixto); resto estable; sin campo de transicion en la fuente",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "Bo3 abr a arcilla",
+   "format": 3,
+   "transition": "abr a arcilla",
+   "period": "validación 2018-2021",
+   "n": 689,
+   "brier": 0.22565,
+   "fav_win_rate": 0.6197,
+   "mean_p_fav": 0.6252,
+   "gap": -0.0055
+  },
+  {
+   "label": "Bo3 jun a césped",
+   "format": 3,
+   "transition": "jun a césped",
+   "period": "validación 2018-2021",
+   "n": 431,
+   "brier": 0.222428,
+   "fav_win_rate": 0.6357,
+   "mean_p_fav": 0.6199,
+   "gap": 0.0158
+  },
+  {
+   "label": "Bo3 jul mixto",
+   "format": 3,
+   "transition": "jul mixto",
+   "period": "validación 2018-2021",
+   "n": 684,
+   "brier": 0.234299,
+   "fav_win_rate": 0.6038,
+   "mean_p_fav": 0.6214,
+   "gap": -0.0176
+  },
+  {
+   "label": "Bo3 estable",
+   "format": 3,
+   "transition": "estable",
+   "period": "validación 2018-2021",
+   "n": 4907,
+   "brier": 0.219471,
+   "fav_win_rate": 0.6407,
+   "mean_p_fav": 0.6352,
+   "gap": 0.0055
+  },
+  {
+   "label": "Bo5 abr a arcilla",
+   "format": 5,
+   "transition": "abr a arcilla",
+   "period": "validación 2018-2021",
+   "n": 9,
+   "brier": 0.186953,
+   "fav_win_rate": 0.6667,
+   "mean_p_fav": 0.6768,
+   "gap": -0.0101
+  },
+  {
+   "label": "Bo5 jun a césped",
+   "format": 5,
+   "transition": "jun a césped",
+   "period": "validación 2018-2021",
+   "n": 120,
+   "brier": 0.191838,
+   "fav_win_rate": 0.725,
+   "mean_p_fav": 0.6474,
+   "gap": 0.0776
+  },
+  {
+   "label": "Bo5 jul mixto",
+   "format": 5,
+   "transition": "jul mixto",
+   "period": "validación 2018-2021",
+   "n": 235,
+   "brier": 0.198195,
+   "fav_win_rate": 0.6979,
+   "mean_p_fav": 0.6675,
+   "gap": 0.0304
+  },
+  {
+   "label": "Bo5 estable",
+   "format": 5,
+   "transition": "estable",
+   "period": "validación 2018-2021",
+   "n": 1370,
+   "brier": 0.180684,
+   "fav_win_rate": 0.7314,
+   "mean_p_fav": 0.6716,
+   "gap": 0.0598
+  },
+  {
+   "label": "Bo3 abr a arcilla",
+   "format": 3,
+   "transition": "abr a arcilla",
+   "period": "test 2022-2026",
+   "n": 1195,
+   "brier": 0.217428,
+   "fav_win_rate": 0.6418,
+   "mean_p_fav": 0.6361,
+   "gap": 0.0057
+  },
+  {
+   "label": "Bo3 jun a césped",
+   "format": 3,
+   "transition": "jun a césped",
+   "period": "test 2022-2026",
+   "n": 611,
+   "brier": 0.222576,
+   "fav_win_rate": 0.6367,
+   "mean_p_fav": 0.6252,
+   "gap": 0.0115
+  },
+  {
+   "label": "Bo3 jul mixto",
+   "format": 3,
+   "transition": "jul mixto",
+   "period": "test 2022-2026",
+   "n": 849,
+   "brier": 0.222587,
+   "fav_win_rate": 0.6278,
+   "mean_p_fav": 0.6261,
+   "gap": 0.0017
+  },
+  {
+   "label": "Bo3 estable",
+   "format": 3,
+   "transition": "estable",
+   "period": "test 2022-2026",
+   "n": 6590,
+   "brier": 0.220471,
+   "fav_win_rate": 0.637,
+   "mean_p_fav": 0.6412,
+   "gap": -0.0042
+  },
+  {
+   "label": "Bo5 jun a césped",
+   "format": 5,
+   "transition": "jun a césped",
+   "period": "test 2022-2026",
+   "n": 219,
+   "brier": 0.189593,
+   "fav_win_rate": 0.7397,
+   "mean_p_fav": 0.6535,
+   "gap": 0.0862
+  },
+  {
+   "label": "Bo5 jul mixto",
+   "format": 5,
+   "transition": "jul mixto",
+   "period": "test 2022-2026",
+   "n": 225,
+   "brier": 0.185577,
+   "fav_win_rate": 0.7156,
+   "mean_p_fav": 0.6522,
+   "gap": 0.0634
+  },
+  {
+   "label": "Bo5 estable",
+   "format": 5,
+   "transition": "estable",
+   "period": "test 2022-2026",
+   "n": 1598,
+   "brier": 0.183189,
+   "fav_win_rate": 0.7203,
+   "mean_p_fav": 0.6709,
+   "gap": 0.0494
+  }
+ ],
+ "bins": [
+  {
+   "label": "Bo5 abr a arcilla",
+   "format": 5,
+   "transition": "abr a arcilla",
+   "period": "validación 2018-2021",
+   "n": 9,
+   "brier": 0.186953,
+   "fav_win_rate": 0.6667,
+   "mean_p_fav": 0.6768,
+   "gap": -0.0101
+  },
+  {
+   "label": "Bo5 jun a césped",
+   "format": 5,
+   "transition": "jun a césped",
+   "period": "validación 2018-2021",
+   "n": 120,
+   "brier": 0.191838,
+   "fav_win_rate": 0.725,
+   "mean_p_fav": 0.6474,
+   "gap": 0.0776
+  },
+  {
+   "label": "Bo5 jul mixto",
+   "format": 5,
+   "transition": "jul mixto",
+   "period": "validación 2018-2021",
+   "n": 235,
+   "brier": 0.198195,
+   "fav_win_rate": 0.6979,
+   "mean_p_fav": 0.6675,
+   "gap": 0.0304
+  },
+  {
+   "label": "Bo5 estable",
+   "format": 5,
+   "transition": "estable",
+   "period": "validación 2018-2021",
+   "n": 1370,
+   "brier": 0.180684,
+   "fav_win_rate": 0.7314,
+   "mean_p_fav": 0.6716,
+   "gap": 0.0598
+  },
+  {
+   "label": "Bo5 jun a césped",
+   "format": 5,
+   "transition": "jun a césped",
+   "period": "test 2022-2026",
+   "n": 219,
+   "brier": 0.189593,
+   "fav_win_rate": 0.7397,
+   "mean_p_fav": 0.6535,
+   "gap": 0.0862
+  },
+  {
+   "label": "Bo5 jul mixto",
+   "format": 5,
+   "transition": "jul mixto",
+   "period": "test 2022-2026",
+   "n": 225,
+   "brier": 0.185577,
+   "fav_win_rate": 0.7156,
+   "mean_p_fav": 0.6522,
+   "gap": 0.0634
+  },
+  {
+   "label": "Bo5 estable",
+   "format": 5,
+   "transition": "estable",
+   "period": "test 2022-2026",
+   "n": 1598,
+   "brier": 0.183189,
+   "fav_win_rate": 0.7203,
+   "mean_p_fav": 0.6709,
+   "gap": 0.0494
+  }
+ ],
+ "headline": [
+  {
+   "label": "Bo3 abr a arcilla",
+   "format": 3,
+   "transition": "abr a arcilla",
+   "period": "test 2022-2026",
+   "n": 1195,
+   "brier": 0.217428,
+   "fav_win_rate": 0.6418,
+   "mean_p_fav": 0.6361,
+   "gap": 0.0057
+  },
+  {
+   "label": "Bo3 jun a césped",
+   "format": 3,
+   "transition": "jun a césped",
+   "period": "test 2022-2026",
+   "n": 611,
+   "brier": 0.222576,
+   "fav_win_rate": 0.6367,
+   "mean_p_fav": 0.6252,
+   "gap": 0.0115
+  },
+  {
+   "label": "Bo3 jul mixto",
+   "format": 3,
+   "transition": "jul mixto",
+   "period": "test 2022-2026",
+   "n": 849,
+   "brier": 0.222587,
+   "fav_win_rate": 0.6278,
+   "mean_p_fav": 0.6261,
+   "gap": 0.0017
+  },
+  {
+   "label": "Bo3 estable",
+   "format": 3,
+   "transition": "estable",
+   "period": "test 2022-2026",
+   "n": 6590,
+   "brier": 0.220471,
+   "fav_win_rate": 0.637,
+   "mean_p_fav": 0.6412,
+   "gap": -0.0042
+  },
+  {
+   "label": "Bo5 jun a césped",
+   "format": 5,
+   "transition": "jun a césped",
+   "period": "test 2022-2026",
+   "n": 219,
+   "brier": 0.189593,
+   "fav_win_rate": 0.7397,
+   "mean_p_fav": 0.6535,
+   "gap": 0.0862
+  },
+  {
+   "label": "Bo5 jul mixto",
+   "format": 5,
+   "transition": "jul mixto",
+   "period": "test 2022-2026",
+   "n": 225,
+   "brier": 0.185577,
+   "fav_win_rate": 0.7156,
+   "mean_p_fav": 0.6522,
+   "gap": 0.0634
+  },
+  {
+   "label": "Bo5 estable",
+   "format": 5,
+   "transition": "estable",
+   "period": "test 2022-2026",
+   "n": 1598,
+   "brier": 0.183189,
+   "fav_win_rate": 0.7203,
+   "mean_p_fav": 0.6709,
+   "gap": 0.0494
+  }
+ ]
+}

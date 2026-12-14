@@ -1,0 +1,485 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "surface y winner_hand/loser_hand reales de la fuente; sin proxy",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "dura L-R",
+   "surface": "Hard",
+   "matchup": "L-R",
+   "period": "validación 2018-2021",
+   "n": 494,
+   "brier": 0.212195,
+   "fav_win_rate": 0.6235,
+   "mean_p_fav": 0.6306,
+   "gap": -0.0071
+  },
+  {
+   "label": "dura R-L",
+   "surface": "Hard",
+   "matchup": "R-L",
+   "period": "validación 2018-2021",
+   "n": 635,
+   "brier": 0.205041,
+   "fav_win_rate": 0.6819,
+   "mean_p_fav": 0.6503,
+   "gap": 0.0316
+  },
+  {
+   "label": "dura L-L",
+   "surface": "Hard",
+   "matchup": "L-L",
+   "period": "validación 2018-2021",
+   "n": 65,
+   "brier": 0.237518,
+   "fav_win_rate": 0.5385,
+   "mean_p_fav": 0.6444,
+   "gap": -0.1059
+  },
+  {
+   "label": "dura R-R",
+   "surface": "Hard",
+   "matchup": "R-R",
+   "period": "validación 2018-2021",
+   "n": 3958,
+   "brier": 0.213182,
+   "fav_win_rate": 0.6597,
+   "mean_p_fav": 0.645,
+   "gap": 0.0147
+  },
+  {
+   "label": "arcilla L-R",
+   "surface": "Clay",
+   "matchup": "L-R",
+   "period": "validación 2018-2021",
+   "n": 330,
+   "brier": 0.208725,
+   "fav_win_rate": 0.6576,
+   "mean_p_fav": 0.6383,
+   "gap": 0.0193
+  },
+  {
+   "label": "arcilla R-L",
+   "surface": "Clay",
+   "matchup": "R-L",
+   "period": "validación 2018-2021",
+   "n": 326,
+   "brier": 0.224947,
+   "fav_win_rate": 0.6319,
+   "mean_p_fav": 0.6231,
+   "gap": 0.0088
+  },
+  {
+   "label": "arcilla L-L",
+   "surface": "Clay",
+   "matchup": "L-L",
+   "period": "validación 2018-2021",
+   "n": 94,
+   "brier": 0.218434,
+   "fav_win_rate": 0.6277,
+   "mean_p_fav": 0.6216,
+   "gap": 0.0061
+  },
+  {
+   "label": "arcilla R-R",
+   "surface": "Clay",
+   "matchup": "R-R",
+   "period": "validación 2018-2021",
+   "n": 1687,
+   "brier": 0.218775,
+   "fav_win_rate": 0.6396,
+   "mean_p_fav": 0.6318,
+   "gap": 0.0078
+  },
+  {
+   "label": "hierba L-R",
+   "surface": "Grass",
+   "matchup": "L-R",
+   "period": "validación 2018-2021",
+   "n": 78,
+   "brier": 0.220031,
+   "fav_win_rate": 0.641,
+   "mean_p_fav": 0.6123,
+   "gap": 0.0287
+  },
+  {
+   "label": "hierba R-L",
+   "surface": "Grass",
+   "matchup": "R-L",
+   "period": "validación 2018-2021",
+   "n": 150,
+   "brier": 0.222212,
+   "fav_win_rate": 0.64,
+   "mean_p_fav": 0.643,
+   "gap": -0.003
+  },
+  {
+   "label": "hierba L-L",
+   "surface": "Grass",
+   "matchup": "L-L",
+   "period": "validación 2018-2021",
+   "n": 15,
+   "brier": 0.223009,
+   "fav_win_rate": 0.6,
+   "mean_p_fav": 0.6023,
+   "gap": -0.0023
+  },
+  {
+   "label": "hierba R-R",
+   "surface": "Grass",
+   "matchup": "R-R",
+   "period": "validación 2018-2021",
+   "n": 613,
+   "brier": 0.207932,
+   "fav_win_rate": 0.6754,
+   "mean_p_fav": 0.6363,
+   "gap": 0.0391
+  },
+  {
+   "label": "dura L-R",
+   "surface": "Hard",
+   "matchup": "L-R",
+   "period": "test 2022-2026",
+   "n": 723,
+   "brier": 0.224698,
+   "fav_win_rate": 0.6418,
+   "mean_p_fav": 0.6299,
+   "gap": 0.0119
+  },
+  {
+   "label": "dura R-L",
+   "surface": "Hard",
+   "matchup": "R-L",
+   "period": "test 2022-2026",
+   "n": 785,
+   "brier": 0.221165,
+   "fav_win_rate": 0.6357,
+   "mean_p_fav": 0.6547,
+   "gap": -0.019
+  },
+  {
+   "label": "dura L-L",
+   "surface": "Hard",
+   "matchup": "L-L",
+   "period": "test 2022-2026",
+   "n": 99,
+   "brier": 0.218281,
+   "fav_win_rate": 0.6162,
+   "mean_p_fav": 0.6392,
+   "gap": -0.023
+  },
+  {
+   "label": "dura R-R",
+   "surface": "Hard",
+   "matchup": "R-R",
+   "period": "test 2022-2026",
+   "n": 5030,
+   "brier": 0.209685,
+   "fav_win_rate": 0.6612,
+   "mean_p_fav": 0.65,
+   "gap": 0.0112
+  },
+  {
+   "label": "arcilla L-R",
+   "surface": "Clay",
+   "matchup": "L-R",
+   "period": "test 2022-2026",
+   "n": 352,
+   "brier": 0.226881,
+   "fav_win_rate": 0.5994,
+   "mean_p_fav": 0.608,
+   "gap": -0.0086
+  },
+  {
+   "label": "arcilla R-L",
+   "surface": "Clay",
+   "matchup": "R-L",
+   "period": "test 2022-2026",
+   "n": 445,
+   "brier": 0.20686,
+   "fav_win_rate": 0.6921,
+   "mean_p_fav": 0.6376,
+   "gap": 0.0545
+  },
+  {
+   "label": "arcilla L-L",
+   "surface": "Clay",
+   "matchup": "L-L",
+   "period": "test 2022-2026",
+   "n": 52,
+   "brier": 0.235733,
+   "fav_win_rate": 0.5192,
+   "mean_p_fav": 0.6234,
+   "gap": -0.1042
+  },
+  {
+   "label": "arcilla R-R",
+   "surface": "Clay",
+   "matchup": "R-R",
+   "period": "test 2022-2026",
+   "n": 2656,
+   "brier": 0.218037,
+   "fav_win_rate": 0.6363,
+   "mean_p_fav": 0.641,
+   "gap": -0.0047
+  },
+  {
+   "label": "hierba L-R",
+   "surface": "Grass",
+   "matchup": "L-R",
+   "period": "test 2022-2026",
+   "n": 121,
+   "brier": 0.217651,
+   "fav_win_rate": 0.6116,
+   "mean_p_fav": 0.6133,
+   "gap": -0.0017
+  },
+  {
+   "label": "hierba R-L",
+   "surface": "Grass",
+   "matchup": "R-L",
+   "period": "test 2022-2026",
+   "n": 149,
+   "brier": 0.216613,
+   "fav_win_rate": 0.6644,
+   "mean_p_fav": 0.6325,
+   "gap": 0.0319
+  },
+  {
+   "label": "hierba L-L",
+   "surface": "Grass",
+   "matchup": "L-L",
+   "period": "test 2022-2026",
+   "n": 20,
+   "brier": 0.222614,
+   "fav_win_rate": 0.65,
+   "mean_p_fav": 0.5858,
+   "gap": 0.0642
+  },
+  {
+   "label": "hierba R-R",
+   "surface": "Grass",
+   "matchup": "R-R",
+   "period": "test 2022-2026",
+   "n": 823,
+   "brier": 0.205795,
+   "fav_win_rate": 0.6865,
+   "mean_p_fav": 0.6391,
+   "gap": 0.0474
+  }
+ ],
+ "excluded_other": {
+  "validación 2018-2021": 0,
+  "test 2022-2026": 32
+ },
+ "bins": [
+  {
+   "label": "dura L-L",
+   "surface": "Hard",
+   "matchup": "L-L",
+   "period": "validación 2018-2021",
+   "n": 65,
+   "brier": 0.237518,
+   "fav_win_rate": 0.5385,
+   "mean_p_fav": 0.6444,
+   "gap": -0.1059
+  },
+  {
+   "label": "arcilla L-L",
+   "surface": "Clay",
+   "matchup": "L-L",
+   "period": "validación 2018-2021",
+   "n": 94,
+   "brier": 0.218434,
+   "fav_win_rate": 0.6277,
+   "mean_p_fav": 0.6216,
+   "gap": 0.0061
+  },
+  {
+   "label": "hierba L-L",
+   "surface": "Grass",
+   "matchup": "L-L",
+   "period": "validación 2018-2021",
+   "n": 15,
+   "brier": 0.223009,
+   "fav_win_rate": 0.6,
+   "mean_p_fav": 0.6023,
+   "gap": -0.0023
+  },
+  {
+   "label": "dura L-L",
+   "surface": "Hard",
+   "matchup": "L-L",
+   "period": "test 2022-2026",
+   "n": 99,
+   "brier": 0.218281,
+   "fav_win_rate": 0.6162,
+   "mean_p_fav": 0.6392,
+   "gap": -0.023
+  },
+  {
+   "label": "arcilla L-L",
+   "surface": "Clay",
+   "matchup": "L-L",
+   "period": "test 2022-2026",
+   "n": 52,
+   "brier": 0.235733,
+   "fav_win_rate": 0.5192,
+   "mean_p_fav": 0.6234,
+   "gap": -0.1042
+  },
+  {
+   "label": "hierba L-L",
+   "surface": "Grass",
+   "matchup": "L-L",
+   "period": "test 2022-2026",
+   "n": 20,
+   "brier": 0.222614,
+   "fav_win_rate": 0.65,
+   "mean_p_fav": 0.5858,
+   "gap": 0.0642
+  }
+ ],
+ "headline": [
+  {
+   "label": "dura L-R",
+   "surface": "Hard",
+   "matchup": "L-R",
+   "period": "test 2022-2026",
+   "n": 723,
+   "brier": 0.224698,
+   "fav_win_rate": 0.6418,
+   "mean_p_fav": 0.6299,
+   "gap": 0.0119
+  },
+  {
+   "label": "dura R-L",
+   "surface": "Hard",
+   "matchup": "R-L",
+   "period": "test 2022-2026",
+   "n": 785,
+   "brier": 0.221165,
+   "fav_win_rate": 0.6357,
+   "mean_p_fav": 0.6547,
+   "gap": -0.019
+  },
+  {
+   "label": "dura L-L",
+   "surface": "Hard",
+   "matchup": "L-L",
+   "period": "test 2022-2026",
+   "n": 99,
+   "brier": 0.218281,
+   "fav_win_rate": 0.6162,
+   "mean_p_fav": 0.6392,
+   "gap": -0.023
+  },
+  {
+   "label": "dura R-R",
+   "surface": "Hard",
+   "matchup": "R-R",
+   "period": "test 2022-2026",
+   "n": 5030,
+   "brier": 0.209685,
+   "fav_win_rate": 0.6612,
+   "mean_p_fav": 0.65,
+   "gap": 0.0112
+  },
+  {
+   "label": "arcilla L-R",
+   "surface": "Clay",
+   "matchup": "L-R",
+   "period": "test 2022-2026",
+   "n": 352,
+   "brier": 0.226881,
+   "fav_win_rate": 0.5994,
+   "mean_p_fav": 0.608,
+   "gap": -0.0086
+  },
+  {
+   "label": "arcilla R-L",
+   "surface": "Clay",
+   "matchup": "R-L",
+   "period": "test 2022-2026",
+   "n": 445,
+   "brier": 0.20686,
+   "fav_win_rate": 0.6921,
+   "mean_p_fav": 0.6376,
+   "gap": 0.0545
+  },
+  {
+   "label": "arcilla L-L",
+   "surface": "Clay",
+   "matchup": "L-L",
+   "period": "test 2022-2026",
+   "n": 52,
+   "brier": 0.235733,
+   "fav_win_rate": 0.5192,
+   "mean_p_fav": 0.6234,
+   "gap": -0.1042
+  },
+  {
+   "label": "arcilla R-R",
+   "surface": "Clay",
+   "matchup": "R-R",
+   "period": "test 2022-2026",
+   "n": 2656,
+   "brier": 0.218037,
+   "fav_win_rate": 0.6363,
+   "mean_p_fav": 0.641,
+   "gap": -0.0047
+  },
+  {
+   "label": "hierba L-R",
+   "surface": "Grass",
+   "matchup": "L-R",
+   "period": "test 2022-2026",
+   "n": 121,
+   "brier": 0.217651,
+   "fav_win_rate": 0.6116,
+   "mean_p_fav": 0.6133,
+   "gap": -0.0017
+  },
+  {
+   "label": "hierba R-L",
+   "surface": "Grass",
+   "matchup": "R-L",
+   "period": "test 2022-2026",
+   "n": 149,
+   "brier": 0.216613,
+   "fav_win_rate": 0.6644,
+   "mean_p_fav": 0.6325,
+   "gap": 0.0319
+  },
+  {
+   "label": "hierba L-L",
+   "surface": "Grass",
+   "matchup": "L-L",
+   "period": "test 2022-2026",
+   "n": 20,
+   "brier": 0.222614,
+   "fav_win_rate": 0.65,
+   "mean_p_fav": 0.5858,
+   "gap": 0.0642
+  },
+  {
+   "label": "hierba R-R",
+   "surface": "Grass",
+   "matchup": "R-R",
+   "period": "test 2022-2026",
+   "n": 823,
+   "brier": 0.205795,
+   "fav_win_rate": 0.6865,
+   "mean_p_fav": 0.6391,
+   "gap": 0.0474
+  }
+ ]
+}

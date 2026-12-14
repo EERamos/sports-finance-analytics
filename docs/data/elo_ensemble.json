@@ -1,0 +1,84 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, vía espejo Aneeshers/tennis-sackmann-archive (caché repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "cutoff": "2026-05-25",
+ "matches": 31860,
+ "stack": "K=24 + decaimiento H=8 + margen alfa=0,4 + superficie w=0,4",
+ "rank_model": "logit(p) = beta * ln(rank_rival / rank_propio)",
+ "beta": 0.5,
+ "weight": 0.15,
+ "validation": {
+  "period": "2018-2021",
+  "n": 8445,
+  "missing_rank": 20
+ },
+ "test": {
+  "period": "2022-2026",
+  "n": 11287,
+  "missing_rank": 18
+ },
+ "p_correlation_test": 0.8054,
+ "rows": [
+  {
+   "method": "Elo final solo (ola 18)",
+   "val_brier": 0.216,
+   "val_log_loss": 0.61934,
+   "test_brier": 0.21555,
+   "test_log_loss": 0.6188,
+   "test_accuracy": 0.6481
+  },
+  {
+   "method": "ranking solo (beta=0,50)",
+   "val_brier": 0.2231,
+   "val_log_loss": 0.63547,
+   "test_brier": 0.22222,
+   "test_log_loss": 0.63437,
+   "test_accuracy": 0.6351
+  },
+  {
+   "method": "ensamble w=0,15 (validación)",
+   "val_brier": 0.21584,
+   "val_log_loss": 0.61904,
+   "test_brier": 0.21513,
+   "test_log_loss": 0.61795,
+   "test_accuracy": 0.6508
+  }
+ ],
+ "weight_curve": [
+  {
+   "w": 0.0,
+   "val_brier": 0.216,
+   "test_brier": 0.21555
+  },
+  {
+   "w": 0.1,
+   "val_brier": 0.21585,
+   "test_brier": 0.21521
+  },
+  {
+   "w": 0.15,
+   "val_brier": 0.21584,
+   "test_brier": 0.21513
+  },
+  {
+   "w": 0.2,
+   "val_brier": 0.21589,
+   "test_brier": 0.2151
+  },
+  {
+   "w": 0.3,
+   "val_brier": 0.21612,
+   "test_brier": 0.21521
+  },
+  {
+   "w": 0.5,
+   "val_brier": 0.21715,
+   "test_brier": 0.2161
+  },
+  {
+   "w": 1.0,
+   "val_brier": 0.2231,
+   "test_brier": 0.22222
+  }
+ ]
+}

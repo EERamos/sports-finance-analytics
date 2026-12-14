@@ -1,0 +1,349 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "best_of real; temporada = trimestre de calendario del inicio del torneo (tourney_date es fecha de inicio, no dia de cada partido)",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "Bo3 ene-mar",
+   "format": 3,
+   "season": "ene-mar",
+   "period": "validación 2018-2021",
+   "n": 2071,
+   "brier": 0.224783,
+   "fav_win_rate": 0.6282,
+   "mean_p_fav": 0.6347,
+   "gap": -0.0065
+  },
+  {
+   "label": "Bo3 abr-jun",
+   "format": 3,
+   "season": "abr-jun",
+   "period": "validación 2018-2021",
+   "n": 1610,
+   "brier": 0.222469,
+   "fav_win_rate": 0.6311,
+   "mean_p_fav": 0.6276,
+   "gap": 0.0035
+  },
+  {
+   "label": "Bo3 jul-sep",
+   "format": 3,
+   "season": "jul-sep",
+   "period": "validación 2018-2021",
+   "n": 1743,
+   "brier": 0.227473,
+   "fav_win_rate": 0.6145,
+   "mean_p_fav": 0.6248,
+   "gap": -0.0103
+  },
+  {
+   "label": "Bo3 oct-dic",
+   "format": 3,
+   "season": "oct-dic",
+   "period": "validación 2018-2021",
+   "n": 1287,
+   "brier": 0.208514,
+   "fav_win_rate": 0.676,
+   "mean_p_fav": 0.6418,
+   "gap": 0.0342
+  },
+  {
+   "label": "Bo5 ene-mar",
+   "format": 5,
+   "season": "ene-mar",
+   "period": "validación 2018-2021",
+   "n": 459,
+   "brier": 0.179585,
+   "fav_win_rate": 0.719,
+   "mean_p_fav": 0.6797,
+   "gap": 0.0393
+  },
+  {
+   "label": "Bo5 abr-jun",
+   "format": 5,
+   "season": "abr-jun",
+   "period": "validación 2018-2021",
+   "n": 466,
+   "brier": 0.175618,
+   "fav_win_rate": 0.7575,
+   "mean_p_fav": 0.6645,
+   "gap": 0.093
+  },
+  {
+   "label": "Bo5 jul-sep",
+   "format": 5,
+   "season": "jul-sep",
+   "period": "validación 2018-2021",
+   "n": 809,
+   "brier": 0.191037,
+   "fav_win_rate": 0.712,
+   "mean_p_fav": 0.6664,
+   "gap": 0.0456
+  },
+  {
+   "label": "Bo3 ene-mar",
+   "format": 3,
+   "season": "ene-mar",
+   "period": "test 2022-2026",
+   "n": 3215,
+   "brier": 0.218124,
+   "fav_win_rate": 0.6445,
+   "mean_p_fav": 0.6422,
+   "gap": 0.0023
+  },
+  {
+   "label": "Bo3 abr-jun",
+   "format": 3,
+   "season": "abr-jun",
+   "period": "test 2022-2026",
+   "n": 2498,
+   "brier": 0.220153,
+   "fav_win_rate": 0.6393,
+   "mean_p_fav": 0.6348,
+   "gap": 0.0045
+  },
+  {
+   "label": "Bo3 jul-sep",
+   "format": 3,
+   "season": "jul-sep",
+   "period": "test 2022-2026",
+   "n": 2111,
+   "brier": 0.226756,
+   "fav_win_rate": 0.6139,
+   "mean_p_fav": 0.6309,
+   "gap": -0.017
+  },
+  {
+   "label": "Bo3 oct-dic",
+   "format": 3,
+   "season": "oct-dic",
+   "period": "test 2022-2026",
+   "n": 1421,
+   "brier": 0.216612,
+   "fav_win_rate": 0.6488,
+   "mean_p_fav": 0.6456,
+   "gap": 0.0032
+  },
+  {
+   "label": "Bo5 ene-mar",
+   "format": 5,
+   "season": "ene-mar",
+   "period": "test 2022-2026",
+   "n": 553,
+   "brier": 0.178289,
+   "fav_win_rate": 0.7396,
+   "mean_p_fav": 0.6774,
+   "gap": 0.0622
+  },
+  {
+   "label": "Bo5 abr-jun",
+   "format": 5,
+   "season": "abr-jun",
+   "period": "test 2022-2026",
+   "n": 775,
+   "brier": 0.186051,
+   "fav_win_rate": 0.7213,
+   "mean_p_fav": 0.661,
+   "gap": 0.0603
+  },
+  {
+   "label": "Bo5 jul-sep",
+   "format": 5,
+   "season": "jul-sep",
+   "period": "test 2022-2026",
+   "n": 670,
+   "brier": 0.183925,
+   "fav_win_rate": 0.7134,
+   "mean_p_fav": 0.6683,
+   "gap": 0.0451
+  },
+  {
+   "label": "Bo5 oct-dic",
+   "format": 5,
+   "season": "oct-dic",
+   "period": "test 2022-2026",
+   "n": 44,
+   "brier": 0.227271,
+   "fav_win_rate": 0.6364,
+   "mean_p_fav": 0.6221,
+   "gap": 0.0143
+  }
+ ],
+ "bins": [
+  {
+   "label": "Bo5 ene-mar",
+   "format": 5,
+   "season": "ene-mar",
+   "period": "validación 2018-2021",
+   "n": 459,
+   "brier": 0.179585,
+   "fav_win_rate": 0.719,
+   "mean_p_fav": 0.6797,
+   "gap": 0.0393
+  },
+  {
+   "label": "Bo5 abr-jun",
+   "format": 5,
+   "season": "abr-jun",
+   "period": "validación 2018-2021",
+   "n": 466,
+   "brier": 0.175618,
+   "fav_win_rate": 0.7575,
+   "mean_p_fav": 0.6645,
+   "gap": 0.093
+  },
+  {
+   "label": "Bo5 jul-sep",
+   "format": 5,
+   "season": "jul-sep",
+   "period": "validación 2018-2021",
+   "n": 809,
+   "brier": 0.191037,
+   "fav_win_rate": 0.712,
+   "mean_p_fav": 0.6664,
+   "gap": 0.0456
+  },
+  {
+   "label": "Bo5 ene-mar",
+   "format": 5,
+   "season": "ene-mar",
+   "period": "test 2022-2026",
+   "n": 553,
+   "brier": 0.178289,
+   "fav_win_rate": 0.7396,
+   "mean_p_fav": 0.6774,
+   "gap": 0.0622
+  },
+  {
+   "label": "Bo5 abr-jun",
+   "format": 5,
+   "season": "abr-jun",
+   "period": "test 2022-2026",
+   "n": 775,
+   "brier": 0.186051,
+   "fav_win_rate": 0.7213,
+   "mean_p_fav": 0.661,
+   "gap": 0.0603
+  },
+  {
+   "label": "Bo5 jul-sep",
+   "format": 5,
+   "season": "jul-sep",
+   "period": "test 2022-2026",
+   "n": 670,
+   "brier": 0.183925,
+   "fav_win_rate": 0.7134,
+   "mean_p_fav": 0.6683,
+   "gap": 0.0451
+  },
+  {
+   "label": "Bo5 oct-dic",
+   "format": 5,
+   "season": "oct-dic",
+   "period": "test 2022-2026",
+   "n": 44,
+   "brier": 0.227271,
+   "fav_win_rate": 0.6364,
+   "mean_p_fav": 0.6221,
+   "gap": 0.0143
+  }
+ ],
+ "headline": [
+  {
+   "label": "Bo3 ene-mar",
+   "format": 3,
+   "season": "ene-mar",
+   "period": "test 2022-2026",
+   "n": 3215,
+   "brier": 0.218124,
+   "fav_win_rate": 0.6445,
+   "mean_p_fav": 0.6422,
+   "gap": 0.0023
+  },
+  {
+   "label": "Bo3 abr-jun",
+   "format": 3,
+   "season": "abr-jun",
+   "period": "test 2022-2026",
+   "n": 2498,
+   "brier": 0.220153,
+   "fav_win_rate": 0.6393,
+   "mean_p_fav": 0.6348,
+   "gap": 0.0045
+  },
+  {
+   "label": "Bo3 jul-sep",
+   "format": 3,
+   "season": "jul-sep",
+   "period": "test 2022-2026",
+   "n": 2111,
+   "brier": 0.226756,
+   "fav_win_rate": 0.6139,
+   "mean_p_fav": 0.6309,
+   "gap": -0.017
+  },
+  {
+   "label": "Bo3 oct-dic",
+   "format": 3,
+   "season": "oct-dic",
+   "period": "test 2022-2026",
+   "n": 1421,
+   "brier": 0.216612,
+   "fav_win_rate": 0.6488,
+   "mean_p_fav": 0.6456,
+   "gap": 0.0032
+  },
+  {
+   "label": "Bo5 ene-mar",
+   "format": 5,
+   "season": "ene-mar",
+   "period": "test 2022-2026",
+   "n": 553,
+   "brier": 0.178289,
+   "fav_win_rate": 0.7396,
+   "mean_p_fav": 0.6774,
+   "gap": 0.0622
+  },
+  {
+   "label": "Bo5 abr-jun",
+   "format": 5,
+   "season": "abr-jun",
+   "period": "test 2022-2026",
+   "n": 775,
+   "brier": 0.186051,
+   "fav_win_rate": 0.7213,
+   "mean_p_fav": 0.661,
+   "gap": 0.0603
+  },
+  {
+   "label": "Bo5 jul-sep",
+   "format": 5,
+   "season": "jul-sep",
+   "period": "test 2022-2026",
+   "n": 670,
+   "brier": 0.183925,
+   "fav_win_rate": 0.7134,
+   "mean_p_fav": 0.6683,
+   "gap": 0.0451
+  },
+  {
+   "label": "Bo5 oct-dic",
+   "format": 5,
+   "season": "oct-dic",
+   "period": "test 2022-2026",
+   "n": 44,
+   "brier": 0.227271,
+   "fav_win_rate": 0.6364,
+   "mean_p_fav": 0.6221,
+   "gap": 0.0143
+  }
+ ]
+}

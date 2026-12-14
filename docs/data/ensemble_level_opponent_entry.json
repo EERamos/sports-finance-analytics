@@ -1,0 +1,518 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "sin proxy: tourney_level real (G/M/A, Otros D/F/O agrupados como ola 31); winner_entry/loser_entry del rival (no favorito) reales de la fuente; Otros rival Q/WC/LL vacias en ambos periodos, declarado",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "Grand Slam (G) rival directo",
+   "level": "G",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 1410,
+   "brier": 0.183252,
+   "fav_win_rate": 0.727,
+   "mean_p_fav": 0.6662,
+   "gap": 0.0608
+  },
+  {
+   "label": "Grand Slam (G) rival Q",
+   "level": "G",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 190,
+   "brier": 0.190574,
+   "fav_win_rate": 0.7211,
+   "mean_p_fav": 0.6871,
+   "gap": 0.034
+  },
+  {
+   "label": "Grand Slam (G) rival WC",
+   "level": "G",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 55,
+   "brier": 0.19091,
+   "fav_win_rate": 0.6727,
+   "mean_p_fav": 0.6867,
+   "gap": -0.014
+  },
+  {
+   "label": "Grand Slam (G) rival LL",
+   "level": "G",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 42,
+   "brier": 0.162201,
+   "fav_win_rate": 0.8095,
+   "mean_p_fav": 0.6759,
+   "gap": 0.1336
+  },
+  {
+   "label": "Masters 1000 (M) rival directo",
+   "level": "M",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 1248,
+   "brier": 0.219479,
+   "fav_win_rate": 0.6378,
+   "mean_p_fav": 0.6471,
+   "gap": -0.0093
+  },
+  {
+   "label": "Masters 1000 (M) rival Q",
+   "level": "M",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 299,
+   "brier": 0.217064,
+   "fav_win_rate": 0.6388,
+   "mean_p_fav": 0.6698,
+   "gap": -0.031
+  },
+  {
+   "label": "Masters 1000 (M) rival WC",
+   "level": "M",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 101,
+   "brier": 0.192724,
+   "fav_win_rate": 0.6832,
+   "mean_p_fav": 0.6755,
+   "gap": 0.0077
+  },
+  {
+   "label": "Masters 1000 (M) rival LL",
+   "level": "M",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 52,
+   "brier": 0.205591,
+   "fav_win_rate": 0.75,
+   "mean_p_fav": 0.6692,
+   "gap": 0.0808
+  },
+  {
+   "label": "ATP 250/500 (A) rival directo",
+   "level": "A",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 3327,
+   "brier": 0.225106,
+   "fav_win_rate": 0.6267,
+   "mean_p_fav": 0.6149,
+   "gap": 0.0118
+  },
+  {
+   "label": "ATP 250/500 (A) rival Q",
+   "level": "A",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 685,
+   "brier": 0.224617,
+   "fav_win_rate": 0.6161,
+   "mean_p_fav": 0.6435,
+   "gap": -0.0274
+  },
+  {
+   "label": "ATP 250/500 (A) rival WC",
+   "level": "A",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 341,
+   "brier": 0.221012,
+   "fav_win_rate": 0.651,
+   "mean_p_fav": 0.6467,
+   "gap": 0.0043
+  },
+  {
+   "label": "ATP 250/500 (A) rival LL",
+   "level": "A",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 179,
+   "brier": 0.216162,
+   "fav_win_rate": 0.6704,
+   "mean_p_fav": 0.6532,
+   "gap": 0.0172
+  },
+  {
+   "label": "Otros (D/F/O) rival directo",
+   "level": "X",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 341,
+   "brier": 0.207252,
+   "fav_win_rate": 0.6774,
+   "mean_p_fav": 0.6411,
+   "gap": 0.0363
+  },
+  {
+   "label": "Grand Slam (G) rival directo",
+   "level": "G",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 1670,
+   "brier": 0.181064,
+   "fav_win_rate": 0.7299,
+   "mean_p_fav": 0.6641,
+   "gap": 0.0658
+  },
+  {
+   "label": "Grand Slam (G) rival Q",
+   "level": "G",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 192,
+   "brier": 0.184866,
+   "fav_win_rate": 0.6771,
+   "mean_p_fav": 0.6923,
+   "gap": -0.0152
+  },
+  {
+   "label": "Grand Slam (G) rival WC",
+   "level": "G",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 92,
+   "brier": 0.210586,
+   "fav_win_rate": 0.6739,
+   "mean_p_fav": 0.6799,
+   "gap": -0.006
+  },
+  {
+   "label": "Grand Slam (G) rival LL",
+   "level": "G",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 48,
+   "brier": 0.21156,
+   "fav_win_rate": 0.75,
+   "mean_p_fav": 0.6801,
+   "gap": 0.0699
+  },
+  {
+   "label": "Masters 1000 (M) rival directo",
+   "level": "M",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 2127,
+   "brier": 0.215781,
+   "fav_win_rate": 0.6521,
+   "mean_p_fav": 0.6446,
+   "gap": 0.0075
+  },
+  {
+   "label": "Masters 1000 (M) rival Q",
+   "level": "M",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 474,
+   "brier": 0.22966,
+   "fav_win_rate": 0.616,
+   "mean_p_fav": 0.6789,
+   "gap": -0.0629
+  },
+  {
+   "label": "Masters 1000 (M) rival WC",
+   "level": "M",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 152,
+   "brier": 0.221684,
+   "fav_win_rate": 0.6579,
+   "mean_p_fav": 0.6562,
+   "gap": 0.0017
+  },
+  {
+   "label": "Masters 1000 (M) rival LL",
+   "level": "M",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 108,
+   "brier": 0.224599,
+   "fav_win_rate": 0.6481,
+   "mean_p_fav": 0.6655,
+   "gap": -0.0174
+  },
+  {
+   "label": "ATP 250/500 (A) rival directo",
+   "level": "A",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 4124,
+   "brier": 0.223786,
+   "fav_win_rate": 0.6232,
+   "mean_p_fav": 0.6236,
+   "gap": -0.0004
+  },
+  {
+   "label": "ATP 250/500 (A) rival Q",
+   "level": "A",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 863,
+   "brier": 0.222556,
+   "fav_win_rate": 0.6373,
+   "mean_p_fav": 0.6527,
+   "gap": -0.0154
+  },
+  {
+   "label": "ATP 250/500 (A) rival WC",
+   "level": "A",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 487,
+   "brier": 0.209692,
+   "fav_win_rate": 0.6591,
+   "mean_p_fav": 0.6444,
+   "gap": 0.0147
+  },
+  {
+   "label": "ATP 250/500 (A) rival LL",
+   "level": "A",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 237,
+   "brier": 0.213324,
+   "fav_win_rate": 0.6582,
+   "mean_p_fav": 0.6568,
+   "gap": 0.0014
+  },
+  {
+   "label": "Otros (D/F/O) rival directo",
+   "level": "X",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 508,
+   "brier": 0.213662,
+   "fav_win_rate": 0.6496,
+   "mean_p_fav": 0.6429,
+   "gap": 0.0067
+  }
+ ],
+ "excluded_other": {
+  "validación 2018-2021": 175,
+  "test 2022-2026": 205
+ },
+ "bins": [
+  {
+   "label": "Grand Slam (G) rival Q",
+   "level": "G",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 190,
+   "brier": 0.190574,
+   "fav_win_rate": 0.7211,
+   "mean_p_fav": 0.6871,
+   "gap": 0.034
+  },
+  {
+   "label": "Masters 1000 (M) rival Q",
+   "level": "M",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 299,
+   "brier": 0.217064,
+   "fav_win_rate": 0.6388,
+   "mean_p_fav": 0.6698,
+   "gap": -0.031
+  },
+  {
+   "label": "ATP 250/500 (A) rival Q",
+   "level": "A",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 685,
+   "brier": 0.224617,
+   "fav_win_rate": 0.6161,
+   "mean_p_fav": 0.6435,
+   "gap": -0.0274
+  },
+  {
+   "label": "Grand Slam (G) rival Q",
+   "level": "G",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 192,
+   "brier": 0.184866,
+   "fav_win_rate": 0.6771,
+   "mean_p_fav": 0.6923,
+   "gap": -0.0152
+  },
+  {
+   "label": "Masters 1000 (M) rival Q",
+   "level": "M",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 474,
+   "brier": 0.22966,
+   "fav_win_rate": 0.616,
+   "mean_p_fav": 0.6789,
+   "gap": -0.0629
+  },
+  {
+   "label": "ATP 250/500 (A) rival Q",
+   "level": "A",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 863,
+   "brier": 0.222556,
+   "fav_win_rate": 0.6373,
+   "mean_p_fav": 0.6527,
+   "gap": -0.0154
+  }
+ ],
+ "headline": [
+  {
+   "label": "Grand Slam (G) rival directo",
+   "level": "G",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 1670,
+   "brier": 0.181064,
+   "fav_win_rate": 0.7299,
+   "mean_p_fav": 0.6641,
+   "gap": 0.0658
+  },
+  {
+   "label": "Grand Slam (G) rival Q",
+   "level": "G",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 192,
+   "brier": 0.184866,
+   "fav_win_rate": 0.6771,
+   "mean_p_fav": 0.6923,
+   "gap": -0.0152
+  },
+  {
+   "label": "Grand Slam (G) rival WC",
+   "level": "G",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 92,
+   "brier": 0.210586,
+   "fav_win_rate": 0.6739,
+   "mean_p_fav": 0.6799,
+   "gap": -0.006
+  },
+  {
+   "label": "Grand Slam (G) rival LL",
+   "level": "G",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 48,
+   "brier": 0.21156,
+   "fav_win_rate": 0.75,
+   "mean_p_fav": 0.6801,
+   "gap": 0.0699
+  },
+  {
+   "label": "Masters 1000 (M) rival directo",
+   "level": "M",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 2127,
+   "brier": 0.215781,
+   "fav_win_rate": 0.6521,
+   "mean_p_fav": 0.6446,
+   "gap": 0.0075
+  },
+  {
+   "label": "Masters 1000 (M) rival Q",
+   "level": "M",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 474,
+   "brier": 0.22966,
+   "fav_win_rate": 0.616,
+   "mean_p_fav": 0.6789,
+   "gap": -0.0629
+  },
+  {
+   "label": "Masters 1000 (M) rival WC",
+   "level": "M",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 152,
+   "brier": 0.221684,
+   "fav_win_rate": 0.6579,
+   "mean_p_fav": 0.6562,
+   "gap": 0.0017
+  },
+  {
+   "label": "Masters 1000 (M) rival LL",
+   "level": "M",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 108,
+   "brier": 0.224599,
+   "fav_win_rate": 0.6481,
+   "mean_p_fav": 0.6655,
+   "gap": -0.0174
+  },
+  {
+   "label": "ATP 250/500 (A) rival directo",
+   "level": "A",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 4124,
+   "brier": 0.223786,
+   "fav_win_rate": 0.6232,
+   "mean_p_fav": 0.6236,
+   "gap": -0.0004
+  },
+  {
+   "label": "ATP 250/500 (A) rival Q",
+   "level": "A",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 863,
+   "brier": 0.222556,
+   "fav_win_rate": 0.6373,
+   "mean_p_fav": 0.6527,
+   "gap": -0.0154
+  },
+  {
+   "label": "ATP 250/500 (A) rival WC",
+   "level": "A",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 487,
+   "brier": 0.209692,
+   "fav_win_rate": 0.6591,
+   "mean_p_fav": 0.6444,
+   "gap": 0.0147
+  },
+  {
+   "label": "ATP 250/500 (A) rival LL",
+   "level": "A",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 237,
+   "brier": 0.213324,
+   "fav_win_rate": 0.6582,
+   "mean_p_fav": 0.6568,
+   "gap": 0.0014
+  },
+  {
+   "label": "Otros (D/F/O) rival directo",
+   "level": "X",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 508,
+   "brier": 0.213662,
+   "fav_win_rate": 0.6496,
+   "mean_p_fav": 0.6429,
+   "gap": 0.0067
+  }
+ ]
+}

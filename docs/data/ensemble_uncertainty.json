@@ -1,0 +1,112 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, vía espejo Aneeshers/tennis-sackmann-archive (caché repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "cutoff": "2026-05-25",
+ "matches": 31860,
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "bootstrap": {
+  "b": 5000,
+  "seed": 42,
+  "paired": true,
+  "interval": "percentile"
+ },
+ "rows": [
+  {
+   "period": "test 2022-2026",
+   "base": "Elo solo (ola 18)",
+   "n": 11287,
+   "brier_grand": 0.21385,
+   "brier_base": 0.21555,
+   "gain": 0.001704,
+   "boot_se": 0.000414,
+   "ci90": [
+    0.001042,
+    0.002385
+   ],
+   "ci95": [
+    0.000916,
+    0.002497
+   ],
+   "ci99": [
+    0.000676,
+    0.002768
+   ],
+   "p_gain_le_zero": 0.0
+  },
+  {
+   "period": "test 2022-2026",
+   "base": "Elo + saque/resto (ola 21)",
+   "n": 11287,
+   "brier_grand": 0.21385,
+   "brier_base": 0.21393,
+   "gain": 7.9e-05,
+   "boot_se": 4.6e-05,
+   "ci90": [
+    2e-06,
+    0.000155
+   ],
+   "ci95": [
+    -1.1e-05,
+    0.000171
+   ],
+   "ci99": [
+    -3.9e-05,
+    0.000196
+   ],
+   "p_gain_le_zero": 0.0458
+  },
+  {
+   "period": "validación 2018-2021",
+   "base": "Elo solo (ola 18)",
+   "n": 8445,
+   "brier_grand": 0.21402,
+   "brier_base": 0.216,
+   "gain": 0.001987,
+   "boot_se": 0.000462,
+   "ci90": [
+    0.001234,
+    0.002775
+   ],
+   "ci95": [
+    0.001094,
+    0.002902
+   ],
+   "ci99": [
+    0.000837,
+    0.003178
+   ],
+   "p_gain_le_zero": 0.0
+  },
+  {
+   "period": "validación 2018-2021",
+   "base": "Elo + saque/resto (ola 21)",
+   "n": 8445,
+   "brier_grand": 0.21402,
+   "brier_base": 0.21402,
+   "gain": 4e-06,
+   "boot_se": 4.9e-05,
+   "ci90": [
+    -7.7e-05,
+    8.5e-05
+   ],
+   "ci95": [
+    -9.2e-05,
+    0.0001
+   ],
+   "ci99": [
+    -0.000125,
+    0.000128
+   ],
+   "p_gain_le_zero": 0.4632
+  }
+ ],
+ "missing_rank": {
+  "val": 20,
+  "test": 18
+ },
+ "missing_serve_stats": 1424
+}

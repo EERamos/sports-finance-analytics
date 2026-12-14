@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Actualización 13 dic 2026 · Deporte × Finanzas</title>
+<meta name="description" content="Digest del refresco del 13 de diciembre de 2026: rotación sectorial defensiva, curva VIX en contango suave, carry del peso corto, NFL semana 14 parcial, NBA y cierre de F1.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.wrap{max-width:980px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 48px}
+h1{font-family:"Fraunces",serif;font-weight:900;font-size:clamp(36px,6vw,62px);line-height:1.03;margin:28px 0 14px;max-width:18ch}
+.lede-p{font-size:21px;max-width:62ch}.note{font-size:16px;opacity:.8;max-width:70ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:28px 0}
+.card{border:1px solid currentColor;padding:18px}
+.card h2{font-family:"Fraunces",serif;font-size:26px;margin:0 0 8px}
+.card b{font-family:"Fraunces",serif;font-size:32px;display:block;line-height:1.1}
+.mono{font-family:"IBM Plex Mono",monospace;font-size:.9em}
+</style></head>
+<body>
+<main class="wrap">
+<p class="mono">Deporte × Finanzas · <a href="index.html">Inicio</a> · <span id="dateline"></span></p>
+<h1>Refresco del 13 de diciembre</h1>
+<p class="lede-p">Cada fuente llega hasta donde llega. Los mercados cerraron el
+viernes, la NFL va a mitad de domingo y la F1 ya terminó. Aquí está el resumen;
+el detalle, con método y licencias, vive en cada repo.</p>
+<div class="cards" id="cards"></div>
+<p class="note">Fuentes gratuitas: yfinance y FRED (finanzas); nflverse,
+BoxScore Lab CC BY 4.0 y Jolpica-F1 CC BY-NC-SA 4.0 (deporte). Educación, no
+consejo de inversión ni de apuesta. Reproducir:
+<span class="mono">python3 tools/build_actualizacion.py</span> tras refrescar
+los repos hermanos.</p>
+</main>
+<script src="actualizacion-data.js"></script>
+<script>
+const D=window.ACTUALIZACION,F=D.finance,S=D.sports;
+document.getElementById("dateline").textContent=
+ `corte de mercado ${D.meta.market_cutoff} · refrescado ${D.meta.refreshed_utc.slice(0,10)}`;
+const pc=v=>(v>0?"+":"")+v.toFixed(2)+"%";
+document.getElementById("cards").innerHTML=`
+<article class="card"><h2>Mercados (EN)</h2>
+<b>${F.leader.ticker} ${pc(F.leader.r3m)}</b>
+<p>Salud lidera a 3 meses; tecnología (${F.laggard.ticker}) cae ${pc(F.laggard.r3m)}
+y el SPY ${pc(F.spy_r3m)}. VIX en ${F.vix.toFixed(2)} con la curva todavía en
+contango (+${F.vix_slope.toFixed(2)}). El carry del peso paga
+${F.mxn_diff_pp.toFixed(2)} pp (dato FRED de ${F.mxn_diff_asof}) contra una
+depreciación de ${pc(F.mxn_spot_12m_pct)} en 12 meses.</p>
+<p><a href="${F.url}">Leer el análisis completo</a></p></article>
+<article class="card"><h2>Deporte</h2>
+<b>${S.nba_best} ${S.nba_record}</b>
+<p>San Antonio manda en la NBA. En la NFL entraron ${S.nfl_games_in} partidos de
+la semana ${S.nfl_week} y ${S.nfl_top_team} trae la mejor diferencia de EPA
+(+${S.nfl_top_diff.toFixed(3)}), con la semana aún incompleta. La F1 cerró con
+${S.f1_champion} campeón por ${S.f1_margin} puntos.</p>
+<p><a href="${S.url}">Leer la actualización deportiva</a></p></article>`;
+</script>
+</body></html>

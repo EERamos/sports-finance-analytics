@@ -1,0 +1,115 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, vía espejo Aneeshers/tennis-sackmann-archive (caché repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "cutoff": "2026-05-25",
+ "matches": 31860,
+ "missing_serve_stats": 1424,
+ "stack": "K=24 + decaimiento H=8 + margen alfa=0,4 + superficie w=0,4",
+ "inherited": "beta_rank=0,50 (ola 20); k_SR=0,4, beta_SR=21,5 (ola 21)",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "validation": {
+  "period": "2018-2021",
+  "n": 8445,
+  "missing_rank": 20
+ },
+ "test": {
+  "period": "2022-2026",
+  "n": 11287,
+  "missing_rank": 18
+ },
+ "rows": [
+  {
+   "method": "Elo final solo (ola 18)",
+   "weights": {
+    "elo": 1.0,
+    "rank": 0.0,
+    "serve_return": 0.0
+   },
+   "val_brier": 0.216,
+   "val_log_loss": 0.61934,
+   "test_brier": 0.21555,
+   "test_log_loss": 0.6188,
+   "test_accuracy": 0.6481
+  },
+  {
+   "method": "Elo + ranking w=0,15 (ola 20)",
+   "weights": {
+    "elo": 0.85,
+    "rank": 0.15,
+    "serve_return": 0.0
+   },
+   "val_brier": 0.21584,
+   "val_log_loss": 0.61904,
+   "test_brier": 0.21513,
+   "test_log_loss": 0.61795,
+   "test_accuracy": 0.6508
+  },
+  {
+   "method": "Elo + saque/resto w=0,45 (ola 21)",
+   "weights": {
+    "elo": 0.55,
+    "rank": 0.0,
+    "serve_return": 0.45
+   },
+   "val_brier": 0.21402,
+   "val_log_loss": 0.61509,
+   "test_brier": 0.21393,
+   "test_log_loss": 0.61543,
+   "test_accuracy": 0.6523
+  },
+  {
+   "method": "gran ensamble (validación)",
+   "weights": {
+    "elo": 0.5,
+    "rank": 0.05,
+    "serve_return": 0.45
+   },
+   "val_brier": 0.21402,
+   "val_log_loss": 0.61513,
+   "test_brier": 0.21385,
+   "test_log_loss": 0.61532,
+   "test_accuracy": 0.6522
+  }
+ ],
+ "weight_ladder": [
+  {
+   "w_rank": 0.0,
+   "val_brier": 0.21402,
+   "test_brier": 0.21393
+  },
+  {
+   "w_rank": 0.05,
+   "val_brier": 0.21402,
+   "test_brier": 0.21385
+  },
+  {
+   "w_rank": 0.1,
+   "val_brier": 0.21406,
+   "test_brier": 0.21383
+  },
+  {
+   "w_rank": 0.15,
+   "val_brier": 0.21415,
+   "test_brier": 0.21386
+  },
+  {
+   "w_rank": 0.2,
+   "val_brier": 0.21429,
+   "test_brier": 0.21395
+  },
+  {
+   "w_rank": 0.3,
+   "val_brier": 0.21471,
+   "test_brier": 0.21429
+  }
+ ],
+ "p_correlations_test": {
+  "elo_rank": 0.8054,
+  "elo_sr": 0.8364,
+  "rank_sr": 0.7019
+ }
+}

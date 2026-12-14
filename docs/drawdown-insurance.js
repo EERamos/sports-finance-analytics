@@ -77,8 +77,10 @@ if(typeof document!=="undefined"){
       +"× · se dispara "+fmt(a.stop.pTrigger*100)+" %";
     $("out-dd-p50").textContent=fmt(a.none.pDd50*100)+" % → "
       +fmt(a.trail.pDd50*100)+" % (trailing)";
-    $("out-dd-cost").textContent=fmt(a.trail.growthCostPct)
-      +" % trailing · "+fmt(a.stop.growthCostPct)+" % stop-loss";
+    $("out-dd-cost").textContent=isFinite(a.trail.growthCostPct)
+      ?fmt(a.trail.growthCostPct)+" % trailing · "
+        +fmt(a.stop.growthCostPct)+" % stop-loss"
+      :"no aplica: sin regla el crecimiento log medio ya es ≤ 0";
   }
   ids.forEach((id)=>$(id).addEventListener("input",render)); render();
 }

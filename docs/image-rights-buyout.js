@@ -47,9 +47,11 @@ if(typeof document!=="undefined"){
     $("out-irb-breakeven").textContent="regalia "
       +"supuesta de equilibrio $"
       +fmt(a.breakevenRoyalty)
-      +" M supuestos/ano supuesto; la regalia supuesta "
-      +"alcanza el buyout supuesto a los "
-      +a.breakevenYears+" anos supuestos";
+      +" M supuestos/año supuesto; la regalia supuesta "
+      +(a.breakevenYears===null
+        ?"no alcanza el buyout supuesto ni en 60 años supuestos"
+        :"alcanza el buyout supuesto a los "
+          +a.breakevenYears+" años supuestos");
     $("out-irb-hazard").textContent="sin hazard "
       +"supuesto la regalia supuesta vale $"
       +fmt(a.pvNoHazard)+" M supuestos";

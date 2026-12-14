@@ -1,0 +1,52 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, vía espejo Aneeshers/tennis-sackmann-archive (caché repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "cutoff": "2026-05-25",
+ "matches": 31860,
+ "stack": "K=24 + decaimiento H=8 + margen alfa=0,4 + superficie w=0,4",
+ "validation": {
+  "period": "2018-2021",
+  "n": 8465
+ },
+ "test": {
+  "period": "2022-2026",
+  "n": 11305
+ },
+ "platt": {
+  "a": 1.03221,
+  "b": 0.0
+ },
+ "isotonic_blocks": 51,
+ "rows": [
+  {
+   "method": "cruda (ola 18)",
+   "val_brier": 0.21594,
+   "val_log_loss": 0.61919,
+   "val_ece": 0.00255,
+   "test_brier": 0.21559,
+   "test_log_loss": 0.61887,
+   "test_ece": 0.00557,
+   "test_accuracy": 0.6479
+  },
+  {
+   "method": "Platt (validación)",
+   "val_brier": 0.21593,
+   "val_log_loss": 0.61914,
+   "val_ece": 0.00465,
+   "test_brier": 0.21565,
+   "test_log_loss": 0.61902,
+   "test_ece": 0.00927,
+   "test_accuracy": 0.6479
+  },
+  {
+   "method": "isotónica (validación)",
+   "val_brier": 0.21521,
+   "val_log_loss": 0.61702,
+   "val_ece": 0.0,
+   "test_brier": 0.21592,
+   "test_log_loss": 0.62664,
+   "test_ece": 0.00783,
+   "test_accuracy": 0.648
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "superficie real de la fuente; transicion = proxy declarado de mes de inicio del torneo (tourney_date) en abril/junio/julio (ola 48), resto estable; sin campo de transicion en la fuente",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "dura transición",
+   "surface": "Hard",
+   "transition": true,
+   "period": "validación 2018-2021",
+   "n": 291,
+   "brier": 0.216559,
+   "fav_win_rate": 0.6701,
+   "mean_p_fav": 0.6416,
+   "gap": 0.0285
+  },
+  {
+   "label": "dura estable",
+   "surface": "Hard",
+   "transition": false,
+   "period": "validación 2018-2021",
+   "n": 4861,
+   "brier": 0.212142,
+   "fav_win_rate": 0.6567,
+   "mean_p_fav": 0.6444,
+   "gap": 0.0123
+  },
+  {
+   "label": "arcilla transición",
+   "surface": "Clay",
+   "transition": true,
+   "period": "validación 2018-2021",
+   "n": 1024,
+   "brier": 0.233283,
+   "fav_win_rate": 0.5957,
+   "mean_p_fav": 0.6207,
+   "gap": -0.025
+  },
+  {
+   "label": "arcilla estable",
+   "surface": "Clay",
+   "transition": false,
+   "period": "validación 2018-2021",
+   "n": 1413,
+   "brier": 0.207315,
+   "fav_win_rate": 0.673,
+   "mean_p_fav": 0.6386,
+   "gap": 0.0344
+  },
+  {
+   "label": "hierba transición",
+   "surface": "Grass",
+   "transition": true,
+   "period": "validación 2018-2021",
+   "n": 853,
+   "brier": 0.212167,
+   "fav_win_rate": 0.6635,
+   "mean_p_fav": 0.6346,
+   "gap": 0.0289
+  },
+  {
+   "label": "hierba estable",
+   "surface": "Grass",
+   "transition": false,
+   "period": "validación 2018-2021",
+   "n": 3,
+   "brier": 0.107699,
+   "fav_win_rate": 1.0,
+   "mean_p_fav": 0.6766,
+   "gap": 0.3234
+  },
+  {
+   "label": "dura transición",
+   "surface": "Hard",
+   "transition": true,
+   "period": "test 2022-2026",
+   "n": 308,
+   "brier": 0.22314,
+   "fav_win_rate": 0.6266,
+   "mean_p_fav": 0.6237,
+   "gap": 0.0029
+  },
+  {
+   "label": "dura estable",
+   "surface": "Hard",
+   "transition": false,
+   "period": "test 2022-2026",
+   "n": 6336,
+   "brier": 0.212315,
+   "fav_win_rate": 0.657,
+   "mean_p_fav": 0.6493,
+   "gap": 0.0077
+  },
+  {
+   "label": "arcilla transición",
+   "surface": "Clay",
+   "transition": true,
+   "period": "test 2022-2026",
+   "n": 1678,
+   "brier": 0.218661,
+   "fav_win_rate": 0.6365,
+   "mean_p_fav": 0.6348,
+   "gap": 0.0017
+  },
+  {
+   "label": "arcilla estable",
+   "surface": "Clay",
+   "transition": false,
+   "period": "test 2022-2026",
+   "n": 1852,
+   "brier": 0.216204,
+   "fav_win_rate": 0.6404,
+   "mean_p_fav": 0.6391,
+   "gap": 0.0013
+  },
+  {
+   "label": "hierba transición",
+   "surface": "Grass",
+   "transition": true,
+   "period": "test 2022-2026",
+   "n": 1113,
+   "brier": 0.208834,
+   "fav_win_rate": 0.6748,
+   "mean_p_fav": 0.6345,
+   "gap": 0.0403
+  }
+ ],
+ "bins": [
+  {
+   "label": "dura transición",
+   "surface": "Hard",
+   "transition": true,
+   "period": "validación 2018-2021",
+   "n": 291,
+   "brier": 0.216559,
+   "fav_win_rate": 0.6701,
+   "mean_p_fav": 0.6416,
+   "gap": 0.0285
+  },
+  {
+   "label": "dura estable",
+   "surface": "Hard",
+   "transition": false,
+   "period": "validación 2018-2021",
+   "n": 4861,
+   "brier": 0.212142,
+   "fav_win_rate": 0.6567,
+   "mean_p_fav": 0.6444,
+   "gap": 0.0123
+  },
+  {
+   "label": "arcilla transición",
+   "surface": "Clay",
+   "transition": true,
+   "period": "validación 2018-2021",
+   "n": 1024,
+   "brier": 0.233283,
+   "fav_win_rate": 0.5957,
+   "mean_p_fav": 0.6207,
+   "gap": -0.025
+  },
+  {
+   "label": "arcilla estable",
+   "surface": "Clay",
+   "transition": false,
+   "period": "validación 2018-2021",
+   "n": 1413,
+   "brier": 0.207315,
+   "fav_win_rate": 0.673,
+   "mean_p_fav": 0.6386,
+   "gap": 0.0344
+  },
+  {
+   "label": "hierba transición",
+   "surface": "Grass",
+   "transition": true,
+   "period": "validación 2018-2021",
+   "n": 853,
+   "brier": 0.212167,
+   "fav_win_rate": 0.6635,
+   "mean_p_fav": 0.6346,
+   "gap": 0.0289
+  },
+  {
+   "label": "dura transición",
+   "surface": "Hard",
+   "transition": true,
+   "period": "test 2022-2026",
+   "n": 308,
+   "brier": 0.22314,
+   "fav_win_rate": 0.6266,
+   "mean_p_fav": 0.6237,
+   "gap": 0.0029
+  },
+  {
+   "label": "dura estable",
+   "surface": "Hard",
+   "transition": false,
+   "period": "test 2022-2026",
+   "n": 6336,
+   "brier": 0.212315,
+   "fav_win_rate": 0.657,
+   "mean_p_fav": 0.6493,
+   "gap": 0.0077
+  },
+  {
+   "label": "arcilla transición",
+   "surface": "Clay",
+   "transition": true,
+   "period": "test 2022-2026",
+   "n": 1678,
+   "brier": 0.218661,
+   "fav_win_rate": 0.6365,
+   "mean_p_fav": 0.6348,
+   "gap": 0.0017
+  },
+  {
+   "label": "arcilla estable",
+   "surface": "Clay",
+   "transition": false,
+   "period": "test 2022-2026",
+   "n": 1852,
+   "brier": 0.216204,
+   "fav_win_rate": 0.6404,
+   "mean_p_fav": 0.6391,
+   "gap": 0.0013
+  },
+  {
+   "label": "hierba transición",
+   "surface": "Grass",
+   "transition": true,
+   "period": "test 2022-2026",
+   "n": 1113,
+   "brier": 0.208834,
+   "fav_win_rate": 0.6748,
+   "mean_p_fav": 0.6345,
+   "gap": 0.0403
+  }
+ ],
+ "headline": [
+  {
+   "label": "dura transición",
+   "surface": "Hard",
+   "transition": true,
+   "period": "test 2022-2026",
+   "n": 308,
+   "brier": 0.22314,
+   "fav_win_rate": 0.6266,
+   "mean_p_fav": 0.6237,
+   "gap": 0.0029
+  },
+  {
+   "label": "dura estable",
+   "surface": "Hard",
+   "transition": false,
+   "period": "test 2022-2026",
+   "n": 6336,
+   "brier": 0.212315,
+   "fav_win_rate": 0.657,
+   "mean_p_fav": 0.6493,
+   "gap": 0.0077
+  },
+  {
+   "label": "arcilla transición",
+   "surface": "Clay",
+   "transition": true,
+   "period": "test 2022-2026",
+   "n": 1678,
+   "brier": 0.218661,
+   "fav_win_rate": 0.6365,
+   "mean_p_fav": 0.6348,
+   "gap": 0.0017
+  },
+  {
+   "label": "arcilla estable",
+   "surface": "Clay",
+   "transition": false,
+   "period": "test 2022-2026",
+   "n": 1852,
+   "brier": 0.216204,
+   "fav_win_rate": 0.6404,
+   "mean_p_fav": 0.6391,
+   "gap": 0.0013
+  },
+  {
+   "label": "hierba transición",
+   "surface": "Grass",
+   "transition": true,
+   "period": "test 2022-2026",
+   "n": 1113,
+   "brier": 0.208834,
+   "fav_win_rate": 0.6748,
+   "mean_p_fav": 0.6345,
+   "gap": 0.0403
+  }
+ ]
+}

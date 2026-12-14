@@ -1,0 +1,216 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "favorito R, rival R",
+   "period": "validación 2018-2021",
+   "n": 6258,
+   "brier": 0.214176,
+   "fav_win_rate": 0.6558,
+   "mean_p_fav": 0.6406,
+   "gap": 0.0152
+  },
+  {
+   "label": "favorito R, rival L",
+   "period": "validación 2018-2021",
+   "n": 1111,
+   "brier": 0.2132,
+   "fav_win_rate": 0.6616,
+   "mean_p_fav": 0.6414,
+   "gap": 0.0202
+  },
+  {
+   "label": "favorito L, rival R",
+   "period": "validación 2018-2021",
+   "n": 902,
+   "brier": 0.211603,
+   "fav_win_rate": 0.6375,
+   "mean_p_fav": 0.6318,
+   "gap": 0.0057
+  },
+  {
+   "label": "favorito L, rival L",
+   "period": "validación 2018-2021",
+   "n": 174,
+   "brier": 0.225958,
+   "fav_win_rate": 0.592,
+   "mean_p_fav": 0.6285,
+   "gap": -0.0365
+  },
+  {
+   "label": "favorito R, rival R",
+   "period": "test 2022-2026",
+   "n": 8509,
+   "brier": 0.211916,
+   "fav_win_rate": 0.6559,
+   "mean_p_fav": 0.6462,
+   "gap": 0.0097
+  },
+  {
+   "label": "favorito R, rival L",
+   "period": "test 2022-2026",
+   "n": 1379,
+   "brier": 0.216057,
+   "fav_win_rate": 0.657,
+   "mean_p_fav": 0.6468,
+   "gap": 0.0102
+  },
+  {
+   "label": "favorito L, rival R",
+   "period": "test 2022-2026",
+   "n": 1196,
+   "brier": 0.224627,
+   "fav_win_rate": 0.6263,
+   "mean_p_fav": 0.6218,
+   "gap": 0.0045
+  },
+  {
+   "label": "favorito L, rival L",
+   "period": "test 2022-2026",
+   "n": 171,
+   "brier": 0.224095,
+   "fav_win_rate": 0.5906,
+   "mean_p_fav": 0.6282,
+   "gap": -0.0376
+  },
+  {
+   "label": "resto (U o vacío)",
+   "period": "test 2022-2026",
+   "n": 32,
+   "brier": 0.175122,
+   "fav_win_rate": 0.75,
+   "mean_p_fav": 0.6336,
+   "gap": 0.1164
+  }
+ ],
+ "hand_bins": [
+  {
+   "label": "rival R",
+   "period": "validación 2018-2021",
+   "n": 7160,
+   "brier": 0.213852,
+   "fav_win_rate": 0.6535,
+   "mean_p_fav": 0.6395,
+   "gap": 0.014
+  },
+  {
+   "label": "rival L",
+   "period": "validación 2018-2021",
+   "n": 1285,
+   "brier": 0.214928,
+   "fav_win_rate": 0.6521,
+   "mean_p_fav": 0.6396,
+   "gap": 0.0125
+  },
+  {
+   "label": "rival R",
+   "period": "test 2022-2026",
+   "n": 9719,
+   "brier": 0.213356,
+   "fav_win_rate": 0.6526,
+   "mean_p_fav": 0.6432,
+   "gap": 0.0094
+  },
+  {
+   "label": "rival L",
+   "period": "test 2022-2026",
+   "n": 1551,
+   "brier": 0.216899,
+   "fav_win_rate": 0.6499,
+   "mean_p_fav": 0.6447,
+   "gap": 0.0052
+  },
+  {
+   "label": "rival otro",
+   "period": "test 2022-2026",
+   "n": 17,
+   "brier": 0.217241,
+   "fav_win_rate": 0.5882,
+   "mean_p_fav": 0.6064,
+   "gap": -0.0182
+  }
+ ],
+ "headline": [
+  {
+   "label": "favorito L, rival R",
+   "period": "validación 2018-2021",
+   "n": 902,
+   "brier": 0.211603,
+   "fav_win_rate": 0.6375,
+   "mean_p_fav": 0.6318,
+   "gap": 0.0057
+  },
+  {
+   "label": "favorito R, rival L",
+   "period": "validación 2018-2021",
+   "n": 1111,
+   "brier": 0.2132,
+   "fav_win_rate": 0.6616,
+   "mean_p_fav": 0.6414,
+   "gap": 0.0202
+  },
+  {
+   "label": "favorito L, rival L",
+   "period": "validación 2018-2021",
+   "n": 174,
+   "brier": 0.225958,
+   "fav_win_rate": 0.592,
+   "mean_p_fav": 0.6285,
+   "gap": -0.0365
+  },
+  {
+   "label": "favorito R, rival R",
+   "period": "validación 2018-2021",
+   "n": 6258,
+   "brier": 0.214176,
+   "fav_win_rate": 0.6558,
+   "mean_p_fav": 0.6406,
+   "gap": 0.0152
+  },
+  {
+   "label": "favorito L, rival R",
+   "period": "test 2022-2026",
+   "n": 1196,
+   "brier": 0.224627,
+   "fav_win_rate": 0.6263,
+   "mean_p_fav": 0.6218,
+   "gap": 0.0045
+  },
+  {
+   "label": "favorito R, rival L",
+   "period": "test 2022-2026",
+   "n": 1379,
+   "brier": 0.216057,
+   "fav_win_rate": 0.657,
+   "mean_p_fav": 0.6468,
+   "gap": 0.0102
+  },
+  {
+   "label": "favorito L, rival L",
+   "period": "test 2022-2026",
+   "n": 171,
+   "brier": 0.224095,
+   "fav_win_rate": 0.5906,
+   "mean_p_fav": 0.6282,
+   "gap": -0.0376
+  },
+  {
+   "label": "favorito R, rival R",
+   "period": "test 2022-2026",
+   "n": 8509,
+   "brier": 0.211916,
+   "fav_win_rate": 0.6559,
+   "mean_p_fav": 0.6462,
+   "gap": 0.0097
+  }
+ ]
+}

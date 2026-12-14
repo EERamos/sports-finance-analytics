@@ -1,0 +1,101 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, vía espejo Aneeshers/tennis-sackmann-archive (caché repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "cutoff": "2026-05-25",
+ "matches": 31860,
+ "k": 24,
+ "half_life_years": 8,
+ "center": 1.8,
+ "incomplete": 952,
+ "validation": {
+  "period": "2018-2021",
+  "n": 8465
+ },
+ "test": {
+  "period": "2022-2026",
+  "n": 11305
+ },
+ "rows": [
+  {
+   "alpha": 0.0,
+   "val_brier": 0.2181,
+   "val_log_loss": 0.62406,
+   "test_brier": 0.21771,
+   "test_log_loss": 0.6238,
+   "test_accuracy": 0.6419
+  },
+  {
+   "alpha": 0.1,
+   "val_brier": 0.21786,
+   "val_log_loss": 0.6235,
+   "test_brier": 0.21749,
+   "test_log_loss": 0.6233,
+   "test_accuracy": 0.6431
+  },
+  {
+   "alpha": 0.2,
+   "val_brier": 0.2177,
+   "val_log_loss": 0.62309,
+   "test_brier": 0.21732,
+   "test_log_loss": 0.62293,
+   "test_accuracy": 0.6432
+  },
+  {
+   "alpha": 0.3,
+   "val_brier": 0.2176,
+   "val_log_loss": 0.62285,
+   "test_brier": 0.21722,
+   "test_log_loss": 0.6227,
+   "test_accuracy": 0.6441
+  },
+  {
+   "alpha": 0.4,
+   "val_brier": 0.21757,
+   "val_log_loss": 0.62276,
+   "test_brier": 0.21717,
+   "test_log_loss": 0.62261,
+   "test_accuracy": 0.6456
+  },
+  {
+   "alpha": 0.5,
+   "val_brier": 0.21761,
+   "val_log_loss": 0.62284,
+   "test_brier": 0.21717,
+   "test_log_loss": 0.62267,
+   "test_accuracy": 0.6464
+  },
+  {
+   "alpha": 0.6,
+   "val_brier": 0.21771,
+   "val_log_loss": 0.62309,
+   "test_brier": 0.21724,
+   "test_log_loss": 0.62287,
+   "test_accuracy": 0.6468
+  },
+  {
+   "alpha": 0.8,
+   "val_brier": 0.21812,
+   "val_log_loss": 0.6241,
+   "test_brier": 0.21756,
+   "test_log_loss": 0.62373,
+   "test_accuracy": 0.6456
+  }
+ ],
+ "sensitivity": [
+  {
+   "label": "sin centrar alfa=0,3",
+   "val_brier": 0.21767,
+   "test_brier": 0.21765
+  },
+  {
+   "label": "sin decaimiento alfa=0,4",
+   "val_brier": 0.2184,
+   "test_brier": 0.21853
+  },
+  {
+   "label": "K=32 alfa=0,4",
+   "val_brier": 0.21777,
+   "test_brier": 0.21777
+  }
+ ]
+}

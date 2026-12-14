@@ -1,0 +1,119 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, vía espejo Aneeshers/tennis-sackmann-archive (caché repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "cutoff": "2026-05-25",
+ "matches": 31860,
+ "k": 24,
+ "validation": {
+  "period": "2018-2021",
+  "n": 8465
+ },
+ "test": {
+  "period": "2022-2026",
+  "n": 11305
+ },
+ "rows": [
+  {
+   "half_life_years": null,
+   "val_brier": 0.21848,
+   "val_log_loss": 0.62488,
+   "test_brier": 0.21855,
+   "test_log_loss": 0.62606,
+   "test_accuracy": 0.6414
+  },
+  {
+   "half_life_years": 20,
+   "val_brier": 0.21823,
+   "val_log_loss": 0.6243,
+   "test_brier": 0.21807,
+   "test_log_loss": 0.62474,
+   "test_accuracy": 0.641
+  },
+  {
+   "half_life_years": 15,
+   "val_brier": 0.21818,
+   "val_log_loss": 0.62419,
+   "test_brier": 0.21796,
+   "test_log_loss": 0.62444,
+   "test_accuracy": 0.6411
+  },
+  {
+   "half_life_years": 10,
+   "val_brier": 0.21811,
+   "val_log_loss": 0.62407,
+   "test_brier": 0.21779,
+   "test_log_loss": 0.62401,
+   "test_accuracy": 0.6425
+  },
+  {
+   "half_life_years": 8,
+   "val_brier": 0.2181,
+   "val_log_loss": 0.62406,
+   "test_brier": 0.21771,
+   "test_log_loss": 0.6238,
+   "test_accuracy": 0.6419
+  },
+  {
+   "half_life_years": 6,
+   "val_brier": 0.21811,
+   "val_log_loss": 0.62417,
+   "test_brier": 0.21764,
+   "test_log_loss": 0.62363,
+   "test_accuracy": 0.6426
+  },
+  {
+   "half_life_years": 5,
+   "val_brier": 0.21817,
+   "val_log_loss": 0.62435,
+   "test_brier": 0.21763,
+   "test_log_loss": 0.62362,
+   "test_accuracy": 0.6426
+  },
+  {
+   "half_life_years": 4,
+   "val_brier": 0.2183,
+   "val_log_loss": 0.62474,
+   "test_brier": 0.21768,
+   "test_log_loss": 0.62376,
+   "test_accuracy": 0.6428
+  },
+  {
+   "half_life_years": 3,
+   "val_brier": 0.21861,
+   "val_log_loss": 0.62561,
+   "test_brier": 0.21787,
+   "test_log_loss": 0.62427,
+   "test_accuracy": 0.6426
+  },
+  {
+   "half_life_years": 2,
+   "val_brier": 0.21947,
+   "val_log_loss": 0.62785,
+   "test_brier": 0.21849,
+   "test_log_loss": 0.62588,
+   "test_accuracy": 0.6445
+  },
+  {
+   "half_life_years": 1,
+   "val_brier": 0.22249,
+   "val_log_loss": 0.63515,
+   "test_brier": 0.22089,
+   "test_log_loss": 0.63173,
+   "test_accuracy": 0.6418
+  }
+ ],
+ "sensitivity": [
+  {
+   "k": 32,
+   "half_life_years": null,
+   "val_brier": 0.21879,
+   "test_brier": 0.21927
+  },
+  {
+   "k": 32,
+   "half_life_years": 5,
+   "val_brier": 0.21822,
+   "test_brier": 0.21811
+  }
+ ]
+}

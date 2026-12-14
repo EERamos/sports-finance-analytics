@@ -1,0 +1,234 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "favorito sembrado, rival sin semilla",
+   "period": "validación 2018-2021",
+   "n": 3765,
+   "brier": 0.196988,
+   "fav_win_rate": 0.693,
+   "mean_p_fav": 0.6831,
+   "gap": 0.0099
+  },
+  {
+   "label": "ambos sembrados, favorito mejor semilla",
+   "period": "validación 2018-2021",
+   "n": 725,
+   "brier": 0.204684,
+   "fav_win_rate": 0.6993,
+   "mean_p_fav": 0.6664,
+   "gap": 0.0329
+  },
+  {
+   "label": "ninguno sembrado",
+   "period": "validación 2018-2021",
+   "n": 3309,
+   "brier": 0.229776,
+   "fav_win_rate": 0.6147,
+   "mean_p_fav": 0.6,
+   "gap": 0.0147
+  },
+  {
+   "label": "favorito sin semilla, rival sembrado",
+   "period": "validación 2018-2021",
+   "n": 493,
+   "brier": 0.244469,
+   "fav_win_rate": 0.5659,
+   "mean_p_fav": 0.5571,
+   "gap": 0.0088
+  },
+  {
+   "label": "ambos sembrados, favorito peor semilla",
+   "period": "validación 2018-2021",
+   "n": 153,
+   "brier": 0.238237,
+   "fav_win_rate": 0.5752,
+   "mean_p_fav": 0.5593,
+   "gap": 0.0159
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla",
+   "period": "test 2022-2026",
+   "n": 5028,
+   "brier": 0.194531,
+   "fav_win_rate": 0.7064,
+   "mean_p_fav": 0.6901,
+   "gap": 0.0163
+  },
+  {
+   "label": "ambos sembrados, favorito mejor semilla",
+   "period": "test 2022-2026",
+   "n": 1142,
+   "brier": 0.203003,
+   "fav_win_rate": 0.6813,
+   "mean_p_fav": 0.6606,
+   "gap": 0.0207
+  },
+  {
+   "label": "ninguno sembrado",
+   "period": "test 2022-2026",
+   "n": 4292,
+   "brier": 0.233764,
+   "fav_win_rate": 0.6046,
+   "mean_p_fav": 0.5991,
+   "gap": 0.0055
+  },
+  {
+   "label": "favorito sin semilla, rival sembrado",
+   "period": "test 2022-2026",
+   "n": 581,
+   "brier": 0.245832,
+   "fav_win_rate": 0.525,
+   "mean_p_fav": 0.5627,
+   "gap": -0.0377
+  },
+  {
+   "label": "ambos sembrados, favorito peor semilla",
+   "period": "test 2022-2026",
+   "n": 244,
+   "brier": 0.236221,
+   "fav_win_rate": 0.5369,
+   "mean_p_fav": 0.5705,
+   "gap": -0.0336
+  }
+ ],
+ "gap_bins": [
+  {
+   "label": "ambos sembrados, favorito peor",
+   "period": "validación 2018-2021",
+   "n": 153,
+   "brier": 0.238237,
+   "fav_win_rate": 0.5752,
+   "mean_p_fav": 0.5593,
+   "gap": 0.0159
+  },
+  {
+   "label": "ambos sembrados, brecha 1-4",
+   "period": "validación 2018-2021",
+   "n": 297,
+   "brier": 0.219647,
+   "fav_win_rate": 0.6869,
+   "mean_p_fav": 0.6267,
+   "gap": 0.0602
+  },
+  {
+   "label": "ambos sembrados, brecha 5-12",
+   "period": "validación 2018-2021",
+   "n": 286,
+   "brier": 0.210855,
+   "fav_win_rate": 0.6643,
+   "mean_p_fav": 0.6752,
+   "gap": -0.0109
+  },
+  {
+   "label": "ambos sembrados, brecha 13+",
+   "period": "validación 2018-2021",
+   "n": 142,
+   "brier": 0.16096,
+   "fav_win_rate": 0.7958,
+   "mean_p_fav": 0.7317,
+   "gap": 0.0641
+  },
+  {
+   "label": "ambos sembrados, favorito peor",
+   "period": "test 2022-2026",
+   "n": 244,
+   "brier": 0.236221,
+   "fav_win_rate": 0.5369,
+   "mean_p_fav": 0.5705,
+   "gap": -0.0336
+  },
+  {
+   "label": "ambos sembrados, brecha 1-4",
+   "period": "test 2022-2026",
+   "n": 432,
+   "brier": 0.228822,
+   "fav_win_rate": 0.6111,
+   "mean_p_fav": 0.6159,
+   "gap": -0.0048
+  },
+  {
+   "label": "ambos sembrados, brecha 5-12",
+   "period": "test 2022-2026",
+   "n": 433,
+   "brier": 0.200394,
+   "fav_win_rate": 0.6882,
+   "mean_p_fav": 0.6636,
+   "gap": 0.0246
+  },
+  {
+   "label": "ambos sembrados, brecha 13+",
+   "period": "test 2022-2026",
+   "n": 277,
+   "brier": 0.166814,
+   "fav_win_rate": 0.7798,
+   "mean_p_fav": 0.7254,
+   "gap": 0.0544
+  }
+ ],
+ "headline": [
+  {
+   "label": "favorito sembrado, rival sin semilla",
+   "period": "validación 2018-2021",
+   "n": 3765,
+   "brier": 0.196988,
+   "fav_win_rate": 0.693,
+   "mean_p_fav": 0.6831,
+   "gap": 0.0099
+  },
+  {
+   "label": "ambos sembrados, favorito mejor semilla",
+   "period": "validación 2018-2021",
+   "n": 725,
+   "brier": 0.204684,
+   "fav_win_rate": 0.6993,
+   "mean_p_fav": 0.6664,
+   "gap": 0.0329
+  },
+  {
+   "label": "favorito sin semilla, rival sembrado",
+   "period": "validación 2018-2021",
+   "n": 493,
+   "brier": 0.244469,
+   "fav_win_rate": 0.5659,
+   "mean_p_fav": 0.5571,
+   "gap": 0.0088
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla",
+   "period": "test 2022-2026",
+   "n": 5028,
+   "brier": 0.194531,
+   "fav_win_rate": 0.7064,
+   "mean_p_fav": 0.6901,
+   "gap": 0.0163
+  },
+  {
+   "label": "ambos sembrados, favorito mejor semilla",
+   "period": "test 2022-2026",
+   "n": 1142,
+   "brier": 0.203003,
+   "fav_win_rate": 0.6813,
+   "mean_p_fav": 0.6606,
+   "gap": 0.0207
+  },
+  {
+   "label": "favorito sin semilla, rival sembrado",
+   "period": "test 2022-2026",
+   "n": 581,
+   "brier": 0.245832,
+   "fav_win_rate": 0.525,
+   "mean_p_fav": 0.5627,
+   "gap": -0.0377
+  }
+ ]
+}

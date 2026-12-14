@@ -1,0 +1,122 @@
+"""Kelly al menos un equipo marca en una mitad / at
+least one team scores in a half (ola 78).
+
+SIMULADOR ETIQUETADO: ninguna casa, mercado, equipo ni
+cuota real. Definicion declarada: "al menos un equipo
+supuesto marca supuesto en una mitad supuesta" se
+pregunta por mitad supuesta nombrada supuesta, en la
+primera supuesta o en la segunda supuesta, al menos uno
+supuesto de los dos equipos supuestos marca supuesto, y la familia supuesta incluye alguna mitad supuesta con
+al menos uno supuesto que marca supuesto y cada mitad
+supuesta con al menos uno supuesto que marca supuesto.
+Identidad declarada, no titular nuevo: es el complemento
+supuesto exacto de ambos equipos supuestos sin gol
+supuesto en una mitad supuesta (ola 77): al menos uno
+supuesto marca supuesto si y solo si no quedan ambos
+supuestos sin gol supuesto. Distinto de ambos equipos
+supuestos marcan supuesto en una mitad supuesta (ola
+73, ahi marcan supuesto los dos supuestos) y de
+exactamente un equipo supuesto sin gol supuesto (ola
+76). Con Poisson supuesto independiente supuesto por
+mitad supuesta, la probabilidad supuesta es
+1 - exp(-lambda supuesto total supuesto x fraccion
+supuesta de esa mitad supuesta).
+
+Titular con supuestos por defecto (lambda supuesto de
+equipo supuesto 1,55 supuesto, lambda supuesto rival
+supuesto 1,15 supuesto, fraccion supuesta de primer
+tiempo supuesto 45 % supuesto; primera mitad supuesta
+a cuota supuesta 1,43 supuesta, segunda mitad supuesta
+a 1,30 supuesta, alguna mitad supuesta a 1,075
+supuesta, cada mitad supuesta a 1,86 supuesta): primera
+mitad supuesta con al menos un equipo supuesto que
+marca supuesto 70,33 % supuesto con Kelly supuesto
+1,33 % supuesto; segunda mitad supuesta 77,35 %
+supuesto con 1,85 % supuesto, alguna mitad supuesta
+93,28 % supuesto con 3,67 % supuesto y cada mitad
+supuesta 54,40 % supuesto con 1,38 % supuesto. Cuotas
+supuestas de equilibrio supuesto: 1,422 supuesta /
+1,293 supuesta / 1,072 supuesta / 1,838 supuesta.
+Declarado: Poisson supuesto independiente supuesto por
+mitad supuesta sin correlacion supuesta ni estado
+supuesto de marcador supuesto; cuotas supuestas fijas
+supuestas al mover supuesta la fraccion supuesta.
+Educacion, no consejo.
+"""
+import math
+
+TEAM_LAMBDA = 1.55    # goles supuestos equipo supuesto
+RIVAL_LAMBDA = 1.15   # goles supuestos rival supuesto
+FIRST_HALF_SHARE = 0.45  # fraccion supuesta primer tiempo
+# (clave, cuota supuesta)
+LINES = (("al_menos_uno_marca_primera_mitad", 1.43),
+         ("al_menos_uno_marca_segunda_mitad", 1.30),
+         ("al_menos_uno_marca_alguna_mitad", 1.075),
+         ("al_menos_uno_marca_cada_mitad", 1.86))
+LADDER_SHARE = (0.35, 0.40, 0.45, 0.50, 0.55)
+
+
+def _poisson(lam, k):
+    return math.exp(-lam) * lam ** k / math.factorial(k)
+
+
+def probabilities(team_lambda=TEAM_LAMBDA,
+                  rival_lambda=RIVAL_LAMBDA,
+                  first_half_share=FIRST_HALF_SHARE):
+    if team_lambda <= 0 or rival_lambda < 0 \
+            or not 0.0 < first_half_share < 1.0:
+        raise ValueError("supuestos positivos, fraccion en (0,1)")
+    f = first_half_share
+    out = {"al_menos_uno_marca_primera_mitad": 0.0,
+           "al_menos_uno_marca_segunda_mitad": 0.0,
+           "al_menos_uno_marca_alguna_mitad": 0.0,
+           "al_menos_uno_marca_cada_mitad": 0.0}
+    for a in range(15):
+        for b in range(15):
+            p1 = _poisson(team_lambda * f, a) \
+                * _poisson(rival_lambda * f, b)
+            first = (a + b >= 1)
+            for c in range(15):
+                for d in range(15):
+                    p = p1 * _poisson(
+                        team_lambda * (1.0 - f), c) \
+                        * _poisson(rival_lambda * (1.0 - f), d)
+                    second = (c + d >= 1)
+                    if first:
+                        out["al_menos_uno_marca_primera_mitad"] += p
+                    if second:
+                        out["al_menos_uno_marca_segunda_mitad"] += p
+                    if first or second:
+                        out["al_menos_uno_marca_alguna_mitad"] += p
+                    if first and second:
+                        out["al_menos_uno_marca_cada_mitad"] += p
+    return out
+
+
+def line_terms(key, first_half_share=FIRST_HALF_SHARE):
+    odds = dict(LINES).get(key)
+    if odds is None:
+        raise ValueError("linea supuesta no soportada")
+    prob = probabilities(first_half_share=first_half_share)[key]
+    b = odds - 1.0
+    ev = prob * b - (1.0 - prob)
+    return {"key": key, "odds": odds, "prob": prob,
+            "ev_per_unit": ev,
+            "kelly": max(0.0, ev / b),
+            "breakeven_odds": 1.0 / prob}
+
+
+def analyze(first_half_share=FIRST_HALF_SHARE):
+    if not 0.0 < first_half_share < 1.0:
+        raise ValueError("fraccion supuesta en (0,1)")
+    return {"team_lambda": TEAM_LAMBDA,
+            "rival_lambda": RIVAL_LAMBDA,
+            "first_half_share": first_half_share,
+            "chosen": {k: line_terms(k, first_half_share)
+                       for k, _o in LINES},
+            "all": probabilities(
+                first_half_share=first_half_share),
+            "ladder": [{"first_half_share": x,
+                        **{k: line_terms(k, x)
+                           for k, _o in LINES}}
+                       for x in LADDER_SHARE]}

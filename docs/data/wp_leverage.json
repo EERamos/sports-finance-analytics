@@ -1,0 +1,123 @@
+{
+ "source": "nflverse open data (play-by-play nflfastR) vía repo hermano; WP/WPA del modelo nflfastR",
+ "license": "CC-BY 4.0",
+ "seasons": "2021-2025",
+ "cutoff": "2026-02-08",
+ "plays": 243657,
+ "mean_abs_wpa": 0.02203,
+ "median_abs_wpa": 0.01277,
+ "p90_abs_wpa": 0.05313,
+ "p99_abs_wpa": 0.15255,
+ "top1_share": 0.101,
+ "top5_share": 0.2874,
+ "top10_share": 0.4305,
+ "buckets": [
+  {
+   "label": "Q1",
+   "n": 54523,
+   "mean_abs_wpa": 0.02294,
+   "li": 1.04
+  },
+  {
+   "label": "Q2",
+   "n": 68393,
+   "mean_abs_wpa": 0.02086,
+   "li": 0.95
+  },
+  {
+   "label": "Q3",
+   "n": 53853,
+   "mean_abs_wpa": 0.02027,
+   "li": 0.92
+  },
+  {
+   "label": "Q4",
+   "n": 65189,
+   "mean_abs_wpa": 0.02267,
+   "li": 1.03
+  },
+  {
+   "label": "Q4, diferencia <=7",
+   "n": 27553,
+   "mean_abs_wpa": 0.04401,
+   "li": 2.0
+  },
+  {
+   "label": "Q4, diferencia >14",
+   "n": 15999,
+   "mean_abs_wpa": 0.00176,
+   "li": 0.08
+  },
+  {
+   "label": "Tiempo extra",
+   "n": 1699,
+   "mean_abs_wpa": 0.07059,
+   "li": 3.2
+  },
+  {
+   "label": "WP 40-60 %",
+   "n": 59831,
+   "mean_abs_wpa": 0.03079,
+   "li": 1.4
+  },
+  {
+   "label": "WP <10 % o >90 %",
+   "n": 55738,
+   "mean_abs_wpa": 0.00642,
+   "li": 0.29
+  }
+ ],
+ "cells": [
+  [
+   {
+    "n": 6220,
+    "mean_abs_wpa": 0.00689,
+    "li": 0.31
+   },
+   {
+    "n": 38868,
+    "mean_abs_wpa": 0.01703,
+    "li": 0.77
+   },
+   {
+    "n": 77828,
+    "mean_abs_wpa": 0.02535,
+    "li": 1.15
+   }
+  ],
+  [
+   {
+    "n": 15145,
+    "mean_abs_wpa": 0.00635,
+    "li": 0.29
+   },
+   {
+    "n": 21361,
+    "mean_abs_wpa": 0.0204,
+    "li": 0.93
+   },
+   {
+    "n": 17347,
+    "mean_abs_wpa": 0.03227,
+    "li": 1.46
+   }
+  ],
+  [
+   {
+    "n": 34373,
+    "mean_abs_wpa": 0.00637,
+    "li": 0.29
+   },
+   {
+    "n": 18423,
+    "mean_abs_wpa": 0.03471,
+    "li": 1.58
+   },
+   {
+    "n": 14092,
+    "mean_abs_wpa": 0.05247,
+    "li": 2.38
+   }
+  ]
+ ]
+}

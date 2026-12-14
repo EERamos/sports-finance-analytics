@@ -1,0 +1,124 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, vía espejo Aneeshers/tennis-sackmann-archive (caché repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "cutoff": "2026-05-25",
+ "matches": 31860,
+ "k": 24,
+ "half_life_years": 8,
+ "alpha": 0.4,
+ "validation": {
+  "period": "2018-2021",
+  "n": 8465
+ },
+ "test": {
+  "period": "2022-2026",
+  "n": 11305
+ },
+ "rows": [
+  {
+   "w": 0.0,
+   "val_brier": 0.21757,
+   "val_log_loss": 0.62276,
+   "test_brier": 0.21717,
+   "test_log_loss": 0.62261,
+   "test_accuracy": 0.6456
+  },
+  {
+   "w": 0.1,
+   "val_brier": 0.21673,
+   "val_log_loss": 0.62085,
+   "test_brier": 0.21623,
+   "test_log_loss": 0.62036,
+   "test_accuracy": 0.6455
+  },
+  {
+   "w": 0.2,
+   "val_brier": 0.21622,
+   "val_log_loss": 0.61973,
+   "test_brier": 0.21575,
+   "test_log_loss": 0.61922,
+   "test_accuracy": 0.6495
+  },
+  {
+   "w": 0.3,
+   "val_brier": 0.21597,
+   "val_log_loss": 0.61922,
+   "test_brier": 0.21556,
+   "test_log_loss": 0.61879,
+   "test_accuracy": 0.649
+  },
+  {
+   "w": 0.4,
+   "val_brier": 0.21594,
+   "val_log_loss": 0.61919,
+   "test_brier": 0.21559,
+   "test_log_loss": 0.61887,
+   "test_accuracy": 0.6479
+  },
+  {
+   "w": 0.5,
+   "val_brier": 0.21609,
+   "val_log_loss": 0.6196,
+   "test_brier": 0.21581,
+   "test_log_loss": 0.61936,
+   "test_accuracy": 0.648
+  },
+  {
+   "w": 0.6,
+   "val_brier": 0.21641,
+   "val_log_loss": 0.6204,
+   "test_brier": 0.21619,
+   "test_log_loss": 0.62023,
+   "test_accuracy": 0.6455
+  }
+ ],
+ "ladder": [
+  {
+   "label": "K=32 pelado",
+   "val_brier": 0.21879,
+   "test_brier": 0.21927,
+   "test_accuracy": 0.641
+  },
+  {
+   "label": "K=24 (ola 15)",
+   "val_brier": 0.21848,
+   "test_brier": 0.21855,
+   "test_accuracy": 0.6414
+  },
+  {
+   "label": "+ decaimiento H=8 (ola 16)",
+   "val_brier": 0.2181,
+   "test_brier": 0.21771,
+   "test_accuracy": 0.6419
+  },
+  {
+   "label": "+ margen α=0,4 (ola 17)",
+   "val_brier": 0.21757,
+   "test_brier": 0.21717,
+   "test_accuracy": 0.6456
+  },
+  {
+   "label": "+ superficie w=0,4 (ola 18)",
+   "val_brier": 0.21594,
+   "test_brier": 0.21559,
+   "test_accuracy": 0.6479
+  }
+ ],
+ "sensitivity": [
+  {
+   "label": "K superficie=36, w=0,4",
+   "val_brier": 0.21569,
+   "test_brier": 0.21574
+  },
+  {
+   "label": "superficie sin margen",
+   "val_brier": 0.21664,
+   "test_brier": 0.21624
+  },
+  {
+   "label": "superficie sin decaimiento",
+   "val_brier": 0.2165,
+   "test_brier": 0.2169
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, vía espejo Aneeshers/tennis-sackmann-archive (caché repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "cutoff": "2026-05-25",
+ "matches": 31860,
+ "validation": {
+  "period": "2018-2021",
+  "n": 8465
+ },
+ "test": {
+  "period": "2022-2026",
+  "n": 11305
+ },
+ "rows": [
+  {
+   "k": 8,
+   "val_brier": 0.22224,
+   "val_log_loss": 0.63385,
+   "val_accuracy": 0.6308,
+   "test_brier": 0.22087,
+   "test_log_loss": 0.63107,
+   "test_accuracy": 0.6349
+  },
+  {
+   "k": 12,
+   "val_brier": 0.22009,
+   "val_log_loss": 0.62871,
+   "val_accuracy": 0.6338,
+   "test_brier": 0.21914,
+   "test_log_loss": 0.62707,
+   "test_accuracy": 0.6372
+  },
+  {
+   "k": 16,
+   "val_brier": 0.21907,
+   "val_log_loss": 0.62625,
+   "val_accuracy": 0.6383,
+   "test_brier": 0.21852,
+   "test_log_loss": 0.62569,
+   "test_accuracy": 0.6385
+  },
+  {
+   "k": 18,
+   "val_brier": 0.21879,
+   "val_log_loss": 0.62558,
+   "val_accuracy": 0.6398,
+   "test_brier": 0.21842,
+   "test_log_loss": 0.62551,
+   "test_accuracy": 0.6392
+  },
+  {
+   "k": 20,
+   "val_brier": 0.21861,
+   "val_log_loss": 0.62516,
+   "val_accuracy": 0.6406,
+   "test_brier": 0.2184,
+   "test_log_loss": 0.62554,
+   "test_accuracy": 0.6405
+  },
+  {
+   "k": 22,
+   "val_brier": 0.21851,
+   "val_log_loss": 0.62494,
+   "val_accuracy": 0.6415,
+   "test_brier": 0.21845,
+   "test_log_loss": 0.62574,
+   "test_accuracy": 0.6407
+  },
+  {
+   "k": 24,
+   "val_brier": 0.21848,
+   "val_log_loss": 0.62488,
+   "val_accuracy": 0.6425,
+   "test_brier": 0.21855,
+   "test_log_loss": 0.62606,
+   "test_accuracy": 0.6414
+  },
+  {
+   "k": 26,
+   "val_brier": 0.2185,
+   "val_log_loss": 0.62496,
+   "val_accuracy": 0.6415,
+   "test_brier": 0.21869,
+   "test_log_loss": 0.62649,
+   "test_accuracy": 0.6413
+  },
+  {
+   "k": 28,
+   "val_brier": 0.21856,
+   "val_log_loss": 0.62516,
+   "val_accuracy": 0.6409,
+   "test_brier": 0.21886,
+   "test_log_loss": 0.627,
+   "test_accuracy": 0.6418
+  },
+  {
+   "k": 32,
+   "val_brier": 0.21879,
+   "val_log_loss": 0.62583,
+   "val_accuracy": 0.6412,
+   "test_brier": 0.21927,
+   "test_log_loss": 0.6282,
+   "test_accuracy": 0.641
+  },
+  {
+   "k": 40,
+   "val_brier": 0.21958,
+   "val_log_loss": 0.62802,
+   "val_accuracy": 0.6429,
+   "test_brier": 0.22029,
+   "test_log_loss": 0.63118,
+   "test_accuracy": 0.6413
+  },
+  {
+   "k": 48,
+   "val_brier": 0.22066,
+   "val_log_loss": 0.63102,
+   "val_accuracy": 0.6405,
+   "test_brier": 0.22147,
+   "test_log_loss": 0.63468,
+   "test_accuracy": 0.642
+  },
+  {
+   "k": 64,
+   "val_brier": 0.22334,
+   "val_log_loss": 0.63868,
+   "val_accuracy": 0.635,
+   "test_brier": 0.22413,
+   "test_log_loss": 0.64282,
+   "test_accuracy": 0.6447
+  }
+ ]
+}

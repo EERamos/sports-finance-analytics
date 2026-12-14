@@ -1,0 +1,371 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "best_of y winner_age/loser_age reales de la fuente; sin proxy",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "Bo3 fav 4+ joven",
+   "format": 3,
+   "age_bin": "fav 4+ joven",
+   "period": "validación 2018-2021",
+   "n": 1853,
+   "brier": 0.215964,
+   "fav_win_rate": 0.673,
+   "mean_p_fav": 0.6292,
+   "gap": 0.0438
+  },
+  {
+   "label": "Bo3 fav 0-4 joven",
+   "format": 3,
+   "age_bin": "fav 0-4 joven",
+   "period": "validación 2018-2021",
+   "n": 1495,
+   "brier": 0.219786,
+   "fav_win_rate": 0.6488,
+   "mean_p_fav": 0.6269,
+   "gap": 0.0219
+  },
+  {
+   "label": "Bo3 fav 0-4 viejo",
+   "format": 3,
+   "age_bin": "fav 0-4 viejo",
+   "period": "validación 2018-2021",
+   "n": 1506,
+   "brier": 0.219981,
+   "fav_win_rate": 0.6361,
+   "mean_p_fav": 0.6328,
+   "gap": 0.0033
+  },
+  {
+   "label": "Bo3 fav 4+ viejo",
+   "format": 3,
+   "age_bin": "fav 4+ viejo",
+   "period": "validación 2018-2021",
+   "n": 1857,
+   "brier": 0.230745,
+   "fav_win_rate": 0.5832,
+   "mean_p_fav": 0.6375,
+   "gap": -0.0543
+  },
+  {
+   "label": "Bo5 fav 4+ joven",
+   "format": 5,
+   "age_bin": "fav 4+ joven",
+   "period": "validación 2018-2021",
+   "n": 462,
+   "brier": 0.193811,
+   "fav_win_rate": 0.7186,
+   "mean_p_fav": 0.6607,
+   "gap": 0.0579
+  },
+  {
+   "label": "Bo5 fav 0-4 joven",
+   "format": 5,
+   "age_bin": "fav 0-4 joven",
+   "period": "validación 2018-2021",
+   "n": 364,
+   "brier": 0.187555,
+   "fav_win_rate": 0.739,
+   "mean_p_fav": 0.6596,
+   "gap": 0.0794
+  },
+  {
+   "label": "Bo5 fav 0-4 viejo",
+   "format": 5,
+   "age_bin": "fav 0-4 viejo",
+   "period": "validación 2018-2021",
+   "n": 397,
+   "brier": 0.178001,
+   "fav_win_rate": 0.7481,
+   "mean_p_fav": 0.6666,
+   "gap": 0.0815
+  },
+  {
+   "label": "Bo5 fav 4+ viejo",
+   "format": 5,
+   "age_bin": "fav 4+ viejo",
+   "period": "validación 2018-2021",
+   "n": 511,
+   "brier": 0.176789,
+   "fav_win_rate": 0.7065,
+   "mean_p_fav": 0.6864,
+   "gap": 0.0201
+  },
+  {
+   "label": "Bo3 fav 4+ joven",
+   "format": 3,
+   "age_bin": "fav 4+ joven",
+   "period": "test 2022-2026",
+   "n": 2481,
+   "brier": 0.204586,
+   "fav_win_rate": 0.6884,
+   "mean_p_fav": 0.6471,
+   "gap": 0.0413
+  },
+  {
+   "label": "Bo3 fav 0-4 joven",
+   "format": 3,
+   "age_bin": "fav 0-4 joven",
+   "period": "test 2022-2026",
+   "n": 2382,
+   "brier": 0.215138,
+   "fav_win_rate": 0.6558,
+   "mean_p_fav": 0.6383,
+   "gap": 0.0175
+  },
+  {
+   "label": "Bo3 fav 0-4 viejo",
+   "format": 3,
+   "age_bin": "fav 0-4 viejo",
+   "period": "test 2022-2026",
+   "n": 2322,
+   "brier": 0.228781,
+   "fav_win_rate": 0.615,
+   "mean_p_fav": 0.6322,
+   "gap": -0.0172
+  },
+  {
+   "label": "Bo3 fav 4+ viejo",
+   "format": 3,
+   "age_bin": "fav 4+ viejo",
+   "period": "test 2022-2026",
+   "n": 2060,
+   "brier": 0.236132,
+   "fav_win_rate": 0.5772,
+   "mean_p_fav": 0.6338,
+   "gap": -0.0566
+  },
+  {
+   "label": "Bo5 fav 4+ joven",
+   "format": 5,
+   "age_bin": "fav 4+ joven",
+   "period": "test 2022-2026",
+   "n": 563,
+   "brier": 0.165575,
+   "fav_win_rate": 0.7726,
+   "mean_p_fav": 0.6778,
+   "gap": 0.0948
+  },
+  {
+   "label": "Bo5 fav 0-4 joven",
+   "format": 5,
+   "age_bin": "fav 0-4 joven",
+   "period": "test 2022-2026",
+   "n": 525,
+   "brier": 0.18506,
+   "fav_win_rate": 0.739,
+   "mean_p_fav": 0.6618,
+   "gap": 0.0772
+  },
+  {
+   "label": "Bo5 fav 0-4 viejo",
+   "format": 5,
+   "age_bin": "fav 0-4 viejo",
+   "period": "test 2022-2026",
+   "n": 471,
+   "brier": 0.192038,
+   "fav_win_rate": 0.7006,
+   "mean_p_fav": 0.6655,
+   "gap": 0.0351
+  },
+  {
+   "label": "Bo5 fav 4+ viejo",
+   "format": 5,
+   "age_bin": "fav 4+ viejo",
+   "period": "test 2022-2026",
+   "n": 483,
+   "brier": 0.197075,
+   "fav_win_rate": 0.6646,
+   "mean_p_fav": 0.6615,
+   "gap": 0.0031
+  }
+ ],
+ "bins": [
+  {
+   "label": "Bo5 fav 4+ joven",
+   "format": 5,
+   "age_bin": "fav 4+ joven",
+   "period": "validación 2018-2021",
+   "n": 462,
+   "brier": 0.193811,
+   "fav_win_rate": 0.7186,
+   "mean_p_fav": 0.6607,
+   "gap": 0.0579
+  },
+  {
+   "label": "Bo5 fav 0-4 joven",
+   "format": 5,
+   "age_bin": "fav 0-4 joven",
+   "period": "validación 2018-2021",
+   "n": 364,
+   "brier": 0.187555,
+   "fav_win_rate": 0.739,
+   "mean_p_fav": 0.6596,
+   "gap": 0.0794
+  },
+  {
+   "label": "Bo5 fav 0-4 viejo",
+   "format": 5,
+   "age_bin": "fav 0-4 viejo",
+   "period": "validación 2018-2021",
+   "n": 397,
+   "brier": 0.178001,
+   "fav_win_rate": 0.7481,
+   "mean_p_fav": 0.6666,
+   "gap": 0.0815
+  },
+  {
+   "label": "Bo5 fav 4+ viejo",
+   "format": 5,
+   "age_bin": "fav 4+ viejo",
+   "period": "validación 2018-2021",
+   "n": 511,
+   "brier": 0.176789,
+   "fav_win_rate": 0.7065,
+   "mean_p_fav": 0.6864,
+   "gap": 0.0201
+  },
+  {
+   "label": "Bo5 fav 4+ joven",
+   "format": 5,
+   "age_bin": "fav 4+ joven",
+   "period": "test 2022-2026",
+   "n": 563,
+   "brier": 0.165575,
+   "fav_win_rate": 0.7726,
+   "mean_p_fav": 0.6778,
+   "gap": 0.0948
+  },
+  {
+   "label": "Bo5 fav 0-4 joven",
+   "format": 5,
+   "age_bin": "fav 0-4 joven",
+   "period": "test 2022-2026",
+   "n": 525,
+   "brier": 0.18506,
+   "fav_win_rate": 0.739,
+   "mean_p_fav": 0.6618,
+   "gap": 0.0772
+  },
+  {
+   "label": "Bo5 fav 0-4 viejo",
+   "format": 5,
+   "age_bin": "fav 0-4 viejo",
+   "period": "test 2022-2026",
+   "n": 471,
+   "brier": 0.192038,
+   "fav_win_rate": 0.7006,
+   "mean_p_fav": 0.6655,
+   "gap": 0.0351
+  },
+  {
+   "label": "Bo5 fav 4+ viejo",
+   "format": 5,
+   "age_bin": "fav 4+ viejo",
+   "period": "test 2022-2026",
+   "n": 483,
+   "brier": 0.197075,
+   "fav_win_rate": 0.6646,
+   "mean_p_fav": 0.6615,
+   "gap": 0.0031
+  }
+ ],
+ "headline": [
+  {
+   "label": "Bo3 fav 4+ joven",
+   "format": 3,
+   "age_bin": "fav 4+ joven",
+   "period": "test 2022-2026",
+   "n": 2481,
+   "brier": 0.204586,
+   "fav_win_rate": 0.6884,
+   "mean_p_fav": 0.6471,
+   "gap": 0.0413
+  },
+  {
+   "label": "Bo3 fav 0-4 joven",
+   "format": 3,
+   "age_bin": "fav 0-4 joven",
+   "period": "test 2022-2026",
+   "n": 2382,
+   "brier": 0.215138,
+   "fav_win_rate": 0.6558,
+   "mean_p_fav": 0.6383,
+   "gap": 0.0175
+  },
+  {
+   "label": "Bo3 fav 0-4 viejo",
+   "format": 3,
+   "age_bin": "fav 0-4 viejo",
+   "period": "test 2022-2026",
+   "n": 2322,
+   "brier": 0.228781,
+   "fav_win_rate": 0.615,
+   "mean_p_fav": 0.6322,
+   "gap": -0.0172
+  },
+  {
+   "label": "Bo3 fav 4+ viejo",
+   "format": 3,
+   "age_bin": "fav 4+ viejo",
+   "period": "test 2022-2026",
+   "n": 2060,
+   "brier": 0.236132,
+   "fav_win_rate": 0.5772,
+   "mean_p_fav": 0.6338,
+   "gap": -0.0566
+  },
+  {
+   "label": "Bo5 fav 4+ joven",
+   "format": 5,
+   "age_bin": "fav 4+ joven",
+   "period": "test 2022-2026",
+   "n": 563,
+   "brier": 0.165575,
+   "fav_win_rate": 0.7726,
+   "mean_p_fav": 0.6778,
+   "gap": 0.0948
+  },
+  {
+   "label": "Bo5 fav 0-4 joven",
+   "format": 5,
+   "age_bin": "fav 0-4 joven",
+   "period": "test 2022-2026",
+   "n": 525,
+   "brier": 0.18506,
+   "fav_win_rate": 0.739,
+   "mean_p_fav": 0.6618,
+   "gap": 0.0772
+  },
+  {
+   "label": "Bo5 fav 0-4 viejo",
+   "format": 5,
+   "age_bin": "fav 0-4 viejo",
+   "period": "test 2022-2026",
+   "n": 471,
+   "brier": 0.192038,
+   "fav_win_rate": 0.7006,
+   "mean_p_fav": 0.6655,
+   "gap": 0.0351
+  },
+  {
+   "label": "Bo5 fav 4+ viejo",
+   "format": 5,
+   "age_bin": "fav 4+ viejo",
+   "period": "test 2022-2026",
+   "n": 483,
+   "brier": 0.197075,
+   "fav_win_rate": 0.6646,
+   "mean_p_fav": 0.6615,
+   "gap": 0.0031
+  }
+ ]
+}

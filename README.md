@@ -1,6 +1,6 @@
 # Deporte × Finanzas, Sports + Finance Analytics
 
-Proyecto paraguas de **Eduardo Ramos, CFA**: los mismos métodos
+Proyecto paraguas de **Eduardo Ramos**: los mismos métodos
 cuantitativos, probabilidad, riesgo, optimización, backtesting, aplicados
 al deporte y a los mercados. Este repositorio es la portada y el lugar de
 los *cruces*: preguntas que son a la vez deportivas y financieras.

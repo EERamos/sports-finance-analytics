@@ -1,0 +1,100 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, vía espejo Aneeshers/tennis-sackmann-archive (caché repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "cutoff": "2026-05-25",
+ "matches": 31860,
+ "chosen_a": 1.15,
+ "bootstrap": {
+  "b": 5000,
+  "seed": 42,
+  "paired": true,
+  "interval": "percentile"
+ },
+ "rows": [
+  {
+   "period": "test 2022-2026",
+   "metric": "brier",
+   "n": 11287,
+   "gain": 0.000187,
+   "boot_se": 0.000162,
+   "ci90": [
+    -7.9e-05,
+    0.000462
+   ],
+   "ci95": [
+    -0.000131,
+    0.000511
+   ],
+   "ci99": [
+    -0.000215,
+    0.000605
+   ],
+   "p_gain_le_zero": 0.1202
+  },
+  {
+   "period": "test 2022-2026",
+   "metric": "log_loss",
+   "n": 11287,
+   "gain": 0.000653,
+   "boot_se": 0.000443,
+   "ci90": [
+    -6.8e-05,
+    0.001405
+   ],
+   "ci95": [
+    -0.000212,
+    0.001526
+   ],
+   "ci99": [
+    -0.000469,
+    0.001807
+   ],
+   "p_gain_le_zero": 0.0676
+  },
+  {
+   "period": "validación 2018-2021",
+   "metric": "brier",
+   "n": 8445,
+   "gain": 0.000264,
+   "boot_se": 0.00018,
+   "ci90": [
+    -3.7e-05,
+    0.000552
+   ],
+   "ci95": [
+    -8.9e-05,
+    0.000613
+   ],
+   "ci99": [
+    -0.000222,
+    0.000729
+   ],
+   "p_gain_le_zero": 0.0728
+  },
+  {
+   "period": "validación 2018-2021",
+   "metric": "log_loss",
+   "n": 8445,
+   "gain": 0.001028,
+   "boot_se": 0.000486,
+   "ci90": [
+    0.000229,
+    0.001826
+   ],
+   "ci95": [
+    5.2e-05,
+    0.001967
+   ],
+   "ci99": [
+    -0.000267,
+    0.00229
+   ],
+   "p_gain_le_zero": 0.02
+  }
+ ],
+ "missing_rank": {
+  "val": 20,
+  "test": 18
+ },
+ "missing_serve_stats": 1424
+}

@@ -1,0 +1,193 @@
+{
+  "assumptions": {
+    "p_win": 0.55,
+    "decimal_odds": 2.0,
+    "kelly_fraction": 0.10000000000000009,
+    "n_bets": 250,
+    "n_paths": 1000,
+    "seed": 42,
+    "bankroll": 1000.0,
+    "ruin_definition": "bankroll ever <= 10% of initial",
+    "note": "Pure math under stated assumptions; p assumed known. Education only, not betting or investment advice."
+  },
+  "grid": [
+    {
+      "multiplier": 0.0,
+      "fraction": 0.0,
+      "growth_rate_per_bet": 0.0,
+      "ruin_probability": 0.0,
+      "median_final_per_1000": 1000.0,
+      "median_max_drawdown": 0.0
+    },
+    {
+      "multiplier": 0.125,
+      "fraction": 0.012500000000000011,
+      "growth_rate_per_bet": 0.0011719340061193823,
+      "ruin_probability": 0.0,
+      "median_final_per_1000": 1323.7688403975508,
+      "median_max_drawdown": 0.13180209246068725
+    },
+    {
+      "multiplier": 0.25,
+      "fraction": 0.025000000000000022,
+      "growth_rate_per_bet": 0.002187923331773884,
+      "ruin_probability": 0.0,
+      "median_final_per_1000": 1685.3539863429646,
+      "median_max_drawdown": 0.25225042448099955
+    },
+    {
+      "multiplier": 0.375,
+      "fraction": 0.03750000000000003,
+      "growth_rate_per_bet": 0.0030481394484049816,
+      "ruin_probability": 0.0,
+      "median_final_per_1000": 2063.73463105835,
+      "median_max_drawdown": 0.36370690886442836
+    },
+    {
+      "multiplier": 0.5,
+      "fraction": 0.050000000000000044,
+      "growth_rate_per_bet": 0.003752607818789871,
+      "ruin_probability": 0.0,
+      "median_final_per_1000": 2430.5321506615123,
+      "median_max_drawdown": 0.4633522662214971
+    },
+    {
+      "multiplier": 0.625,
+      "fraction": 0.06250000000000006,
+      "growth_rate_per_bet": 0.004301207487132145,
+      "ruin_probability": 0.001,
+      "median_final_per_1000": 2753.080042286304,
+      "median_max_drawdown": 0.5497470079219413
+    },
+    {
+      "multiplier": 0.75,
+      "fraction": 0.07500000000000007,
+      "growth_rate_per_bet": 0.00469367020742404,
+      "ruin_probability": 0.008,
+      "median_final_per_1000": 2998.992654151876,
+      "median_max_drawdown": 0.6244487797923577
+    },
+    {
+      "multiplier": 0.875,
+      "fraction": 0.08750000000000008,
+      "growth_rate_per_bet": 0.00492957910291545,
+      "ruin_probability": 0.018,
+      "median_final_per_1000": 3141.405894996463,
+      "median_max_drawdown": 0.691385828361647
+    },
+    {
+      "multiplier": 1.0,
+      "fraction": 0.10000000000000009,
+      "growth_rate_per_bet": 0.005008366846356846,
+      "ruin_probability": 0.037,
+      "median_final_per_1000": 3163.744719645347,
+      "median_max_drawdown": 0.7496587315374433
+    },
+    {
+      "multiplier": 1.125,
+      "fraction": 0.1125000000000001,
+      "growth_rate_per_bet": 0.004929313347387249,
+      "ruin_probability": 0.068,
+      "median_final_per_1000": 3062.8629725644196,
+      "median_max_drawdown": 0.7986493219048796
+    },
+    {
+      "multiplier": 1.25,
+      "fraction": 0.1250000000000001,
+      "growth_rate_per_bet": 0.004691542929975735,
+      "ruin_probability": 0.107,
+      "median_final_per_1000": 2849.7421552723213,
+      "median_max_drawdown": 0.8436001317819224
+    },
+    {
+      "multiplier": 1.375,
+      "fraction": 0.13750000000000012,
+      "growth_rate_per_bet": 0.004294020979152657,
+      "ruin_probability": 0.16,
+      "median_final_per_1000": 2547.541416862113,
+      "median_max_drawdown": 0.8789397516177253
+    },
+    {
+      "multiplier": 1.5,
+      "fraction": 0.15000000000000013,
+      "growth_rate_per_bet": 0.0037355500323385804,
+      "ruin_probability": 0.21,
+      "median_final_per_1000": 2187.4731658801493,
+      "median_max_drawdown": 0.9072536728081804
+    },
+    {
+      "multiplier": 1.625,
+      "fraction": 0.16250000000000014,
+      "growth_rate_per_bet": 0.0030147652863438817,
+      "ruin_probability": 0.285,
+      "median_final_per_1000": 1803.5156244074417,
+      "median_max_drawdown": 0.9316568743407002
+    },
+    {
+      "multiplier": 1.75,
+      "fraction": 0.17500000000000016,
+      "growth_rate_per_bet": 0.0021301294865120196,
+      "ruin_probability": 0.342,
+      "median_final_per_1000": 1427.196958158532,
+      "median_max_drawdown": 0.9505404730353009
+    },
+    {
+      "multiplier": 1.875,
+      "fraction": 0.18750000000000017,
+      "growth_rate_per_bet": 0.0010799271594525428,
+      "ruin_probability": 0.409,
+      "median_final_per_1000": 1083.5438143931283,
+      "median_max_drawdown": 0.9641659229168482
+    },
+    {
+      "multiplier": 2.0,
+      "fraction": 0.20000000000000018,
+      "growth_rate_per_bet": -0.00013774185471934763,
+      "ruin_probability": 0.472,
+      "median_final_per_1000": 788.858734625284,
+      "median_max_drawdown": 0.9750340671711872
+    }
+  ],
+  "estimation_error": [
+    {
+      "p_assumed": 0.55,
+      "p_true": 0.55,
+      "fraction_staked": 0.10000000000000009,
+      "true_edge": 0.10000000000000009,
+      "true_growth_rate": 0.005008366846356846,
+      "optimal_fraction_at_true_p": 0.10000000000000009
+    },
+    {
+      "p_assumed": 0.55,
+      "p_true": 0.54,
+      "fraction_staked": 0.10000000000000009,
+      "true_edge": 0.08000000000000007,
+      "true_growth_rate": 0.003001659891735335,
+      "optimal_fraction_at_true_p": 0.08000000000000007
+    },
+    {
+      "p_assumed": 0.55,
+      "p_true": 0.53,
+      "fraction_staked": 0.10000000000000009,
+      "true_edge": 0.06000000000000005,
+      "true_growth_rate": 0.0009949529371138174,
+      "optimal_fraction_at_true_p": 0.06000000000000005
+    },
+    {
+      "p_assumed": 0.55,
+      "p_true": 0.52,
+      "fraction_staked": 0.10000000000000009,
+      "true_edge": 0.040000000000000036,
+      "true_growth_rate": -0.0010117540175077003,
+      "optimal_fraction_at_true_p": 0.040000000000000036
+    },
+    {
+      "p_assumed": 0.55,
+      "p_true": 0.5,
+      "fraction_staked": 0.10000000000000009,
+      "true_edge": 0.0,
+      "true_growth_rate": -0.005025167926750729,
+      "optimal_fraction_at_true_p": 0.0
+    }
+  ]
+}

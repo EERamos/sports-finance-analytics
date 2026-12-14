@@ -1,0 +1,161 @@
+{
+ "cutoff": "2026-05-25",
+ "frozen_weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "license": "CC BY-NC-SA 4.0",
+ "matches": 31860,
+ "missing_rank": {
+  "2018": 6,
+  "2019": 3,
+  "2020": 7,
+  "2021": 4,
+  "2022": 2,
+  "2023": 9,
+  "2024": 5,
+  "2025": 2
+ },
+ "missing_serve_stats": 1424,
+ "rows": [
+  {
+   "year": 2018,
+   "n": 2518,
+   "weights": {
+    "elo": 0.5,
+    "rank": 0.1,
+    "serve_return": 0.4
+   },
+   "brier_optimal": 0.21603,
+   "brier_frozen": 0.21608,
+   "gain_in_sample": 4.7e-05,
+   "l1_distance": 0.1
+  },
+  {
+   "year": 2019,
+   "n": 2398,
+   "weights": {
+    "elo": 0.5,
+    "rank": 0.0,
+    "serve_return": 0.5
+   },
+   "brier_optimal": 0.21645,
+   "brier_frozen": 0.21648,
+   "gain_in_sample": 3.7e-05,
+   "l1_distance": 0.1
+  },
+  {
+   "year": 2020,
+   "n": 1194,
+   "weights": {
+    "elo": 0.45,
+    "rank": 0.0,
+    "serve_return": 0.55
+   },
+   "brier_optimal": 0.20871,
+   "brier_frozen": 0.20884,
+   "gain_in_sample": 0.000132,
+   "l1_distance": 0.2
+  },
+  {
+   "year": 2021,
+   "n": 2335,
+   "weights": {
+    "elo": 0.5,
+    "rank": 0.05,
+    "serve_return": 0.45
+   },
+   "brier_optimal": 0.2119,
+   "brier_frozen": 0.2119,
+   "gain_in_sample": 0.0,
+   "l1_distance": 0.0
+  },
+  {
+   "year": 2022,
+   "n": 2515,
+   "weights": {
+    "elo": 0.55,
+    "rank": 0.0,
+    "serve_return": 0.45
+   },
+   "brier_optimal": 0.21068,
+   "brier_frozen": 0.21076,
+   "gain_in_sample": 7.9e-05,
+   "l1_distance": 0.1
+  },
+  {
+   "year": 2023,
+   "n": 2463,
+   "weights": {
+    "elo": 0.4,
+    "rank": 0.1,
+    "serve_return": 0.5
+   },
+   "brier_optimal": 0.21537,
+   "brier_frozen": 0.2154,
+   "gain_in_sample": 3.3e-05,
+   "l1_distance": 0.2
+  },
+  {
+   "year": 2024,
+   "n": 2662,
+   "weights": {
+    "elo": 0.6,
+    "rank": 0.1,
+    "serve_return": 0.3
+   },
+   "brier_optimal": 0.21214,
+   "brier_frozen": 0.21236,
+   "gain_in_sample": 0.00022,
+   "l1_distance": 0.3
+  },
+  {
+   "year": 2025,
+   "n": 2428,
+   "weights": {
+    "elo": 0.45,
+    "rank": 0.2,
+    "serve_return": 0.35
+   },
+   "brier_optimal": 0.21627,
+   "brier_frozen": 0.21652,
+   "gain_in_sample": 0.000255,
+   "l1_distance": 0.3
+  },
+  {
+   "year": 2026,
+   "n": 1219,
+   "weights": {
+    "elo": 0.45,
+    "rank": 0.35,
+    "serve_return": 0.2
+   },
+   "brier_optimal": 0.21393,
+   "brier_frozen": 0.21502,
+   "gain_in_sample": 0.00109,
+   "l1_distance": 0.6
+  }
+ ],
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, vía espejo Aneeshers/tennis-sackmann-archive (caché repo hermano)",
+ "stability": {
+  "elo": {
+   "min": 0.4,
+   "max": 0.6,
+   "mean": 0.4889,
+   "sd": 0.0567
+  },
+  "rank": {
+   "min": 0.0,
+   "max": 0.35,
+   "mean": 0.1,
+   "sd": 0.108
+  },
+  "serve_return": {
+   "min": 0.2,
+   "max": 0.55,
+   "mean": 0.4111,
+   "sd": 0.1048
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "source": "nflverse draft_picks (Pro Football Reference vía nflverse), CC-BY 4.0, cohorte 1980-2015 (ola 3)",
+ "fit": {
+  "a": 77.2212,
+  "b": -13.2226,
+  "n": 9079
+ },
+ "chart": {
+  "1": 1000,
+  "5": 724,
+  "10": 606,
+  "20": 487,
+  "32": 407,
+  "40": 368,
+  "64": 288,
+  "100": 211,
+  "150": 142,
+  "256": 50
+ },
+ "note": "Canjes de ejemplo hipotéticos; ningún traspaso histórico afirmado. Sin salarios: no hay excedente sobre contrato de novato."
+}

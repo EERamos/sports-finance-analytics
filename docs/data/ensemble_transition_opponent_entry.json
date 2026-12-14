@@ -1,0 +1,331 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "transicion = proxy declarado de mes de inicio del torneo (tourney_date) en abril/junio/julio (ola 48), resto estable; winner_entry/loser_entry del rival (no favorito) reales de la fuente",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "transición rival directo",
+   "transition": true,
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 1594,
+   "brier": 0.222273,
+   "fav_win_rate": 0.6267,
+   "mean_p_fav": 0.6234,
+   "gap": 0.0033
+  },
+  {
+   "label": "transición rival Q",
+   "transition": true,
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 300,
+   "brier": 0.228826,
+   "fav_win_rate": 0.63,
+   "mean_p_fav": 0.6491,
+   "gap": -0.0191
+  },
+  {
+   "label": "transición rival WC",
+   "transition": true,
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 144,
+   "brier": 0.209917,
+   "fav_win_rate": 0.6875,
+   "mean_p_fav": 0.6364,
+   "gap": 0.0511
+  },
+  {
+   "label": "transición rival LL",
+   "transition": true,
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 79,
+   "brier": 0.233929,
+   "fav_win_rate": 0.6582,
+   "mean_p_fav": 0.6481,
+   "gap": 0.0101
+  },
+  {
+   "label": "estable rival directo",
+   "transition": false,
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 4732,
+   "brier": 0.210818,
+   "fav_win_rate": 0.6631,
+   "mean_p_fav": 0.6377,
+   "gap": 0.0254
+  },
+  {
+   "label": "estable rival Q",
+   "transition": false,
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 874,
+   "brier": 0.213187,
+   "fav_win_rate": 0.6419,
+   "mean_p_fav": 0.6601,
+   "gap": -0.0182
+  },
+  {
+   "label": "estable rival WC",
+   "transition": false,
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 353,
+   "brier": 0.212754,
+   "fav_win_rate": 0.6487,
+   "mean_p_fav": 0.6654,
+   "gap": -0.0167
+  },
+  {
+   "label": "estable rival LL",
+   "transition": false,
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 194,
+   "brier": 0.194411,
+   "fav_win_rate": 0.7268,
+   "mean_p_fav": 0.6644,
+   "gap": 0.0624
+  },
+  {
+   "label": "transición rival directo",
+   "transition": true,
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 2297,
+   "brier": 0.217584,
+   "fav_win_rate": 0.6395,
+   "mean_p_fav": 0.6287,
+   "gap": 0.0108
+  },
+  {
+   "label": "transición rival Q",
+   "transition": true,
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 441,
+   "brier": 0.217436,
+   "fav_win_rate": 0.6553,
+   "mean_p_fav": 0.6571,
+   "gap": -0.0018
+  },
+  {
+   "label": "transición rival WC",
+   "transition": true,
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 178,
+   "brier": 0.195498,
+   "fav_win_rate": 0.7191,
+   "mean_p_fav": 0.6395,
+   "gap": 0.0796
+  },
+  {
+   "label": "transición rival LL",
+   "transition": true,
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 122,
+   "brier": 0.213642,
+   "fav_win_rate": 0.6557,
+   "mean_p_fav": 0.6412,
+   "gap": 0.0145
+  },
+  {
+   "label": "estable rival directo",
+   "transition": false,
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 6132,
+   "brier": 0.210859,
+   "fav_win_rate": 0.6583,
+   "mean_p_fav": 0.6416,
+   "gap": 0.0167
+  },
+  {
+   "label": "estable rival Q",
+   "transition": false,
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 1088,
+   "brier": 0.221075,
+   "fav_win_rate": 0.6278,
+   "mean_p_fav": 0.6693,
+   "gap": -0.0415
+  },
+  {
+   "label": "estable rival WC",
+   "transition": false,
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 553,
+   "brier": 0.217706,
+   "fav_win_rate": 0.642,
+   "mean_p_fav": 0.6551,
+   "gap": -0.0131
+  },
+  {
+   "label": "estable rival LL",
+   "transition": false,
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 271,
+   "brier": 0.217361,
+   "fav_win_rate": 0.6716,
+   "mean_p_fav": 0.6714,
+   "gap": 0.0002
+  }
+ ],
+ "excluded_other": {
+  "validación 2018-2021": 175,
+  "test 2022-2026": 205
+ },
+ "bins": [
+  {
+   "label": "transición rival Q",
+   "transition": true,
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 300,
+   "brier": 0.228826,
+   "fav_win_rate": 0.63,
+   "mean_p_fav": 0.6491,
+   "gap": -0.0191
+  },
+  {
+   "label": "estable rival Q",
+   "transition": false,
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 874,
+   "brier": 0.213187,
+   "fav_win_rate": 0.6419,
+   "mean_p_fav": 0.6601,
+   "gap": -0.0182
+  },
+  {
+   "label": "transición rival Q",
+   "transition": true,
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 441,
+   "brier": 0.217436,
+   "fav_win_rate": 0.6553,
+   "mean_p_fav": 0.6571,
+   "gap": -0.0018
+  },
+  {
+   "label": "estable rival Q",
+   "transition": false,
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 1088,
+   "brier": 0.221075,
+   "fav_win_rate": 0.6278,
+   "mean_p_fav": 0.6693,
+   "gap": -0.0415
+  }
+ ],
+ "headline": [
+  {
+   "label": "transición rival directo",
+   "transition": true,
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 2297,
+   "brier": 0.217584,
+   "fav_win_rate": 0.6395,
+   "mean_p_fav": 0.6287,
+   "gap": 0.0108
+  },
+  {
+   "label": "transición rival Q",
+   "transition": true,
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 441,
+   "brier": 0.217436,
+   "fav_win_rate": 0.6553,
+   "mean_p_fav": 0.6571,
+   "gap": -0.0018
+  },
+  {
+   "label": "transición rival WC",
+   "transition": true,
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 178,
+   "brier": 0.195498,
+   "fav_win_rate": 0.7191,
+   "mean_p_fav": 0.6395,
+   "gap": 0.0796
+  },
+  {
+   "label": "transición rival LL",
+   "transition": true,
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 122,
+   "brier": 0.213642,
+   "fav_win_rate": 0.6557,
+   "mean_p_fav": 0.6412,
+   "gap": 0.0145
+  },
+  {
+   "label": "estable rival directo",
+   "transition": false,
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 6132,
+   "brier": 0.210859,
+   "fav_win_rate": 0.6583,
+   "mean_p_fav": 0.6416,
+   "gap": 0.0167
+  },
+  {
+   "label": "estable rival Q",
+   "transition": false,
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 1088,
+   "brier": 0.221075,
+   "fav_win_rate": 0.6278,
+   "mean_p_fav": 0.6693,
+   "gap": -0.0415
+  },
+  {
+   "label": "estable rival WC",
+   "transition": false,
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 553,
+   "brier": 0.217706,
+   "fav_win_rate": 0.642,
+   "mean_p_fav": 0.6551,
+   "gap": -0.0131
+  },
+  {
+   "label": "estable rival LL",
+   "transition": false,
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 271,
+   "brier": 0.217361,
+   "fav_win_rate": 0.6716,
+   "mean_p_fav": 0.6714,
+   "gap": 0.0002
+  }
+ ]
+}

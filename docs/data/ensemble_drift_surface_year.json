@@ -1,0 +1,385 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (caché repo hermaño)",
+ "license": "CC BY-NC-SA 4.0",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "rows": [
+  {
+   "surface": "Hard",
+   "label": "Dura",
+   "year": 2018,
+   "n": 1487,
+   "brier": 0.213414,
+   "fav_win_rate": 0.6516,
+   "mean_p_fav": 0.6441,
+   "gap": 0.0075,
+   "ece_fav": 0.030632
+  },
+  {
+   "surface": "Hard",
+   "label": "Dura",
+   "year": 2019,
+   "n": 1397,
+   "brier": 0.216009,
+   "fav_win_rate": 0.6464,
+   "mean_p_fav": 0.6427,
+   "gap": 0.0037,
+   "ece_fav": 0.019563
+  },
+  {
+   "surface": "Hard",
+   "label": "Dura",
+   "year": 2020,
+   "n": 886,
+   "brier": 0.205746,
+   "fav_win_rate": 0.6817,
+   "mean_p_fav": 0.6473,
+   "gap": 0.0344,
+   "ece_fav": 0.034429
+  },
+  {
+   "surface": "Hard",
+   "label": "Dura",
+   "year": 2021,
+   "n": 1382,
+   "brier": 0.211894,
+   "fav_win_rate": 0.6592,
+   "mean_p_fav": 0.6441,
+   "gap": 0.0151,
+   "ece_fav": 0.016104
+  },
+  {
+   "surface": "Hard",
+   "label": "Dura",
+   "year": 2022,
+   "n": 1532,
+   "brier": 0.209682,
+   "fav_win_rate": 0.6638,
+   "mean_p_fav": 0.6457,
+   "gap": 0.0181,
+   "ece_fav": 0.022205
+  },
+  {
+   "surface": "Hard",
+   "label": "Dura",
+   "year": 2023,
+   "n": 1433,
+   "brier": 0.214292,
+   "fav_win_rate": 0.6518,
+   "mean_p_fav": 0.6489,
+   "gap": 0.0029,
+   "ece_fav": 0.008768
+  },
+  {
+   "surface": "Hard",
+   "label": "Dura",
+   "year": 2024,
+   "n": 1579,
+   "brier": 0.212756,
+   "fav_win_rate": 0.6479,
+   "mean_p_fav": 0.6486,
+   "gap": -0.0007,
+   "ece_fav": 0.018862
+  },
+  {
+   "surface": "Hard",
+   "label": "Dura",
+   "year": 2025,
+   "n": 1468,
+   "brier": 0.216122,
+   "fav_win_rate": 0.6492,
+   "mean_p_fav": 0.6475,
+   "gap": 0.0017,
+   "ece_fav": 0.006817
+  },
+  {
+   "surface": "Hard",
+   "label": "Dura",
+   "year": 2026,
+   "n": 632,
+   "brier": 0.209546,
+   "fav_win_rate": 0.6788,
+   "mean_p_fav": 0.653,
+   "gap": 0.0258,
+   "ece_fav": 0.029876
+  },
+  {
+   "surface": "Clay",
+   "label": "Arcilla",
+   "year": 2018,
+   "n": 741,
+   "brier": 0.220365,
+   "fav_win_rate": 0.6329,
+   "mean_p_fav": 0.6321,
+   "gap": 0.0008,
+   "ece_fav": 0.030049
+  },
+  {
+   "surface": "Clay",
+   "label": "Arcilla",
+   "year": 2019,
+   "n": 699,
+   "brier": 0.219569,
+   "fav_win_rate": 0.6338,
+   "mean_p_fav": 0.6254,
+   "gap": 0.0084,
+   "ece_fav": 0.011309
+  },
+  {
+   "surface": "Clay",
+   "label": "Arcilla",
+   "year": 2020,
+   "n": 308,
+   "brier": 0.217732,
+   "fav_win_rate": 0.6461,
+   "mean_p_fav": 0.6356,
+   "gap": 0.0105,
+   "ece_fav": 0.057225
+  },
+  {
+   "surface": "Clay",
+   "label": "Arcilla",
+   "year": 2021,
+   "n": 689,
+   "brier": 0.214786,
+   "fav_win_rate": 0.6531,
+   "mean_p_fav": 0.6338,
+   "gap": 0.0193,
+   "ece_fav": 0.025399
+  },
+  {
+   "surface": "Clay",
+   "label": "Arcilla",
+   "year": 2022,
+   "n": 703,
+   "brier": 0.215776,
+   "fav_win_rate": 0.6444,
+   "mean_p_fav": 0.6337,
+   "gap": 0.0107,
+   "ece_fav": 0.029272
+  },
+  {
+   "surface": "Clay",
+   "label": "Arcilla",
+   "year": 2023,
+   "n": 746,
+   "brier": 0.217899,
+   "fav_win_rate": 0.626,
+   "mean_p_fav": 0.6359,
+   "gap": -0.0099,
+   "ece_fav": 0.032521
+  },
+  {
+   "surface": "Clay",
+   "label": "Arcilla",
+   "year": 2024,
+   "n": 804,
+   "brier": 0.213515,
+   "fav_win_rate": 0.648,
+   "mean_p_fav": 0.6391,
+   "gap": 0.0089,
+   "ece_fav": 0.019308
+  },
+  {
+   "surface": "Clay",
+   "label": "Arcilla",
+   "year": 2025,
+   "n": 690,
+   "brier": 0.219912,
+   "fav_win_rate": 0.6406,
+   "mean_p_fav": 0.6369,
+   "gap": 0.0037,
+   "ece_fav": 0.020176
+  },
+  {
+   "surface": "Clay",
+   "label": "Arcilla",
+   "year": 2026,
+   "n": 587,
+   "brier": 0.220913,
+   "fav_win_rate": 0.632,
+   "mean_p_fav": 0.6401,
+   "gap": -0.0081,
+   "ece_fav": 0.026522
+  },
+  {
+   "surface": "Grass",
+   "label": "Hierba",
+   "year": 2018,
+   "n": 290,
+   "brier": 0.218803,
+   "fav_win_rate": 0.6379,
+   "mean_p_fav": 0.636,
+   "gap": 0.0019,
+   "ece_fav": 0.029883
+  },
+  {
+   "surface": "Grass",
+   "label": "Hierba",
+   "year": 2019,
+   "n": 302,
+   "brier": 0.211528,
+   "fav_win_rate": 0.6623,
+   "mean_p_fav": 0.6365,
+   "gap": 0.0258,
+   "ece_fav": 0.027944
+  },
+  {
+   "surface": "Grass",
+   "label": "Hierba",
+   "year": 2021,
+   "n": 264,
+   "brier": 0.204421,
+   "fav_win_rate": 0.697,
+   "mean_p_fav": 0.6313,
+   "gap": 0.0657,
+   "ece_fav": 0.065671
+  },
+  {
+   "surface": "Grass",
+   "label": "Hierba",
+   "year": 2022,
+   "n": 280,
+   "brier": 0.204031,
+   "fav_win_rate": 0.675,
+   "mean_p_fav": 0.6313,
+   "gap": 0.0437,
+   "ece_fav": 0.057655
+  },
+  {
+   "surface": "Grass",
+   "label": "Hierba",
+   "year": 2023,
+   "n": 284,
+   "brier": 0.214461,
+   "fav_win_rate": 0.6761,
+   "mean_p_fav": 0.6309,
+   "gap": 0.0452,
+   "ece_fav": 0.045126
+  },
+  {
+   "surface": "Grass",
+   "label": "Hierba",
+   "year": 2024,
+   "n": 279,
+   "brier": 0.206774,
+   "fav_win_rate": 0.6595,
+   "mean_p_fav": 0.6351,
+   "gap": 0.0244,
+   "ece_fav": 0.024353
+  },
+  {
+   "surface": "Grass",
+   "label": "Hierba",
+   "year": 2025,
+   "n": 270,
+   "brier": 0.210025,
+   "fav_win_rate": 0.6889,
+   "mean_p_fav": 0.6408,
+   "gap": 0.0481,
+   "ece_fav": 0.051825
+  }
+ ],
+ "drifts": {
+  "Hard": {
+   "years": "2018-2025",
+   "n_years": 8,
+   "slope_pp_per_year": -0.183452,
+   "se_pp": 0.180876,
+   "t": -1.0142,
+   "r": -0.3826,
+   "mean_gap": 0.010337,
+   "weighted_slope_pp_per_year": -0.154541,
+   "weighted_mean_gap": 0.009042
+  },
+  "Clay": {
+   "years": "2018-2025",
+   "n_years": 8,
+   "slope_pp_per_year": -0.055952,
+   "se_pp": 0.141277,
+   "t": -0.396,
+   "r": -0.1596,
+   "mean_gap": 0.00655,
+   "weighted_slope_pp_per_year": -0.045067,
+   "weighted_mean_gap": 0.006104
+  },
+  "Grass": {
+   "years": "2018-2025",
+   "n_years": 7,
+   "slope_pp_per_year": 0.406812,
+   "se_pp": 0.312092,
+   "t": 1.3035,
+   "r": 0.5036,
+   "mean_gap": 0.0364,
+   "weighted_slope_pp_per_year": 0.417024,
+   "weighted_mean_gap": 0.035833
+  }
+ },
+ "pooled": [
+  {
+   "surface": "Hard",
+   "label": "Dura",
+   "period": "validación 2018-2021",
+   "n": 5152,
+   "brier": 0.212391,
+   "fav_win_rate": 0.6574,
+   "mean_p_fav": 0.6443,
+   "gap": 0.0131
+  },
+  {
+   "surface": "Hard",
+   "label": "Dura",
+   "period": "test 2022-2026",
+   "n": 6644,
+   "brier": 0.212817,
+   "fav_win_rate": 0.6556,
+   "mean_p_fav": 0.6482,
+   "gap": 0.0074
+  },
+  {
+   "surface": "Clay",
+   "label": "Arcilla",
+   "period": "validación 2018-2021",
+   "n": 2437,
+   "brier": 0.218227,
+   "fav_win_rate": 0.6405,
+   "mean_p_fav": 0.6311,
+   "gap": 0.0094
+  },
+  {
+   "surface": "Clay",
+   "label": "Arcilla",
+   "period": "test 2022-2026",
+   "n": 3530,
+   "brier": 0.217372,
+   "fav_win_rate": 0.6385,
+   "mean_p_fav": 0.6371,
+   "gap": 0.0014
+  },
+  {
+   "surface": "Grass",
+   "label": "Hierba",
+   "period": "validación 2018-2021",
+   "n": 856,
+   "brier": 0.211801,
+   "fav_win_rate": 0.6647,
+   "mean_p_fav": 0.6347,
+   "gap": 0.03
+  },
+  {
+   "surface": "Grass",
+   "label": "Hierba",
+   "period": "test 2022-2026",
+   "n": 1113,
+   "brier": 0.208834,
+   "fav_win_rate": 0.6748,
+   "mean_p_fav": 0.6345,
+   "gap": 0.0403
+  }
+ ]
+}

@@ -1,0 +1,474 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "winner_seed/loser_seed y winner_entry/loser_entry del rival (no favorito) reales de la fuente, sin proxy; categoria firmada de siembra del favorito; rival sembrado siempre directo: 9 celdas Q/WC/LL vacias por construccion",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "favorito sembrado, rival sin semilla rival directo",
+   "seed_cat": "sembrado_sin",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 2728,
+   "brier": 0.19672,
+   "fav_win_rate": 0.691,
+   "mean_p_fav": 0.6755,
+   "gap": 0.0155
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival Q",
+   "seed_cat": "sembrado_sin",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 581,
+   "brier": 0.205544,
+   "fav_win_rate": 0.6747,
+   "mean_p_fav": 0.7063,
+   "gap": -0.0316
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival WC",
+   "seed_cat": "sembrado_sin",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 251,
+   "brier": 0.189345,
+   "fav_win_rate": 0.7211,
+   "mean_p_fav": 0.6993,
+   "gap": 0.0218
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival LL",
+   "seed_cat": "sembrado_sin",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 108,
+   "brier": 0.162317,
+   "fav_win_rate": 0.8056,
+   "mean_p_fav": 0.7268,
+   "gap": 0.0788
+  },
+  {
+   "label": "ambos sembrados, favorito mejor semilla rival directo",
+   "seed_cat": "ambos_mejor",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 725,
+   "brier": 0.204684,
+   "fav_win_rate": 0.6993,
+   "mean_p_fav": 0.6664,
+   "gap": 0.0329
+  },
+  {
+   "label": "ninguno sembrado rival directo",
+   "seed_cat": "ninguno",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 2227,
+   "brier": 0.228951,
+   "fav_win_rate": 0.6188,
+   "mean_p_fav": 0.595,
+   "gap": 0.0238
+  },
+  {
+   "label": "ninguno sembrado rival Q",
+   "seed_cat": "ninguno",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 593,
+   "brier": 0.228588,
+   "fav_win_rate": 0.6037,
+   "mean_p_fav": 0.6092,
+   "gap": -0.0055
+  },
+  {
+   "label": "ninguno sembrado rival WC",
+   "seed_cat": "ninguno",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 246,
+   "brier": 0.234978,
+   "fav_win_rate": 0.5976,
+   "mean_p_fav": 0.6138,
+   "gap": -0.0162
+  },
+  {
+   "label": "ninguno sembrado rival LL",
+   "seed_cat": "ninguno",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 165,
+   "brier": 0.234339,
+   "fav_win_rate": 0.6424,
+   "mean_p_fav": 0.6158,
+   "gap": 0.0266
+  },
+  {
+   "label": "favorito sin semilla, rival sembrado rival directo",
+   "seed_cat": "sin_sembrado",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 493,
+   "brier": 0.244469,
+   "fav_win_rate": 0.5659,
+   "mean_p_fav": 0.5571,
+   "gap": 0.0088
+  },
+  {
+   "label": "ambos sembrados, favorito peor semilla rival directo",
+   "seed_cat": "ambos_peor",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 153,
+   "brier": 0.238237,
+   "fav_win_rate": 0.5752,
+   "mean_p_fav": 0.5593,
+   "gap": 0.0159
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival directo",
+   "seed_cat": "sembrado_sin",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 3622,
+   "brier": 0.19369,
+   "fav_win_rate": 0.704,
+   "mean_p_fav": 0.6811,
+   "gap": 0.0229
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival Q",
+   "seed_cat": "sembrado_sin",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 758,
+   "brier": 0.201621,
+   "fav_win_rate": 0.6966,
+   "mean_p_fav": 0.7217,
+   "gap": -0.0251
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival WC",
+   "seed_cat": "sembrado_sin",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 363,
+   "brier": 0.193646,
+   "fav_win_rate": 0.7218,
+   "mean_p_fav": 0.6983,
+   "gap": 0.0235
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival LL",
+   "seed_cat": "sembrado_sin",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 166,
+   "brier": 0.176506,
+   "fav_win_rate": 0.7771,
+   "mean_p_fav": 0.7382,
+   "gap": 0.0389
+  },
+  {
+   "label": "ambos sembrados, favorito mejor semilla rival directo",
+   "seed_cat": "ambos_mejor",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 1142,
+   "brier": 0.203003,
+   "fav_win_rate": 0.6813,
+   "mean_p_fav": 0.6606,
+   "gap": 0.0207
+  },
+  {
+   "label": "ninguno sembrado rival directo",
+   "seed_cat": "ninguno",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 2840,
+   "brier": 0.232019,
+   "fav_win_rate": 0.6134,
+   "mean_p_fav": 0.5954,
+   "gap": 0.018
+  },
+  {
+   "label": "ninguno sembrado rival Q",
+   "seed_cat": "ninguno",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 771,
+   "brier": 0.23812,
+   "fav_win_rate": 0.5759,
+   "mean_p_fav": 0.6108,
+   "gap": -0.0349
+  },
+  {
+   "label": "ninguno sembrado rival WC",
+   "seed_cat": "ninguno",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 368,
+   "brier": 0.230697,
+   "fav_win_rate": 0.6005,
+   "mean_p_fav": 0.6049,
+   "gap": -0.0044
+  },
+  {
+   "label": "ninguno sembrado rival LL",
+   "seed_cat": "ninguno",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 227,
+   "brier": 0.245239,
+   "fav_win_rate": 0.5859,
+   "mean_p_fav": 0.6063,
+   "gap": -0.0204
+  },
+  {
+   "label": "favorito sin semilla, rival sembrado rival directo",
+   "seed_cat": "sin_sembrado",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 581,
+   "brier": 0.245832,
+   "fav_win_rate": 0.525,
+   "mean_p_fav": 0.5627,
+   "gap": -0.0377
+  },
+  {
+   "label": "ambos sembrados, favorito peor semilla rival directo",
+   "seed_cat": "ambos_peor",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 244,
+   "brier": 0.236221,
+   "fav_win_rate": 0.5369,
+   "mean_p_fav": 0.5705,
+   "gap": -0.0336
+  }
+ ],
+ "excluded_other": {
+  "validación 2018-2021": 175,
+  "test 2022-2026": 205
+ },
+ "bins": [
+  {
+   "label": "favorito sembrado, rival sin semilla rival directo",
+   "seed_cat": "sembrado_sin",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 2728,
+   "brier": 0.19672,
+   "fav_win_rate": 0.691,
+   "mean_p_fav": 0.6755,
+   "gap": 0.0155
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival Q",
+   "seed_cat": "sembrado_sin",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 581,
+   "brier": 0.205544,
+   "fav_win_rate": 0.6747,
+   "mean_p_fav": 0.7063,
+   "gap": -0.0316
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival WC",
+   "seed_cat": "sembrado_sin",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 251,
+   "brier": 0.189345,
+   "fav_win_rate": 0.7211,
+   "mean_p_fav": 0.6993,
+   "gap": 0.0218
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival LL",
+   "seed_cat": "sembrado_sin",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 108,
+   "brier": 0.162317,
+   "fav_win_rate": 0.8056,
+   "mean_p_fav": 0.7268,
+   "gap": 0.0788
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival directo",
+   "seed_cat": "sembrado_sin",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 3622,
+   "brier": 0.19369,
+   "fav_win_rate": 0.704,
+   "mean_p_fav": 0.6811,
+   "gap": 0.0229
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival Q",
+   "seed_cat": "sembrado_sin",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 758,
+   "brier": 0.201621,
+   "fav_win_rate": 0.6966,
+   "mean_p_fav": 0.7217,
+   "gap": -0.0251
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival WC",
+   "seed_cat": "sembrado_sin",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 363,
+   "brier": 0.193646,
+   "fav_win_rate": 0.7218,
+   "mean_p_fav": 0.6983,
+   "gap": 0.0235
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival LL",
+   "seed_cat": "sembrado_sin",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 166,
+   "brier": 0.176506,
+   "fav_win_rate": 0.7771,
+   "mean_p_fav": 0.7382,
+   "gap": 0.0389
+  }
+ ],
+ "headline": [
+  {
+   "label": "favorito sembrado, rival sin semilla rival directo",
+   "seed_cat": "sembrado_sin",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 3622,
+   "brier": 0.19369,
+   "fav_win_rate": 0.704,
+   "mean_p_fav": 0.6811,
+   "gap": 0.0229
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival Q",
+   "seed_cat": "sembrado_sin",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 758,
+   "brier": 0.201621,
+   "fav_win_rate": 0.6966,
+   "mean_p_fav": 0.7217,
+   "gap": -0.0251
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival WC",
+   "seed_cat": "sembrado_sin",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 363,
+   "brier": 0.193646,
+   "fav_win_rate": 0.7218,
+   "mean_p_fav": 0.6983,
+   "gap": 0.0235
+  },
+  {
+   "label": "favorito sembrado, rival sin semilla rival LL",
+   "seed_cat": "sembrado_sin",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 166,
+   "brier": 0.176506,
+   "fav_win_rate": 0.7771,
+   "mean_p_fav": 0.7382,
+   "gap": 0.0389
+  },
+  {
+   "label": "ambos sembrados, favorito mejor semilla rival directo",
+   "seed_cat": "ambos_mejor",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 1142,
+   "brier": 0.203003,
+   "fav_win_rate": 0.6813,
+   "mean_p_fav": 0.6606,
+   "gap": 0.0207
+  },
+  {
+   "label": "ninguno sembrado rival directo",
+   "seed_cat": "ninguno",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 2840,
+   "brier": 0.232019,
+   "fav_win_rate": 0.6134,
+   "mean_p_fav": 0.5954,
+   "gap": 0.018
+  },
+  {
+   "label": "ninguno sembrado rival Q",
+   "seed_cat": "ninguno",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 771,
+   "brier": 0.23812,
+   "fav_win_rate": 0.5759,
+   "mean_p_fav": 0.6108,
+   "gap": -0.0349
+  },
+  {
+   "label": "ninguno sembrado rival WC",
+   "seed_cat": "ninguno",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 368,
+   "brier": 0.230697,
+   "fav_win_rate": 0.6005,
+   "mean_p_fav": 0.6049,
+   "gap": -0.0044
+  },
+  {
+   "label": "ninguno sembrado rival LL",
+   "seed_cat": "ninguno",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 227,
+   "brier": 0.245239,
+   "fav_win_rate": 0.5859,
+   "mean_p_fav": 0.6063,
+   "gap": -0.0204
+  },
+  {
+   "label": "favorito sin semilla, rival sembrado rival directo",
+   "seed_cat": "sin_sembrado",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 581,
+   "brier": 0.245832,
+   "fav_win_rate": 0.525,
+   "mean_p_fav": 0.5627,
+   "gap": -0.0377
+  },
+  {
+   "label": "ambos sembrados, favorito peor semilla rival directo",
+   "seed_cat": "ambos_peor",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 244,
+   "brier": 0.236221,
+   "fav_win_rate": 0.5369,
+   "mean_p_fav": 0.5705,
+   "gap": -0.0336
+  }
+ ]
+}

@@ -10,7 +10,7 @@ function clvFairProb(oddsFor, oddsAgainst) {
   return a / (a + b);
 }
 function clvValue(oddsTaken, closingFairProb) { return closingFairProb * oddsTaken - 1; }
-function mulberry32(seed) {
+function clvMulberry32(seed) {
   let a = seed >>> 0;
   return function () {
     a = (a + 0x6D2B79F5) >>> 0;
@@ -21,7 +21,7 @@ function mulberry32(seed) {
   };
 }
 function clvSimulate(oddsTaken, trueProb, nBets, nPaths = 4000, seed = 42) {
-  const rng = mulberry32(seed);
+  const rng = clvMulberry32(seed);
   const rois = [];
   let neg = 0;
   for (let s = 0; s < nPaths; s++) {
@@ -36,7 +36,7 @@ function clvSimulate(oddsTaken, trueProb, nBets, nPaths = 4000, seed = 42) {
            rois };
 }
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { clvFairProb, clvValue, clvSimulate, mulberry32 };
+  module.exports = { clvFairProb, clvValue, clvSimulate, mulberry32: clvMulberry32 };
 }
 if (typeof document !== "undefined") {
   const $ = (id) => document.getElementById(id);

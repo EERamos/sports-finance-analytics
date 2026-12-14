@@ -1,0 +1,27 @@
+[project]
+name = "sports-finance-analytics"
+version = "0.1.0"
+description = "Data science applied to sports and markets"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "scipy",
+    "scikit-learn",
+    "jupyter",
+    # F1
+    "fastf1",
+    # Football
+    "statsbombpy",
+    "mplsoccer",
+    # NBA
+    "nba_api",
+    # NFL
+    "nflreadpy",
+    # MLB
+    "pybaseball",
+    # Finance
+    "yfinance",
+]

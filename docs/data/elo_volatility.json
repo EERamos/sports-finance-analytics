@@ -1,0 +1,79 @@
+{
+ "source": "Derivado de sports-analytics/docs/data/atp_elo.json (Elo propio K=32 sobre datos Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0; corte 2026-05-25). Pieza hermana en curso, aún no publicada.",
+ "license": "CC BY-NC-SA 4.0 (atribución, no comercial, compartir igual)",
+ "note": "Serie mensual: cambios entre meses registrados consecutivos; drawdown sobre valores mensuales, no de partido a partido.",
+ "players": [
+  {
+   "name": "Jannik Sinner",
+   "months": 68,
+   "first": "2019-04",
+   "last": "2026-05",
+   "current": 2249.6,
+   "monthly_peak": 2271.7,
+   "sd_monthly_change": 31.4,
+   "max_abs_monthly_change": 99.2,
+   "max_drawdown_monthly": 99.7,
+   "below_peak": 22.1
+  },
+  {
+   "name": "Carlos Alcaraz",
+   "months": 55,
+   "first": "2020-02",
+   "last": "2026-04",
+   "current": 2171.7,
+   "monthly_peak": 2219.6,
+   "sd_monthly_change": 40.9,
+   "max_abs_monthly_change": 106.7,
+   "max_drawdown_monthly": 163.8,
+   "below_peak": 47.9
+  },
+  {
+   "name": "Alexander Zverev",
+   "months": 71,
+   "first": "2019-01",
+   "last": "2026-05",
+   "current": 2004.0,
+   "monthly_peak": 2066.6,
+   "sd_monthly_change": 37.9,
+   "max_abs_monthly_change": 95.5,
+   "max_drawdown_monthly": 249.7,
+   "below_peak": 62.6
+  },
+  {
+   "name": "Novak Djokovic",
+   "months": 60,
+   "first": "2019-01",
+   "last": "2026-05",
+   "current": 1994.0,
+   "monthly_peak": 2203.4,
+   "sd_monthly_change": 32.0,
+   "max_abs_monthly_change": 86.9,
+   "max_drawdown_monthly": 245.1,
+   "below_peak": 209.4
+  },
+  {
+   "name": "Arthur Fils",
+   "months": 30,
+   "first": "2022-10",
+   "last": "2026-05",
+   "current": 1917.9,
+   "monthly_peak": 1947.2,
+   "sd_monthly_change": 42.2,
+   "max_abs_monthly_change": 109.5,
+   "max_drawdown_monthly": 84.4,
+   "below_peak": 29.3
+  },
+  {
+   "name": "Jack Draper",
+   "months": 36,
+   "first": "2021-03",
+   "last": "2026-04",
+   "current": 1870.0,
+   "monthly_peak": 1955.7,
+   "sd_monthly_change": 33.3,
+   "max_abs_monthly_change": 90.8,
+   "max_drawdown_monthly": 85.7,
+   "below_peak": 85.7
+  }
+ ]
+}

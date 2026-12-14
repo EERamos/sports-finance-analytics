@@ -1,0 +1,163 @@
+{
+ "source": "Derivado de sports-analytics/docs/data/atp_elo.json (Elo propio K=32 sobre datos Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0; corte 2026-05-25). Pieza hermana en curso, aún no publicada.",
+ "license": "CC BY-NC-SA 4.0 (atribución, no comercial, compartir igual)",
+ "note": "Cambios solo entre meses de calendario consecutivos; correlación pairwise-complete con n por pareja (14-52): estimaciones ruidosas. Elo es suma cero contra el campo; un rating no es un activo invertible.",
+ "players": [
+  {
+   "name": "Jannik Sinner",
+   "changes": 57,
+   "sd_monthly_change": 32.4
+  },
+  {
+   "name": "Carlos Alcaraz",
+   "changes": 46,
+   "sd_monthly_change": 43.0
+  },
+  {
+   "name": "Alexander Zverev",
+   "changes": 63,
+   "sd_monthly_change": 37.4
+  },
+  {
+   "name": "Novak Djokovic",
+   "changes": 37,
+   "sd_monthly_change": 27.0
+  },
+  {
+   "name": "Arthur Fils",
+   "changes": 23,
+   "sd_monthly_change": 42.0
+  },
+  {
+   "name": "Jack Draper",
+   "changes": 23,
+   "sd_monthly_change": 36.2
+  }
+ ],
+ "pairs": [
+  {
+   "a": "Jannik Sinner",
+   "b": "Carlos Alcaraz",
+   "n": 42,
+   "corr": -0.151,
+   "first": "2021-03",
+   "last": "2026-04"
+  },
+  {
+   "a": "Jannik Sinner",
+   "b": "Alexander Zverev",
+   "n": 52,
+   "corr": -0.021,
+   "first": "2019-05",
+   "last": "2026-05"
+  },
+  {
+   "a": "Jannik Sinner",
+   "b": "Novak Djokovic",
+   "n": 29,
+   "corr": -0.214,
+   "first": "2019-05",
+   "last": "2025-11"
+  },
+  {
+   "a": "Jannik Sinner",
+   "b": "Arthur Fils",
+   "n": 18,
+   "corr": 0.023,
+   "first": "2023-06",
+   "last": "2026-05"
+  },
+  {
+   "a": "Jannik Sinner",
+   "b": "Jack Draper",
+   "n": 18,
+   "corr": 0.264,
+   "first": "2022-06",
+   "last": "2026-04"
+  },
+  {
+   "a": "Carlos Alcaraz",
+   "b": "Alexander Zverev",
+   "n": 41,
+   "corr": 0.183,
+   "first": "2021-03",
+   "last": "2026-04"
+  },
+  {
+   "a": "Carlos Alcaraz",
+   "b": "Novak Djokovic",
+   "n": 23,
+   "corr": -0.019,
+   "first": "2021-05",
+   "last": "2025-11"
+  },
+  {
+   "a": "Carlos Alcaraz",
+   "b": "Arthur Fils",
+   "n": 21,
+   "corr": 0.326,
+   "first": "2023-06",
+   "last": "2026-04"
+  },
+  {
+   "a": "Carlos Alcaraz",
+   "b": "Jack Draper",
+   "n": 22,
+   "corr": -0.544,
+   "first": "2022-06",
+   "last": "2026-04"
+  },
+  {
+   "a": "Alexander Zverev",
+   "b": "Novak Djokovic",
+   "n": 33,
+   "corr": 0.113,
+   "first": "2019-04",
+   "last": "2025-11"
+  },
+  {
+   "a": "Alexander Zverev",
+   "b": "Arthur Fils",
+   "n": 23,
+   "corr": -0.128,
+   "first": "2023-06",
+   "last": "2026-05"
+  },
+  {
+   "a": "Alexander Zverev",
+   "b": "Jack Draper",
+   "n": 21,
+   "corr": -0.148,
+   "first": "2023-04",
+   "last": "2026-04"
+  },
+  {
+   "a": "Novak Djokovic",
+   "b": "Arthur Fils",
+   "n": 14,
+   "corr": 0.051,
+   "first": "2023-08",
+   "last": "2025-05"
+  },
+  {
+   "a": "Novak Djokovic",
+   "b": "Jack Draper",
+   "n": 16,
+   "corr": -0.131,
+   "first": "2022-06",
+   "last": "2025-06"
+  },
+  {
+   "a": "Arthur Fils",
+   "b": "Jack Draper",
+   "n": 18,
+   "corr": -0.187,
+   "first": "2023-09",
+   "last": "2026-04"
+  }
+ ],
+ "mean_corr": -0.039,
+ "median_corr": -0.021,
+ "avg_individual_sd": 36.3,
+ "basket_sd_pairwise": 13.6
+}

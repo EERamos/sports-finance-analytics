@@ -1,0 +1,195 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "surface real de la fuente; indoor/outdoor por tourney_name, lista declarada INDOOR_NAMES; resto = proxy outdoor/no clasificado",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "dura indoor proxy (nombre)",
+   "surface": "Hard",
+   "category": "indoor proxy (nombre)",
+   "period": "validación 2018-2021",
+   "n": 1485,
+   "brier": 0.214394,
+   "fav_win_rate": 0.6626,
+   "mean_p_fav": 0.6349,
+   "gap": 0.0277
+  },
+  {
+   "label": "dura resto (proxy outdoor/no clasificado)",
+   "surface": "Hard",
+   "category": "resto (proxy outdoor/no clasificado)",
+   "period": "validación 2018-2021",
+   "n": 3667,
+   "brier": 0.21158,
+   "fav_win_rate": 0.6553,
+   "mean_p_fav": 0.6481,
+   "gap": 0.0072
+  },
+  {
+   "label": "arcilla indoor proxy (nombre)",
+   "surface": "Clay",
+   "category": "indoor proxy (nombre)",
+   "period": "validación 2018-2021",
+   "n": 15,
+   "brier": 0.245837,
+   "fav_win_rate": 0.5333,
+   "mean_p_fav": 0.6312,
+   "gap": -0.0979
+  },
+  {
+   "label": "arcilla resto (proxy outdoor/no clasificado)",
+   "surface": "Clay",
+   "category": "resto (proxy outdoor/no clasificado)",
+   "period": "validación 2018-2021",
+   "n": 2422,
+   "brier": 0.218056,
+   "fav_win_rate": 0.6412,
+   "mean_p_fav": 0.6311,
+   "gap": 0.0101
+  },
+  {
+   "label": "hierba resto (proxy outdoor/no clasificado)",
+   "surface": "Grass",
+   "category": "resto (proxy outdoor/no clasificado)",
+   "period": "validación 2018-2021",
+   "n": 856,
+   "brier": 0.211801,
+   "fav_win_rate": 0.6647,
+   "mean_p_fav": 0.6347,
+   "gap": 0.03
+  },
+  {
+   "label": "dura indoor proxy (nombre)",
+   "surface": "Hard",
+   "category": "indoor proxy (nombre)",
+   "period": "test 2022-2026",
+   "n": 1531,
+   "brier": 0.212948,
+   "fav_win_rate": 0.6617,
+   "mean_p_fav": 0.6449,
+   "gap": 0.0168
+  },
+  {
+   "label": "dura resto (proxy outdoor/no clasificado)",
+   "surface": "Hard",
+   "category": "resto (proxy outdoor/no clasificado)",
+   "period": "test 2022-2026",
+   "n": 5113,
+   "brier": 0.212778,
+   "fav_win_rate": 0.6538,
+   "mean_p_fav": 0.6492,
+   "gap": 0.0046
+  },
+  {
+   "label": "arcilla resto (proxy outdoor/no clasificado)",
+   "surface": "Clay",
+   "category": "resto (proxy outdoor/no clasificado)",
+   "period": "test 2022-2026",
+   "n": 3530,
+   "brier": 0.217372,
+   "fav_win_rate": 0.6385,
+   "mean_p_fav": 0.6371,
+   "gap": 0.0014
+  },
+  {
+   "label": "hierba resto (proxy outdoor/no clasificado)",
+   "surface": "Grass",
+   "category": "resto (proxy outdoor/no clasificado)",
+   "period": "test 2022-2026",
+   "n": 1113,
+   "brier": 0.208834,
+   "fav_win_rate": 0.6748,
+   "mean_p_fav": 0.6345,
+   "gap": 0.0403
+  }
+ ],
+ "bins": [
+  {
+   "label": "dura indoor proxy (nombre)",
+   "surface": "Hard",
+   "category": "indoor proxy (nombre)",
+   "period": "validación 2018-2021",
+   "n": 1485,
+   "brier": 0.214394,
+   "fav_win_rate": 0.6626,
+   "mean_p_fav": 0.6349,
+   "gap": 0.0277
+  },
+  {
+   "label": "arcilla indoor proxy (nombre)",
+   "surface": "Clay",
+   "category": "indoor proxy (nombre)",
+   "period": "validación 2018-2021",
+   "n": 15,
+   "brier": 0.245837,
+   "fav_win_rate": 0.5333,
+   "mean_p_fav": 0.6312,
+   "gap": -0.0979
+  },
+  {
+   "label": "dura indoor proxy (nombre)",
+   "surface": "Hard",
+   "category": "indoor proxy (nombre)",
+   "period": "test 2022-2026",
+   "n": 1531,
+   "brier": 0.212948,
+   "fav_win_rate": 0.6617,
+   "mean_p_fav": 0.6449,
+   "gap": 0.0168
+  }
+ ],
+ "headline": [
+  {
+   "label": "dura indoor proxy (nombre)",
+   "surface": "Hard",
+   "category": "indoor proxy (nombre)",
+   "period": "test 2022-2026",
+   "n": 1531,
+   "brier": 0.212948,
+   "fav_win_rate": 0.6617,
+   "mean_p_fav": 0.6449,
+   "gap": 0.0168
+  },
+  {
+   "label": "dura resto (proxy outdoor/no clasificado)",
+   "surface": "Hard",
+   "category": "resto (proxy outdoor/no clasificado)",
+   "period": "test 2022-2026",
+   "n": 5113,
+   "brier": 0.212778,
+   "fav_win_rate": 0.6538,
+   "mean_p_fav": 0.6492,
+   "gap": 0.0046
+  },
+  {
+   "label": "arcilla resto (proxy outdoor/no clasificado)",
+   "surface": "Clay",
+   "category": "resto (proxy outdoor/no clasificado)",
+   "period": "test 2022-2026",
+   "n": 3530,
+   "brier": 0.217372,
+   "fav_win_rate": 0.6385,
+   "mean_p_fav": 0.6371,
+   "gap": 0.0014
+  },
+  {
+   "label": "hierba resto (proxy outdoor/no clasificado)",
+   "surface": "Grass",
+   "category": "resto (proxy outdoor/no clasificado)",
+   "period": "test 2022-2026",
+   "n": 1113,
+   "brier": 0.208834,
+   "fav_win_rate": 0.6748,
+   "mean_p_fav": 0.6345,
+   "gap": 0.0403
+  }
+ ]
+}

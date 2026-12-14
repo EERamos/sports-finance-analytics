@@ -1,0 +1,255 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, vía espejo Aneeshers/tennis-sackmann-archive (caché repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "chosen_a": {
+  "0–100": 1.5,
+  "100–200": 1.36,
+  "200+": 1.6
+ },
+ "single_a": 1.52,
+ "summaries": [
+  {
+   "period": "test 2022-2026",
+   "chosen_a": {
+    "0–100": 1.5,
+    "100–200": 1.36,
+    "200+": 1.6
+   },
+   "single_a": 1.52,
+   "raw": {
+    "n": 2042,
+    "brier": 0.184139,
+    "log_loss": 0.548391,
+    "fav_win_rate": 0.7218,
+    "mean_p_fav": 0.667
+   },
+   "gap": {
+    "n": 2042,
+    "brier": 0.179955,
+    "log_loss": 0.535493,
+    "fav_win_rate": 0.7218,
+    "mean_p_fav": 0.7218
+   },
+   "single": {
+    "n": 2042,
+    "brier": 0.179632,
+    "log_loss": 0.534534,
+    "fav_win_rate": 0.7218,
+    "mean_p_fav": 0.7264
+   }
+  },
+  {
+   "period": "validación 2018-2021",
+   "chosen_a": {
+    "0–100": 1.5,
+    "100–200": 1.36,
+    "200+": 1.6
+   },
+   "single_a": 1.52,
+   "raw": {
+    "n": 1734,
+    "brier": 0.183862,
+    "log_loss": 0.54608,
+    "fav_win_rate": 0.7261,
+    "mean_p_fav": 0.6694
+   },
+   "gap": {
+    "n": 1734,
+    "brier": 0.180034,
+    "log_loss": 0.53162,
+    "fav_win_rate": 0.7261,
+    "mean_p_fav": 0.724
+   },
+   "single": {
+    "n": 1734,
+    "brier": 0.180137,
+    "log_loss": 0.532359,
+    "fav_win_rate": 0.7261,
+    "mean_p_fav": 0.7292
+   }
+  }
+ ],
+ "rows": [
+  {
+   "period": "test 2022-2026",
+   "bin": "0–100",
+   "lo": 0.0,
+   "hi": 100.0,
+   "chosen_a": 1.5,
+   "single_a": 1.52,
+   "raw": {
+    "n": 933,
+    "brier": 0.234534,
+    "log_loss": 0.661622,
+    "fav_win_rate": 0.5959,
+    "mean_p_fav": 0.5737
+   },
+   "gap": {
+    "n": 933,
+    "brier": 0.232767,
+    "log_loss": 0.657682,
+    "fav_win_rate": 0.5959,
+    "mean_p_fav": 0.608
+   },
+   "single": {
+    "n": 933,
+    "brier": 0.232765,
+    "log_loss": 0.657677,
+    "fav_win_rate": 0.5959,
+    "mean_p_fav": 0.6093
+   }
+  },
+  {
+   "period": "test 2022-2026",
+   "bin": "100–200",
+   "lo": 100.0,
+   "hi": 200.0,
+   "chosen_a": 1.36,
+   "single_a": 1.52,
+   "raw": {
+    "n": 585,
+    "brier": 0.182304,
+    "log_loss": 0.5514,
+    "fav_win_rate": 0.7692,
+    "mean_p_fav": 0.6814
+   },
+   "gap": {
+    "n": 585,
+    "brier": 0.175767,
+    "log_loss": 0.534949,
+    "fav_win_rate": 0.7692,
+    "mean_p_fav": 0.7356
+   },
+   "single": {
+    "n": 585,
+    "brier": 0.17485,
+    "log_loss": 0.532506,
+    "fav_win_rate": 0.7692,
+    "mean_p_fav": 0.7573
+   }
+  },
+  {
+   "period": "test 2022-2026",
+   "bin": "200+",
+   "lo": 200.0,
+   "hi": null,
+   "chosen_a": 1.6,
+   "single_a": 1.52,
+   "raw": {
+    "n": 524,
+    "brier": 0.096458,
+    "log_loss": 0.34342,
+    "fav_win_rate": 0.8931,
+    "mean_p_fav": 0.8171
+   },
+   "gap": {
+    "n": 524,
+    "brier": 0.090598,
+    "log_loss": 0.318539,
+    "fav_win_rate": 0.8931,
+    "mean_p_fav": 0.9091
+   },
+   "single": {
+    "n": 524,
+    "brier": 0.090365,
+    "log_loss": 0.317537,
+    "fav_win_rate": 0.8931,
+    "mean_p_fav": 0.9002
+   }
+  },
+  {
+   "period": "validación 2018-2021",
+   "bin": "0–100",
+   "lo": 0.0,
+   "hi": 100.0,
+   "chosen_a": 1.5,
+   "single_a": 1.52,
+   "raw": {
+    "n": 774,
+    "brier": 0.234772,
+    "log_loss": 0.662103,
+    "fav_win_rate": 0.6059,
+    "mean_p_fav": 0.5745
+   },
+   "gap": {
+    "n": 774,
+    "brier": 0.233117,
+    "log_loss": 0.6584,
+    "fav_win_rate": 0.6059,
+    "mean_p_fav": 0.6092
+   },
+   "single": {
+    "n": 774,
+    "brier": 0.23312,
+    "log_loss": 0.658404,
+    "fav_win_rate": 0.6059,
+    "mean_p_fav": 0.6106
+   }
+  },
+  {
+   "period": "validación 2018-2021",
+   "bin": "100–200",
+   "lo": 100.0,
+   "hi": 200.0,
+   "chosen_a": 1.36,
+   "single_a": 1.52,
+   "raw": {
+    "n": 533,
+    "brier": 0.191847,
+    "log_loss": 0.571788,
+    "fav_win_rate": 0.7486,
+    "mean_p_fav": 0.6839
+   },
+   "gap": {
+    "n": 533,
+    "brier": 0.188433,
+    "log_loss": 0.563759,
+    "fav_win_rate": 0.7486,
+    "mean_p_fav": 0.7385
+   },
+   "single": {
+    "n": 533,
+    "brier": 0.18874,
+    "log_loss": 0.565165,
+    "fav_win_rate": 0.7486,
+    "mean_p_fav": 0.7603
+   }
+  },
+  {
+   "period": "validación 2018-2021",
+   "bin": "200+",
+   "lo": 200.0,
+   "hi": null,
+   "chosen_a": 1.6,
+   "single_a": 1.52,
+   "raw": {
+    "n": 427,
+    "brier": 0.081611,
+    "log_loss": 0.303682,
+    "fav_win_rate": 0.9157,
+    "mean_p_fav": 0.8233
+   },
+   "gap": {
+    "n": 427,
+    "brier": 0.073327,
+    "log_loss": 0.261696,
+    "fav_win_rate": 0.9157,
+    "mean_p_fav": 0.9141
+   },
+   "single": {
+    "n": 427,
+    "brier": 0.073357,
+    "log_loss": 0.262933,
+    "fav_win_rate": 0.9157,
+    "mean_p_fav": 0.9053
+   }
+  }
+ ]
+}

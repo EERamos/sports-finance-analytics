@@ -1,0 +1,288 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19695,
+ "signed": [
+  {
+   "label": "favorito 10+ cm más bajo",
+   "period": "validación 2018-2021",
+   "n": 1205,
+   "brier": 0.227767,
+   "fav_win_rate": 0.6058,
+   "mean_p_fav": 0.6225,
+   "gap": -0.0167
+  },
+  {
+   "label": "favorito 7-10 cm más bajo",
+   "period": "validación 2018-2021",
+   "n": 528,
+   "brier": 0.221577,
+   "fav_win_rate": 0.6212,
+   "mean_p_fav": 0.6342,
+   "gap": -0.013
+  },
+  {
+   "label": "favorito 4-7 cm más bajo",
+   "period": "validación 2018-2021",
+   "n": 715,
+   "brier": 0.222604,
+   "fav_win_rate": 0.6448,
+   "mean_p_fav": 0.6253,
+   "gap": 0.0195
+  },
+  {
+   "label": "favorito 0-4 cm más bajo",
+   "period": "validación 2018-2021",
+   "n": 799,
+   "brier": 0.224581,
+   "fav_win_rate": 0.6358,
+   "mean_p_fav": 0.6255,
+   "gap": 0.0103
+  },
+  {
+   "label": "favorito 0-4 cm más alto",
+   "period": "validación 2018-2021",
+   "n": 1824,
+   "brier": 0.210721,
+   "fav_win_rate": 0.6546,
+   "mean_p_fav": 0.6406,
+   "gap": 0.014
+  },
+  {
+   "label": "favorito 4-7 cm más alto",
+   "period": "validación 2018-2021",
+   "n": 828,
+   "brier": 0.214799,
+   "fav_win_rate": 0.6522,
+   "mean_p_fav": 0.6436,
+   "gap": 0.0086
+  },
+  {
+   "label": "favorito 7-10 cm más alto",
+   "period": "validación 2018-2021",
+   "n": 657,
+   "brier": 0.213465,
+   "fav_win_rate": 0.6773,
+   "mean_p_fav": 0.6423,
+   "gap": 0.035
+  },
+  {
+   "label": "favorito 10+ cm más alto",
+   "period": "validación 2018-2021",
+   "n": 1886,
+   "brier": 0.198547,
+   "fav_win_rate": 0.6935,
+   "mean_p_fav": 0.6593,
+   "gap": 0.0342
+  },
+  {
+   "label": "favorito 10+ cm más bajo",
+   "period": "test 2022-2026",
+   "n": 1267,
+   "brier": 0.223147,
+   "fav_win_rate": 0.6322,
+   "mean_p_fav": 0.6182,
+   "gap": 0.014
+  },
+  {
+   "label": "favorito 7-10 cm más bajo",
+   "period": "test 2022-2026",
+   "n": 682,
+   "brier": 0.221805,
+   "fav_win_rate": 0.6217,
+   "mean_p_fav": 0.6272,
+   "gap": -0.0055
+  },
+  {
+   "label": "favorito 4-7 cm más bajo",
+   "period": "test 2022-2026",
+   "n": 848,
+   "brier": 0.215945,
+   "fav_win_rate": 0.6474,
+   "mean_p_fav": 0.6341,
+   "gap": 0.0133
+  },
+  {
+   "label": "favorito 0-4 cm más bajo",
+   "period": "test 2022-2026",
+   "n": 1101,
+   "brier": 0.218336,
+   "fav_win_rate": 0.634,
+   "mean_p_fav": 0.6388,
+   "gap": -0.0048
+  },
+  {
+   "label": "favorito 0-4 cm más alto",
+   "period": "test 2022-2026",
+   "n": 2655,
+   "brier": 0.217543,
+   "fav_win_rate": 0.6377,
+   "mean_p_fav": 0.6403,
+   "gap": -0.0026
+  },
+  {
+   "label": "favorito 4-7 cm más alto",
+   "period": "test 2022-2026",
+   "n": 1230,
+   "brier": 0.212438,
+   "fav_win_rate": 0.6561,
+   "mean_p_fav": 0.6454,
+   "gap": 0.0107
+  },
+  {
+   "label": "favorito 7-10 cm más alto",
+   "period": "test 2022-2026",
+   "n": 1004,
+   "brier": 0.20802,
+   "fav_win_rate": 0.6723,
+   "mean_p_fav": 0.6512,
+   "gap": 0.0211
+  },
+  {
+   "label": "favorito 10+ cm más alto",
+   "period": "test 2022-2026",
+   "n": 2466,
+   "brier": 0.203835,
+   "fav_win_rate": 0.6845,
+   "mean_p_fav": 0.6651,
+   "gap": 0.0194
+  }
+ ],
+ "absolute": [
+  {
+   "label": "0-3 cm",
+   "period": "validación 2018-2021",
+   "n": 1568,
+   "brier": 0.211678,
+   "fav_win_rate": 0.655,
+   "mean_p_fav": 0.6362,
+   "gap": 0.0188
+  },
+  {
+   "label": "3-6 cm",
+   "period": "validación 2018-2021",
+   "n": 2464,
+   "brier": 0.219413,
+   "fav_win_rate": 0.6433,
+   "mean_p_fav": 0.6347,
+   "gap": 0.0086
+  },
+  {
+   "label": "6-10 cm",
+   "period": "validación 2018-2021",
+   "n": 1319,
+   "brier": 0.216454,
+   "fav_win_rate": 0.655,
+   "mean_p_fav": 0.6394,
+   "gap": 0.0156
+  },
+  {
+   "label": "10+ cm",
+   "period": "validación 2018-2021",
+   "n": 3091,
+   "brier": 0.209938,
+   "fav_win_rate": 0.6593,
+   "mean_p_fav": 0.645,
+   "gap": 0.0143
+  },
+  {
+   "label": "0-3 cm",
+   "period": "test 2022-2026",
+   "n": 2352,
+   "brier": 0.218678,
+   "fav_win_rate": 0.6327,
+   "mean_p_fav": 0.6409,
+   "gap": -0.0082
+  },
+  {
+   "label": "3-6 cm",
+   "period": "test 2022-2026",
+   "n": 3240,
+   "brier": 0.21591,
+   "fav_win_rate": 0.646,
+   "mean_p_fav": 0.6387,
+   "gap": 0.0073
+  },
+  {
+   "label": "6-10 cm",
+   "period": "test 2022-2026",
+   "n": 1928,
+   "brier": 0.211944,
+   "fav_win_rate": 0.6561,
+   "mean_p_fav": 0.6429,
+   "gap": 0.0132
+  },
+  {
+   "label": "10+ cm",
+   "period": "test 2022-2026",
+   "n": 3733,
+   "brier": 0.210389,
+   "fav_win_rate": 0.6668,
+   "mean_p_fav": 0.6492,
+   "gap": 0.0176
+  }
+ ],
+ "headline": [
+  {
+   "label": "favorito 7+ cm más alto",
+   "period": "validación 2018-2021",
+   "n": 2543,
+   "brier": 0.202401,
+   "fav_win_rate": 0.6893,
+   "mean_p_fav": 0.6549,
+   "gap": 0.0344
+  },
+  {
+   "label": "favorito 7+ cm más bajo",
+   "period": "validación 2018-2021",
+   "n": 1733,
+   "brier": 0.225881,
+   "fav_win_rate": 0.6105,
+   "mean_p_fav": 0.6261,
+   "gap": -0.0156
+  },
+  {
+   "label": "brecha menor de 3 cm",
+   "period": "validación 2018-2021",
+   "n": 1568,
+   "brier": 0.211678,
+   "fav_win_rate": 0.655,
+   "mean_p_fav": 0.6362,
+   "gap": 0.0188
+  },
+  {
+   "label": "favorito 7+ cm más alto",
+   "period": "test 2022-2026",
+   "n": 3470,
+   "brier": 0.205046,
+   "fav_win_rate": 0.681,
+   "mean_p_fav": 0.6611,
+   "gap": 0.0199
+  },
+  {
+   "label": "favorito 7+ cm más bajo",
+   "period": "test 2022-2026",
+   "n": 1949,
+   "brier": 0.222677,
+   "fav_win_rate": 0.6285,
+   "mean_p_fav": 0.6214,
+   "gap": 0.0071
+  },
+  {
+   "label": "brecha menor de 3 cm",
+   "period": "test 2022-2026",
+   "n": 2352,
+   "brier": 0.218678,
+   "fav_win_rate": 0.6327,
+   "mean_p_fav": 0.6409,
+   "gap": -0.0082
+  }
+ ]
+}

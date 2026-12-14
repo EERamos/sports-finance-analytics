@@ -1,0 +1,1660 @@
+/* Deporte × Finanzas, editorial print / terminal.
+   Paper & ink, one cobalt accent, serif display + mono data. No gradients. */
+:root {
+  --paper: #f6f1e5;
+  --paper-2: #efe7d6;
+  --ink: #171510;
+  --ink-soft: #454034;
+  --muted: #6d6655;
+  --rule: #171510;
+  --hairline: #c9bfa6;
+  --cobalt: #1d3fae;
+  --red: #a33327;
+  --serif: "Fraunces", Georgia, serif;
+  --body: "Newsreader", Georgia, serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--body); font-size: 1.125rem; line-height: 1.55;
+}
+::selection { background: var(--cobalt); color: var(--paper); }
+a { color: var(--cobalt); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px;
+}
+main, .masthead, footer { max-width: 76rem; margin: 0 auto; padding: 0 1.5rem; }
+
+/* ---------- masthead ---------- */
+.masthead { padding-top: 1.25rem; }
+.masthead-rule {
+  display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  font-family: var(--mono); font-size: .78rem; letter-spacing: .08em;
+  text-transform: uppercase; border-top: 3px solid var(--rule);
+  border-bottom: 1px solid var(--rule); padding: .5rem 0;
+}
+h1 {
+  font-family: var(--serif); font-weight: 900; letter-spacing: -.02em;
+  font-size: clamp(3rem, 10.5vw, 8.2rem); line-height: .95;
+  margin: 1.6rem 0 1.2rem; text-wrap: balance;
+}
+h1 .times { color: var(--cobalt); font-weight: 400; padding: 0 .06em; }
+.standfirst {
+  display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+  gap: 2.5rem; border-bottom: 3px solid var(--rule); padding-bottom: 2rem;
+}
+.lede { font-size: clamp(1.3rem, 2.4vw, 1.65rem); line-height: 1.4; margin: 0; }
+.standfirst-side { color: var(--ink-soft); margin: .35rem 0 0; font-size: 1.05rem; }
+
+/* ---------- sister repos: big editorial links ---------- */
+.sisters { display: grid; grid-template-columns: 1fr 1fr; }
+.sister {
+  display: block; padding: 2.2rem 2rem 2.4rem 0; color: var(--ink);
+  text-decoration: none; border-bottom: 1px solid var(--rule);
+}
+.sister + .sister { border-left: 1px solid var(--hairline); padding-left: 2rem; padding-right: 0; }
+.sister-kicker {
+  display: block; font-family: var(--mono); font-size: .78rem;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--cobalt);
+  margin-bottom: .8rem;
+}
+.sister-title {
+  display: block; font-family: var(--serif); font-weight: 900;
+  font-size: clamp(2.4rem, 5.5vw, 4.2rem); line-height: 1.02; letter-spacing: -.015em;
+}
+.sister:hover .sister-title { color: var(--cobalt); }
+.sister-desc { display: block; margin: 1rem 0 1.4rem; color: var(--ink-soft); max-width: 34ch; }
+.sister-link {
+  font-family: var(--mono); font-size: .9rem; color: var(--cobalt);
+  display: inline-flex; align-items: center; gap: .45rem;
+  border-bottom: 2px solid var(--cobalt); padding-bottom: 2px;
+}
+.sister-link svg { width: 1em; height: 1em; }
+
+/* ---------- sections ---------- */
+section { padding: 3.2rem 0 1rem; }
+.section-head { max-width: 46rem; }
+h2 {
+  font-family: var(--serif); font-weight: 700; letter-spacing: -.015em;
+  font-size: clamp(2rem, 4.6vw, 3.4rem); line-height: 1.08; margin: 0 0 .8rem;
+  text-wrap: balance;
+}
+.section-sub { font-size: 1.2rem; color: var(--ink-soft); margin: 0; }
+h3 { font-family: var(--serif); font-size: 1.45rem; margin: 0 0 .6rem; }
+
+.formula-band {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 2.2rem;
+  margin: 2rem 0 0; padding: 1.1rem 0; border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--mono); font-size: clamp(1rem, 2.2vw, 1.35rem);
+}
+.formula-band i { font-family: var(--serif); }
+.formula-note { font-size: .8rem; color: var(--muted); }
+
+/* ---------- simulator ---------- */
+.sim, .odds-grid {
+  display: grid; grid-template-columns: minmax(17rem, 4fr) minmax(0, 8fr);
+  gap: 3rem; margin-top: 2.2rem; align-items: start;
+}
+.controls { position: sticky; top: 1.5rem; }
+.control { margin-bottom: 1.7rem; }
+.control label {
+  display: flex; justify-content: space-between; align-items: baseline;
+  font-family: var(--mono); font-size: .85rem; letter-spacing: .04em;
+  text-transform: uppercase; margin-bottom: .5rem;
+}
+.control output { font-size: 1.5rem; font-weight: 700; color: var(--cobalt); text-transform: none; }
+.control input[type="range"] { width: 100%; accent-color: var(--cobalt); height: 2rem; margin: 0; }
+.hint { font-size: .95rem; color: var(--muted); margin: .3rem 0 0; }
+.preset-row { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
+.preset-row button {
+  font-family: var(--mono); font-size: .82rem; cursor: pointer;
+  background: transparent; color: var(--ink);
+  border: 1.5px solid var(--ink); border-radius: 999px; padding: .38rem .85rem;
+}
+.preset-row button:hover { background: var(--ink); color: var(--paper); }
+.warning {
+  border: 1.5px solid var(--red); color: var(--red);
+  padding: .8rem 1rem; font-size: 1rem; background: #f9ece7;
+}
+.sim-note { font-size: .95rem; color: var(--muted); border-top: 1px solid var(--hairline); padding-top: .9rem; }
+
+.big-numbers {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;
+  margin: 0 0 1.6rem; padding-bottom: 1.4rem; border-bottom: 3px solid var(--rule);
+}
+.big-numbers dt, .small-numbers dt {
+  font-family: var(--mono); font-size: .75rem; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--muted);
+}
+.big-numbers dd {
+  margin: .2rem 0 0; font-family: var(--mono); font-weight: 700;
+  font-size: clamp(2rem, 4.5vw, 3.3rem); line-height: 1; color: var(--cobalt);
+  font-variant-numeric: tabular-nums;
+}
+.small-numbers {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 1.1rem 1.5rem; margin: 0 0 2rem;
+}
+.small-numbers dd {
+  margin: .15rem 0 0; font-family: var(--mono); font-size: 1.35rem;
+  font-variant-numeric: tabular-nums;
+}
+.small-numbers .ruin dd { color: var(--red); font-weight: 700; }
+figure { margin: 0 0 2rem; }
+canvas { width: 100%; height: auto; display: block; background: #fbf8ef; border: 1px solid var(--hairline); }
+figcaption { font-size: .95rem; color: var(--muted); margin-top: .55rem; max-width: 62ch; }
+
+.essay-grid {
+  display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 3rem; border-top: 1px solid var(--rule); padding-top: 2rem; margin-top: 1rem;
+}
+.essay-grid p { max-width: 62ch; }
+table { border-collapse: collapse; width: 100%; font-family: var(--mono); font-size: .95rem; font-variant-numeric: tabular-nums; }
+caption { font-family: var(--serif); font-size: 1.2rem; font-weight: 700; text-align: left; padding-bottom: .7rem; }
+th, td { text-align: right; padding: .45rem .6rem; border-bottom: 1px solid var(--hairline); }
+th:first-child, td:first-child { text-align: left; }
+thead th { border-bottom: 2px solid var(--rule); font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; }
+td.neg { color: var(--red); font-weight: 700; }
+tr.total td { border-top: 2px solid var(--rule); border-bottom: none; font-weight: 700; }
+
+/* ---------- roadmap ---------- */
+.backlog { list-style: none; margin: 2rem 0 0; padding: 0; counter-reset: none; }
+.backlog li {
+  display: grid; grid-template-columns: 8.5rem minmax(0, 5fr) minmax(0, 6fr);
+  gap: 1.5rem; align-items: baseline;
+  padding: 1.3rem 0; border-top: 1px solid var(--hairline);
+}
+.backlog li:last-child { border-bottom: 1px solid var(--hairline); }
+.tag {
+  font-family: var(--mono); font-size: .75rem; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--cobalt);
+  border: 1.5px solid var(--cobalt); border-radius: 999px;
+  padding: .2rem .7rem; justify-self: start; white-space: nowrap;
+}
+.backlog h3 { margin: 0; }
+.backlog p { margin: 0; color: var(--ink-soft); }
+
+.method p { max-width: 62ch; font-size: 1.15rem; }
+
+/* ---------- footer ---------- */
+footer { margin-top: 3.5rem; padding-bottom: 3rem; }
+.disclaimer {
+  border-top: 3px solid var(--rule); padding-top: 1.4rem;
+  font-size: 1.05rem; max-width: 68ch;
+}
+.colophon { font-family: var(--mono); font-size: .85rem; color: var(--muted); }
+
+/* ---------- responsive ---------- */
+@media (max-width: 56rem) {
+  .standfirst, .sim, .odds-grid, .essay-grid { grid-template-columns: 1fr; }
+  .controls { position: static; }
+  .sisters { grid-template-columns: 1fr; }
+  .sister { padding-right: 0; }
+  .sister + .sister { border-left: none; padding-left: 0; }
+  .backlog li { grid-template-columns: 1fr; gap: .5rem; }
+  .masthead-mid { display: none; }
+  .big-numbers { grid-template-columns: repeat(3, 1fr); gap: .8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+/* ---------- wave 2: calibration, payroll, index ---------- */
+.tag-sim { color: var(--red); border-color: var(--red); }
+.tag-live { background: var(--cobalt); color: var(--paper); }
+.sim-banner {
+  border: 1.5px solid var(--red); background: #f9ece7;
+  padding: 1rem 1.2rem; max-width: 72ch; margin-top: 1.6rem;
+}
+.calibration .sim, .payroll .odds-grid { margin-top: 2.2rem; }
+code { font-family: var(--mono); font-size: .88em; }
+.index-group { margin: 2.2rem 0 .4rem; font-size: 1.3rem; }
+.index-list { list-style: none; margin: 0; padding: 0; }
+.index-list li {
+  display: grid; grid-template-columns: 10.5rem minmax(0, 6fr) minmax(0, 5fr);
+  gap: 1.2rem; align-items: baseline;
+  padding: .85rem 0; border-top: 1px solid var(--hairline);
+}
+.index-list li:last-child { border-bottom: 1px solid var(--hairline); }
+.index-list a { font-family: var(--serif); font-size: 1.2rem; font-weight: 700;
+  color: var(--ink); text-decoration: none; }
+.index-list a:hover { color: var(--cobalt); text-decoration: underline; }
+.index-note { color: var(--muted); font-size: .98rem; }
+dd.neg { color: var(--red); }
+@media (max-width: 56rem) {
+  .index-list li { grid-template-columns: 1fr; gap: .35rem; }
+}
+
+/* ---------- wave 4 polish ---------- */
+:root { --ease-out: cubic-bezier(.16, 1, .3, 1); }
+.skip-link {
+  position: absolute; left: -999px; top: 0; z-index: 60;
+  background: var(--ink); color: var(--paper); padding: .7rem 1.1rem;
+  font-family: var(--mono); font-size: .9rem;
+}
+.skip-link:focus { left: 0; }
+.read-progress {
+  position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 50;
+  background: var(--cobalt); transform-origin: 0 50%; transform: scaleX(0);
+}
+.toc {
+  position: sticky; top: 0; z-index: 40;
+  display: flex; gap: 1.4rem; overflow-x: auto; scrollbar-width: none;
+  padding: .65rem 0; margin-top: 1.4rem;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(6px);
+  border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  font-family: var(--mono); font-size: .82rem; letter-spacing: .05em;
+  text-transform: uppercase; white-space: nowrap;
+}
+.toc::-webkit-scrollbar { display: none; }
+.toc a { color: var(--ink-soft); text-decoration: none; padding: .2rem 0;
+  border-bottom: 2px solid transparent; transition: color .2s var(--ease-out),
+  border-color .2s var(--ease-out); }
+.toc a:hover { color: var(--cobalt); }
+.toc a.active { color: var(--cobalt); border-bottom-color: var(--cobalt); }
+section[id] { scroll-margin-top: 4.2rem; }
+.reveal { opacity: 0; transform: translateY(14px);
+  transition: opacity .7s var(--ease-out), transform .7s var(--ease-out); }
+.reveal.in { opacity: 1; transform: none; }
+.sister-title, .sister-link svg { transition: color .25s var(--ease-out),
+  transform .25s var(--ease-out); }
+.sister:hover .sister-link svg, .sister:focus-visible .sister-link svg {
+  transform: translate(3px, -3px); }
+.index-list li { transition: background .2s var(--ease-out); }
+.index-list li:hover { background: var(--paper-2); }
+.preset-row button { transition: background .18s var(--ease-out),
+  color .18s var(--ease-out), transform .12s var(--ease-out); }
+.preset-row button:active { transform: scale(.96); }
+input[type="range"] { cursor: pointer; }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-scroll table { min-width: 34rem; }
+.big-numbers dd, .small-numbers dd { overflow-wrap: anywhere; }
+@media (max-width: 36rem) {
+  body { font-size: 1.05rem; }
+  main, .masthead, footer { padding: 0 1rem; }
+  .big-numbers { grid-template-columns: 1fr 1fr; }
+  .big-numbers dd { font-size: 1.9rem; }
+  .toc { gap: 1rem; font-size: .78rem; }
+  section { padding-top: 2.4rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .sister-title, .sister-link svg, .preset-row button, .toc a { transition: none; }
+  .preset-row button:active { transform: none; }
+}
+@media print {
+  .toc, .read-progress, .controls, .preset-row { display: none !important; }
+  .reveal { opacity: 1; transform: none; }
+  body { background: #fff; }
+  section { padding-top: 1.2rem; break-inside: avoid; }
+}
+@media (max-width: 56rem) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+}
+
+/* ---------- wave 5: guided tour, bracket bars, polish round 2 ---------- */
+.tour { padding-top: 2.6rem; }
+.tour-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.2rem;
+  margin-top: 2rem; border-top: 3px solid var(--rule); padding-top: 1.8rem; }
+.tour-route h3 { font-size: 1.3rem; line-height: 1.25; }
+.tour-step { display: block; font-family: var(--mono); font-size: .75rem;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--cobalt);
+  margin-bottom: .45rem; }
+.tour-route ol { list-style: none; counter-reset: tour; margin: 1rem 0 0; padding: 0; }
+.tour-route li { counter-increment: tour; position: relative;
+  padding: 1rem 0 1rem 2.6rem; border-top: 1px solid var(--hairline); }
+.tour-route li::before { content: counter(tour); position: absolute; left: 0;
+  top: .95rem; font-family: var(--serif); font-weight: 900; font-size: 1.5rem;
+  color: var(--cobalt); line-height: 1; }
+.tour-route li a { font-family: var(--serif); font-weight: 700; font-size: 1.12rem;
+  color: var(--ink); text-decoration: none; }
+.tour-route li a:hover { color: var(--cobalt); text-decoration: underline; }
+.tour-route li .tag { margin-left: .5rem; vertical-align: .18em; }
+.tour-route li p { margin: .35rem 0 0; color: var(--ink-soft); font-size: 1rem; }
+.prob-bar { display: inline-block; vertical-align: middle; height: .62em;
+  width: var(--w, 0%); min-width: 2px; max-width: 7rem; margin-right: .55rem;
+  background: var(--cobalt); }
+tr.row-current td { background: var(--paper-2); font-weight: 700;
+  box-shadow: inset 3px 0 0 var(--cobalt); }
+.toc a:focus-visible { outline-offset: 4px; }
+.big-numbers dd, .small-numbers dd, td { font-variant-numeric: tabular-nums; }
+@media (max-width: 56rem) { .tour-grid { grid-template-columns: 1fr; gap: 1rem; } }
+@media print { .tour { break-inside: avoid; } }
+
+/* ---------- wave 6: índice maestro, glosario, polish round 3 ---------- */
+.catalog-filters {
+  display: flex; flex-wrap: wrap; gap: 1rem 1.4rem; align-items: end;
+  margin: 2rem 0 .6rem; padding: 1.2rem 0;
+  border-top: 3px solid var(--rule); border-bottom: 1px solid var(--hairline);
+}
+.filter-field { display: flex; flex-direction: column; gap: .35rem; }
+.filter-field label {
+  font-family: var(--mono); font-size: .78rem; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--muted);
+}
+.filter-wide { flex: 1 1 16rem; }
+.filter-field input[type="search"], .filter-field select {
+  font-family: var(--body); font-size: 1.05rem; color: var(--ink);
+  background: #fbf8ef; border: 1.5px solid var(--ink); border-radius: 0;
+  padding: .55rem .7rem; min-height: 2.75rem; width: 100%;
+}
+.filter-field select { font-family: var(--mono); font-size: .92rem; }
+.preset-clear {
+  font-family: var(--mono); font-size: .85rem; cursor: pointer;
+  background: transparent; color: var(--ink); min-height: 2.75rem;
+  border: 1.5px solid var(--ink); border-radius: 999px; padding: .5rem 1.1rem;
+  transition: background .18s var(--ease-out), color .18s var(--ease-out),
+    transform .12s var(--ease-out);
+}
+.preset-clear:hover { background: var(--ink); color: var(--paper); }
+.preset-clear:active { transform: scale(.96); }
+.catalog-count {
+  font-family: var(--mono); font-size: .88rem; color: var(--muted);
+  margin: 0 0 .6rem auto;
+}
+.catalog-empty { font-size: 1.05rem; color: var(--ink-soft); }
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px;
+}
+.toc a { padding: .55rem 0; }              /* objetivo táctil más alto */
+.preset-row button { min-height: 2.75rem; } /* ≥44px */
+.gloss-group { margin-top: 2.6rem; }
+.gloss-list { margin: 0; }
+.gloss-item {
+  display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 1.6rem; padding: 1rem 0; border-top: 1px solid var(--hairline);
+}
+.gloss-item dt {
+  font-family: var(--serif); font-weight: 700; font-size: 1.25rem;
+}
+.gloss-item dd { margin: 0; color: var(--ink-soft); max-width: 62ch; }
+.gloss-item dd a { white-space: nowrap; }
+@media (max-width: 56rem) {
+  .gloss-item { grid-template-columns: 1fr; gap: .3rem; }
+  .catalog-count { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .preset-clear { transition: none; }
+  .preset-clear:active { transform: none; }
+}
+@media print {
+  .catalog-filters { display: none !important; }
+  .gloss-item { break-inside: avoid; }
+}
+
+/* ---------- wave 7: polish round 4 ---------- */
+@media (forced-colors: active) {
+  .tag, .preset-clear, .catalog-filters input, .catalog-filters select {
+    border: 1px solid ButtonText;
+  }
+  a:focus-visible, button:focus-visible, input:focus-visible,
+  select:focus-visible, [tabindex]:focus-visible {
+    outline: 3px solid Highlight;
+  }
+  .read-progress { background: Highlight; }
+}
+@media (prefers-contrast: more) {
+  :root { --muted: #3d372a; --hairline: #8a7f63; }
+  .hint, .index-note, .catalog-count { color: var(--ink-soft); }
+}
+summary:focus-visible { outline: 3px solid var(--cobalt); outline-offset: 2px; }
+@media print {
+  .toc, .read-progress { display: none !important; }
+  section { break-inside: avoid-page; }
+}
+
+/* ---------- wave 8: polish round 5 ---------- */
+/* La sección a la que saltaste se marca un momento (sin animación si
+   el lector pidió menos movimiento: el fondo basta). */
+section:target { box-shadow: inset 4px 0 0 var(--cobalt); }
+section:target .section-head h2 { text-decoration: underline;
+  text-decoration-color: var(--cobalt); text-decoration-thickness: 3px;
+  text-underline-offset: .18em; }
+/* El simulador que estás usando se distingue sin robar foco. */
+.sim:focus-within { outline: 2px solid var(--hairline); outline-offset: 6px; }
+@media (forced-colors: active) {
+  section:target { box-shadow: inset 4px 0 0 Highlight; }
+  .sim:focus-within { outline-color: Highlight; }
+}
+/* Tablas anchas: la primera columna no se pierde al hacer scroll. */
+@media (max-width: 56rem) {
+  .table-scroll td:first-child, .table-scroll th:first-child {
+    position: sticky; left: 0; background: var(--paper); }
+}
+@media print {
+  section:target { box-shadow: none; }
+  .sim:focus-within { outline: none; }
+}
+
+/* ---------- wave 9: polish round 6 ---------- */
+/* Salidas de sliders legibles y sin saltos de layout al cambiar dígitos. */
+output { font-variant-numeric: tabular-nums; }
+.big-numbers dd, .small-numbers dd { font-variant-numeric: tabular-nums; }
+/* Enlaces de la ruta guiada y TOC: área táctil cómoda en móvil. */
+@media (max-width: 56rem) {
+  .toc a { padding-block: .45rem; }
+  .tour-route li a { display: inline-block; padding-block: .2rem; }
+}
+@media (forced-colors: active) {
+  .sim-banner { border: 1px solid CanvasText; }
+}
+@media print {
+  .sim .controls { display: none !important; }
+  .sim-banner { break-inside: avoid; }
+}
+
+/* ---------- wave 10: polish round 7 ---------- */
+/* Sin salto de layout cuando aparece la barra de scroll; guionado
+   español en párrafos largos; select con la misma altura táctil. */
+html { scrollbar-gutter: stable; }
+p, li, dd { hyphens: auto; }
+.control select {
+  font-family: var(--mono); font-size: .95rem; color: var(--ink);
+  background: #fbf8ef; border: 1.5px solid var(--ink); border-radius: 0;
+  padding: .55rem .7rem; min-height: 2.75rem; width: 100%;
+}
+@media (forced-colors: active) {
+  .control select { border: 1px solid ButtonText; }
+}
+@media print {
+  .control select { display: none !important; }
+}
+
+/* ---------- wave 11: polish round 8 ---------- */
+/* Sliders: pulgar grande y visible también con teclado/contraste. */
+input[type="range"] { min-height: 2.75rem; accent-color: var(--cobalt); }
+input[type="range"]:focus-visible { outline: 3px solid var(--cobalt);
+  outline-offset: 2px; }
+/* Enlaces de glosario e índice: subrayado que no depende solo del color. */
+.gloss-item a, .index-list a { text-decoration-thickness: .08em;
+  text-underline-offset: .15em; }
+@media (forced-colors: active) {
+  input[type="range"] { accent-color: Highlight; }
+  input[type="range"]:focus-visible { outline-color: Highlight; }
+}
+@media print {
+  input[type="range"] { display: none !important; }
+}
+
+/* ---------- wave 12: polish round 9 ---------- */
+/* Foco visible también en enlaces y botones (no solo sliders). */
+a:focus-visible, button:focus-visible, select:focus-visible,
+input[type="search"]:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+/* Botón limpiar del índice: altura táctil como los demás controles. */
+.preset-clear { min-height: 2.75rem; }
+/* Salidas largas (rangos "x vs y") no desbordan en móvil estrecho. */
+.big-numbers dd, .small-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  a:focus-visible, button:focus-visible, select:focus-visible,
+  input[type="search"]:focus-visible { outline-color: Highlight; }
+}
+@media print {
+  .preset-clear { display: none !important; }
+}
+
+/* ---------- wave 13: polish round 10 ---------- */
+/* Salidas numéricas no parten cifras ni rangos entre líneas. */
+.big-numbers dd, .small-numbers dd { overflow-wrap: break-word; }
+.tour-route .tag { white-space: nowrap; }
+/* Enlaces dentro de banners: subrayado visible sin depender del color. */
+.sim-banner a { text-decoration-thickness: .08em;
+  text-underline-offset: .15em; }
+@media (max-width: 56rem) {
+  .big-numbers dd { font-size: 1.6rem; }
+}
+@media (forced-colors: active) {
+  .sim-banner a { text-decoration-color: LinkText; }
+}
+@media print {
+  .tour-route .tag { white-space: normal; }
+}
+
+/* ---------- wave 14: polish round 11 ---------- */
+/* Párrafos largos sin viudas: pretty donde el navegador lo soporta. */
+.sim-banner, .tour-route p, .hint { text-wrap: pretty; }
+/* Salidas con rangos/flechas: no partir el operador de su cifra. */
+.big-numbers dd, .small-numbers dd { hyphens: none; }
+@media (max-width: 56rem) {
+  .controls .control { margin-bottom: .9rem; }
+}
+@media (forced-colors: active) {
+  .tour-route .tag { border: 1px solid ButtonText; }
+}
+@media print {
+  .tour-route .tag { border: 1px solid #000; }
+}
+
+/* ---------- wave 15: polish round 12 ---------- */
+/* Titulares de sección sin viuda de una palabra. */
+.section-head h2 { text-wrap: balance; }
+/* Deslizar sobre un slider no secuestra el scroll vertical en móvil. */
+input[type="range"] { touch-action: pan-y; }
+/* El conteo del índice reserva su línea: sin salto al filtrar. */
+.catalog-count { min-height: 1.4em; }
+@media (forced-colors: active) {
+  .tour-route .tag { border-color: CanvasText; }
+}
+@media print {
+  .tour-route { break-inside: avoid; }
+  .catalog-filters { display: none !important; }
+}
+
+/* ---------- wave 16: polish round 13 ---------- */
+/* El índice largo (141 piezas) no bloquea el primer pintado. */
+.index-list { content-visibility: auto;
+  contain-intrinsic-size: auto 60rem; }
+/* Salidas de los simuladores: altura mínima, sin salto al mover. */
+.big-numbers dd { min-height: 1.2em; }
+/* Enlaces de la ruta guiada: área táctil cómoda en móvil. */
+.tour-route a { padding-block: .15rem; }
+@media (forced-colors: active) {
+  .index-list a { text-decoration-color: LinkText; }
+}
+@media print {
+  .index-list { content-visibility: visible; }
+  .tour-route a { padding-block: 0; }
+}
+
+/* ---------- wave 17: polish round 14 ---------- */
+/* Salidas largas de trayectoria (escalera, escrow): no desbordan. */
+.small-numbers dd { overflow-wrap: anywhere; }
+/* Subíndices de fórmulas en banners: sin salto de línea propio. */
+.sim-banner sub, .sim-banner sup { line-height: 0; }
+@media (max-width: 56rem) {
+  .tour-route { padding-inline: .25rem; }
+}
+@media (forced-colors: active) {
+  .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .small-numbers dd { overflow-wrap: break-word; }
+}
+
+/* ---------- wave 18: polish round 15 ---------- */
+/* Salidas numéricas tabulares: los dígitos no bailan al mover sliders. */
+.big-numbers dd, .small-numbers dd { font-variant-numeric: tabular-nums; }
+/* Secciones nuevas: el ancla no queda bajo el índice fijo. */
+section[id] { scroll-margin-top: 1rem; }
+@media (forced-colors: active) {
+  .big-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  section[id] { scroll-margin-top: 0; }
+}
+
+/* ---------- wave 19: polish round 16 ---------- */
+/* Anclas con respiro bajo el índice fijo al saltar por enlace. */
+html { scroll-padding-top: 1rem; }
+/* Salidas de simulador: sin viudas numéricas al partir línea. */
+.big-numbers dd, .small-numbers dd { text-wrap: pretty; }
+@media (forced-colors: active) {
+  .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  html { scroll-padding-top: 0; }
+}
+
+/* ---------- wave 20: polish round 17 ---------- */
+/* Enlaces de la ruta guiada: foco visible con respiro al saltar. */
+.tour-route a:focus-visible { outline-offset: .2rem; }
+/* Salidas con escalera larga: guionado suave sin desbordar. */
+.small-numbers dd { hyphens: auto; }
+@media (forced-colors: active) {
+  .tour-route a:focus-visible { outline-color: Highlight; }
+}
+@media print {
+  .small-numbers dd { hyphens: none; }
+}
+
+/* ---------- wave 21: polish round 18 ---------- */
+/* Titulares largos de las secciones nuevas: sin viuda. */
+.section-head .section-sub { text-wrap: balance; }
+/* Salidas con escalera: dígitos alineados al partir línea. */
+.small-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .section-head .section-sub { forced-color-adjust: auto; }
+}
+@media print {
+  .small-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 22: polish round 19 ---------- */
+/* Listas de protegidos y pesos: cifras sin partir el operador. */
+.big-numbers dd { overflow-wrap: anywhere; }
+/* Enlaces de la ruta nueva: foco con respiro también en ruta 3. */
+.tour-route li a { text-underline-offset: .15em; }
+@media (forced-colors: active) {
+  .big-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .big-numbers dd { overflow-wrap: break-word; }
+}
+
+/* ---------- wave 23: polish round 20 ---------- */
+/* Valores de slider tabulares: la etiqueta no baila al mover. */
+.controls output { font-variant-numeric: tabular-nums; }
+/* Paradas largas de la ruta: no partir el titular de su nota. */
+.tour-route li { break-inside: avoid; }
+@media (forced-colors: active) {
+  .controls output { forced-color-adjust: auto; }
+}
+@media print {
+  .tour-route li { break-inside: auto; }
+}
+
+/* ---------- wave 24: polish round 21 ---------- */
+/* Conteos del índice y glosario: dígitos tabulares al filtrar. */
+.catalog-count { font-variant-numeric: tabular-nums; }
+/* Etiquetas de salidas nuevas: sin partir el término de su valor. */
+.big-numbers dt { text-wrap: balance; }
+@media (forced-colors: active) {
+  .catalog-count { forced-color-adjust: auto; }
+}
+@media print {
+  .big-numbers dt { text-wrap: pretty; }
+}
+
+/* ---------- wave 25: polish round 22 ---------- */
+/* Estado vacío del índice: mensaje sin viuda al filtrar. */
+.catalog-empty { text-wrap: balance; }
+/* Notas de la ruta guiada: guionado suave en columnas estrechas. */
+.tour-route p { hyphens: auto; }
+@media (forced-colors: active) {
+  .catalog-empty { forced-color-adjust: auto; }
+}
+@media print {
+  .tour-route p { hyphens: none; }
+}
+
+/* ---------- wave 26: polish round 23 ---------- */
+/* Salidas con mapa p -> p': flechas sin partir del valor. */
+.small-numbers dd { overflow-wrap: break-word; }
+/* Banners con enlaces cruzados: subrayado con respiro. */
+.sim-banner a { text-underline-offset: .15em; }
+@media (forced-colors: active) {
+  .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .sim-banner a { text-decoration: none; }
+}
+
+/* ---------- wave 27: polish round 24 ---------- */
+/* Intervalos con corchetes: cifras tabulares en salidas. */
+.big-numbers dd { font-variant-numeric: tabular-nums; }
+/* Enlaces de la ruta a secciones nuevas: foco con respiro. */
+.tour-route li a:focus-visible { outline-offset: .2em; }
+@media (forced-colors: active) {
+  .big-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .tour-route li a { text-decoration: none; }
+}
+
+/* ---------- wave 28: polish round 25 ---------- */
+/* Escaleras largas por año/siembra: cifras tabulares. */
+.small-numbers dd { font-variant-numeric: tabular-nums; }
+/* Títulos de sección nuevos: sin viuda en pantallas estrechas. */
+.section-head h2 { text-wrap: balance; }
+@media (forced-colors: active) {
+  .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .section-head h2 { text-wrap: pretty; }
+}
+
+/* ---------- wave 29: polish round 26 ---------- */
+/* Ganancias con signo en salidas walk-forward: no partir el signo. */
+.big-numbers dd { overflow-wrap: break-word; }
+/* Etiquetas de la ruta a secciones nuevas: subrayado con respiro. */
+.tour-route li a { text-underline-offset: .18em; }
+@media (forced-colors: active) {
+  .big-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .tour-route li a { text-decoration: none; }
+}
+
+/* ---------- wave 30: polish round 27 ---------- */
+/* Salidas con multiplicador × y α: no partir del valor. */
+.small-numbers dd { overflow-wrap: break-word; }
+/* Etiquetas de tramo con n y %: cifras tabulares. */
+.controls output { font-variant-numeric: tabular-nums; }
+@media (forced-colors: active) {
+  .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .controls output { font-variant-numeric: normal; }
+}
+
+/* ---------- wave 31: polish round 28 ---------- */
+/* Escaleras nivel x brecha y paquete/lotes: respiro entre celdas. */
+.small-numbers dd { letter-spacing: .01em; }
+/* Etiquetas de celda con n y %: cifras tabulares. */
+.big-numbers dd { font-variant-numeric: tabular-nums; }
+@media (forced-colors: active) {
+  .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .small-numbers dd { letter-spacing: normal; }
+}
+
+/* ---------- wave 32: polish round 29 ---------- */
+/* Etiquetas de control superficie/salto/banda: sin viudas. */
+.controls label { text-wrap: balance; }
+/* Encabezados de salida make-good: respiro entre celdas. */
+.big-numbers dt { letter-spacing: .01em; }
+@media (forced-colors: active) {
+  .big-numbers dt { forced-color-adjust: auto; }
+}
+@media print {
+  .controls label { text-wrap: pretty; }
+  .big-numbers dt { letter-spacing: normal; }
+}
+
+/* ---------- wave 33: polish round 30 ---------- */
+/* Salidas Bo5/rebalanceo con a y tau: sin partir del valor. */
+.big-numbers dd { text-wrap: balance; }
+/* Escaleras PSL/parachute con $ y %: cifras tabulares. */
+.small-numbers dd { font-variant-numeric: tabular-nums; }
+@media (forced-colors: active) {
+  .big-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 34: polish round 31 ---------- */
+/* Salidas Bo5/CVaR con Brier y x: cifras tabulares. */
+.big-numbers dd { font-variant-numeric: tabular-nums; }
+/* Escaleras elasticidad/sell-on con $ y %: sin viuda. */
+.small-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .small-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 35: polish round 32 ---------- */
+/* Salidas Bo3/ruina con Brier y %: cifras tabulares. */
+.big-numbers dd { font-variant-numeric: tabular-nums; }
+/* Escaleras dinamicas/cuotas con $ y M: sin viuda. */
+.small-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .big-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .small-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 36: polish round 33 ---------- */
+/* Salidas deriva/robustez con pp y %: cifras tabulares. */
+.big-numbers dd { font-variant-numeric: tabular-nums; }
+/* Escaleras estacionamiento/academia con $: sin viuda. */
+.small-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .big-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .small-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 37: polish round 34 ---------- */
+/* Escaleras deriva/hospitality con pp y $: respiro. */
+.ensemble-drift-surface-year .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly/buyback con % y M: sin viuda. */
+.kelly-tax-costs-combined .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-drift-surface-year .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-tax-costs-combined .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 38: polish round 35 ---------- */
+/* Escaleras edad/suite con pp y $: respiro. */
+.ensemble-age-gap .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly parada/obligacion con % y M: sin viuda. */
+.kelly-stopping-floor .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-age-gap .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-stopping-floor .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 39: polish round 36 ---------- */
+/* Escaleras altura/club con pp y $: respiro. */
+.ensemble-height-gap .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly limite/rescision con % y M: sin viuda. */
+.kelly-correlated-limit .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-height-gap .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-correlated-limit .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 40: polish round 37 ---------- */
+/* Escaleras ranking/naming con pp y $: respiro. */
+.ensemble-rank-gap .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly tramos/tope con % y M: sin viuda. */
+.kelly-tier-fees .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-rank-gap .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-tier-fees .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 41: polish round 38 ---------- */
+/* Escaleras siembra/camiseta con pp y $: respiro. */
+.ensemble-seed-gap .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly slippage/buyout con % y M: sin viuda. */
+.kelly-slippage .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-seed-gap .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-slippage .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 42: polish round 39 ---------- */
+/* Escaleras entrada/entrenamiento con pp y $: respiro. */
+.ensemble-entry-type .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly pago/documental con % y M: sin viuda. */
+.kelly-max-payout .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-entry-type .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-max-payout .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 43: polish round 40 ---------- */
+/* Escaleras manos/manga con pp y $: respiro. */
+.ensemble-handedness .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly rezago/podcast con % y M: sin viuda. */
+.kelly-settlement-lag .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-handedness .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-settlement-lag .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 44: polish round 41 ---------- */
+/* Escaleras ronda/shorts con pp y $: respiro. */
+.ensemble-tournament-round .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly comision/radio con $ y M: sin viuda. */
+.kelly-withdrawal-fees .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-tournament-round .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-withdrawal-fees .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 45: polish round 42 ---------- */
+/* Escaleras cuadro/calcetines con pp y $: respiro. */
+.ensemble-draw-size .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly bono/archivo con $ y M: sin viuda. */
+.kelly-deposit-bonus .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-draw-size .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-deposit-bonus .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 46: polish round 43 ---------- */
+/* Escaleras indoor/calentamiento con pp y $: respiro. */
+.ensemble-indoor-proxy .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly free bet/highlights con $ y M: sin viuda. */
+.kelly-free-bet .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-indoor-proxy .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-free-bet .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 47: polish round 44 ---------- */
+/* Escaleras mes/balon con pp y $: respiro. */
+.ensemble-month-season .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly cashback/datos con % y M: sin viuda. */
+.kelly-cashback .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-month-season .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-cashback .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 48: polish round 45 ---------- */
+/* Escaleras transicion/guante con pp y $: respiro. */
+.ensemble-surface-transition .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly odds boost/datos apuestas con % y M: sin viuda. */
+.kelly-odds-boost .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-surface-transition .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-odds-boost .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 49: polish round 46 ---------- */
+/* Escaleras formato/botas con pp y $: respiro. */
+.ensemble-bestof-surface .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly pago anticipado/datos scouting con % y M: sin viuda. */
+.kelly-early-payout .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-bestof-surface .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-early-payout .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 50: polish round 47 ---------- */
+/* Escaleras formato-ronda/espinilleras con pp y $: respiro. */
+.ensemble-bestof-round .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly push/datos rendimiento con % y M: sin viuda. */
+.kelly-void-push .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-bestof-round .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-void-push .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 51: polish round 48 ---------- */
+/* Escaleras formato-entrada/brazalete con pp y $: respiro. */
+.ensemble-bestof-entry .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly doble oportunidad/datos biometricos con % y M: sin viuda. */
+.kelly-double-chance .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-bestof-entry .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-double-chance .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 52: polish round 49 ---------- */
+/* Escaleras formato-manos/kit arbitral con pp y $: respiro. */
+.ensemble-bestof-handedness .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly handicap asiatico/datos VAR con % y M: sin viuda. */
+.kelly-asian-handicap .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-bestof-handedness .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-asian-handicap .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 53: polish round 50 ---------- */
+/* Escaleras formato-edad/mascota con pp y $: respiro. */
+.ensemble-bestof-age-gap .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly over/under/datos estadio sin viuda. */
+.kelly-over-under-totals .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-bestof-age-gap .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-over-under-totals .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 54: polish round 51 ---------- */
+/* Escaleras formato-altura/baile con pp y $: respiro. */
+.ensemble-bestof-height-gap .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly BTTS/datos aficionados sin viuda. */
+.kelly-btts .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-bestof-height-gap .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-btts .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 55: polish round 52 ---------- */
+/* Escaleras formato-ranking/tunel con pp y $: respiro. */
+.ensemble-bestof-rank-gap .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly marcador exacto/datos boleteria sin viuda. */
+.kelly-correct-score .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-bestof-rank-gap .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-correct-score .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 56: polish round 53 ---------- */
+/* Escaleras formato-siembra/banquillo con pp y $: respiro. */
+.ensemble-bestof-seed-gap .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly goleador/datos concesiones sin viuda. */
+.kelly-anytime-scorer .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-bestof-seed-gap .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-anytime-scorer .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 57: polish round 54 ---------- */
+/* Escaleras formato-indoor/peto con pp y $: respiro. */
+.ensemble-bestof-indoor-proxy .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly primer goleador/datos estacionamiento sin viuda. */
+.kelly-first-scorer .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-bestof-indoor-proxy .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-first-scorer .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 58: polish round 55 ---------- */
+/* Escaleras formato-temporada/fondo-medios con pp y $: respiro. */
+.ensemble-bestof-month-season .small-numbers dd { letter-spacing: .01em; }
+.media-backdrop-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly ultimo goleador/datos retail sin viuda. */
+.kelly-last-scorer .big-numbers dd { text-wrap: balance; }
+.retail-merch-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-bestof-month-season .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-last-scorer .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 59: polish round 56 ---------- */
+/* Escaleras formato-transicion/zona-mixta con pp y $: respiro. */
+.ensemble-bestof-surface-transition .small-numbers dd { letter-spacing: .01em; }
+.mixed-zone-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly porteria-cero/datos lealtad sin viuda. */
+.kelly-clean-sheet .big-numbers dd { text-wrap: balance; }
+.loyalty-program-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-bestof-surface-transition .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-clean-sheet .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 60: polish round 57 ---------- */
+/* Escaleras superficie-entrada/tour-estadio con pp y $: respiro. */
+.ensemble-surface-entry .small-numbers dd { letter-spacing: .01em; }
+.stadium-tour-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly ganar-cero/datos museo sin viuda. */
+.kelly-win-to-nil .big-numbers dd { text-wrap: balance; }
+.museum-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-surface-entry .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-win-to-nil .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 61: polish round 58 ---------- */
+/* Escaleras superficie-manos/academia con pp y $: respiro. */
+.ensemble-surface-handedness .small-numbers dd { letter-spacing: .01em; }
+.academy-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly empate/datos juveniles sin viuda. */
+.kelly-draw .big-numbers dd { text-wrap: balance; }
+.youth-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-surface-handedness .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-draw .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 62: polish round 59 ---------- */
+/* Escaleras superficie-edad/fundacion con pp y $: respiro. */
+.ensemble-surface-age-gap .small-numbers dd { letter-spacing: .01em; }
+.foundation-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly descanso-final/datos comunitarios sin viuda. */
+.kelly-half-full .big-numbers dd { text-wrap: balance; }
+.community-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-surface-age-gap .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-half-full .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 63: polish round 60 ---------- */
+/* Escaleras superficie-altura/partido-benefico con pp y $: respiro. */
+.ensemble-surface-height-gap .small-numbers dd { letter-spacing: .01em; }
+.charity-match-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly ambas-mitades/datos voluntarios sin viuda. */
+.kelly-both-halves .big-numbers dd { text-wrap: balance; }
+.volunteer-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-surface-height-gap .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-both-halves .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 64: polish round 61 ---------- */
+/* Escaleras superficie-ranking/partido-homenaje con pp y $: respiro. */
+.ensemble-surface-rank-gap .small-numbers dd { letter-spacing: .01em; }
+.testimonial-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly alguna-mitad/datos personal sin viuda. */
+.kelly-win-either-half .big-numbers dd { text-wrap: balance; }
+.staff-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-surface-rank-gap .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-win-either-half .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 65: polish round 62 ---------- */
+/* Escaleras superficie-siembra/partido-leyendas con pp y $: respiro. */
+.ensemble-surface-seed-gap .small-numbers dd { letter-spacing: .01em; }
+.legends-match-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly marca-alguna/datos medicos sin viuda. */
+.kelly-score-either-half .big-numbers dd { text-wrap: balance; }
+.medical-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-surface-seed-gap .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-score-either-half .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 66: polish round 63 ---------- */
+/* Escaleras superficie-cuadro/partido-reencuentro con pp y $: respiro. */
+.ensemble-surface-draw-size .small-numbers dd { letter-spacing: .01em; }
+.reunion-match-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly marca-ambas/datos-rendimiento sin viuda. */
+.kelly-score-both-halves .big-numbers dd { text-wrap: balance; }
+.performance-staff-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-surface-draw-size .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-score-both-halves .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 67: polish round 64 ---------- */
+/* Escaleras superficie-indoor/partido-despedida con pp y $: respiro. */
+.ensemble-surface-indoor-proxy .small-numbers dd { letter-spacing: .01em; }
+.farewell-match-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly gol-ambas/datos-cuerpo-tecnico sin viuda. */
+.kelly-goal-both-halves .big-numbers dd { text-wrap: balance; }
+.coaching-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-surface-indoor-proxy .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-goal-both-halves .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 68: polish round 65 ---------- */
+/* Escaleras superficie-mes/partido-aniversario con pp y $: respiro. */
+.ensemble-surface-month .small-numbers dd { letter-spacing: .01em; }
+.anniversary-match-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly sin-gol-ambas/datos-analitica sin viuda. */
+.kelly-no-goal-both-halves .big-numbers dd { text-wrap: balance; }
+.analytics-staff-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-surface-month .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-no-goal-both-halves .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 69: polish round 66 ---------- */
+/* Escaleras superficie-transicion/partido-centenario con pp y $: respiro. */
+.ensemble-surface-x-transition .small-numbers dd { letter-spacing: .01em; }
+.centenary-match-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly gol-alguna/datos-scouting sin viuda. */
+.kelly-goal-either-half .big-numbers dd { text-wrap: balance; }
+.scouting-staff-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-surface-x-transition .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-goal-either-half .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 70: polish round 67 ---------- */
+/* Escaleras superficie-rival/partido-exalumnos con pp y $: respiro. */
+.ensemble-surface-opponent-entry .small-numbers dd { letter-spacing: .01em; }
+.alumni-match-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly sin-gol-ninguna/datos-equipamiento sin viuda. */
+.kelly-no-goal-either-half .big-numbers dd { text-wrap: balance; }
+.equipment-staff-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-surface-opponent-entry .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-no-goal-either-half .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 71: polish round 68 ---------- */
+/* Escaleras transicion-rival/partido-veteranos con pp y $: respiro. */
+.ensemble-transition-opponent-entry .small-numbers dd { letter-spacing: .01em; }
+.veterans-match-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly exactamente-una/datos-cancha sin viuda. */
+.kelly-goal-exactly-one-half .big-numbers dd { text-wrap: balance; }
+.grounds-staff-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-transition-opponent-entry .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-goal-exactly-one-half .big-numbers dd { text-wrap: pretty; }
+}
+
+/* ---------- wave 72: polish round 69 + hub mayor ---------- */
+/* Escaleras nivel-rival/partido-memorial con pp y $: respiro. */
+.ensemble-level-opponent-entry .small-numbers dd { letter-spacing: .01em; }
+.memorial-match-sponsorship .small-numbers dd { letter-spacing: .01em; }
+/* Salidas Kelly equipo-ninguna/datos-seguridad sin viuda. */
+.kelly-goal-neither-half .big-numbers dd { text-wrap: balance; }
+.security-staff-data-rights .big-numbers dd { text-wrap: balance; }
+@media (forced-colors: active) {
+  .ensemble-level-opponent-entry .small-numbers dd { forced-color-adjust: auto; }
+}
+@media print {
+  .kelly-goal-neither-half .big-numbers dd { text-wrap: pretty; }
+}
+
+/* Hub: tema oscuro editorial (tinta sobre papel invertido,
+   sin gradientes; el cobalto y el rojo se aclaran para AA). */
+html[data-theme="dark"] {
+  --paper: #171510; --paper-2: #221f19; --ink: #f0e8d8;
+  --ink-soft: #d8cfba; --muted: #b8ad94; --rule: #f0e8d8;
+  --hairline: #4a4436; --cobalt: #8fa8ff; --red: #ff9a8a;
+}
+html[data-theme="dark"] body { background: var(--paper); color: var(--ink); }
+html[data-theme="dark"] canvas { background: #1c1a16; }
+html[data-theme="dark"] .sim-banner,
+html[data-theme="dark"] .warning { background: #2a1d1a; }
+html[data-theme="dark"] input[type="search"],
+html[data-theme="dark"] select {
+  background: var(--paper-2); color: var(--ink);
+  border-color: var(--hairline);
+}
+html[data-theme="dark"] .tag-live { color: #171510; }
+html[data-theme="dark"] ::selection { color: #171510; }
+
+/* Barra hub pegajosa sobre el indice fijo: marca, enlaces
+   a los tres sitios, tema y progreso ya existente. */
+.hub-bar {
+  position: sticky; top: 0; z-index: 45;
+  display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap;
+  padding: .55rem 0; background: color-mix(in srgb, var(--paper) 94%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 3px solid var(--rule);
+  font-family: var(--mono); font-size: .82rem;
+  letter-spacing: .05em; text-transform: uppercase;
+}
+.hub-bar .hub-brand { font-weight: 700; color: var(--ink); text-decoration: none; }
+.hub-bar .hub-brand .times { color: var(--cobalt); }
+.hub-bar nav { display: flex; gap: 1.1rem; flex-wrap: wrap; }
+.hub-bar nav a { color: var(--ink-soft); text-decoration: none; }
+.hub-bar nav a:hover { color: var(--cobalt); text-decoration: underline; }
+.hub-bar button, .hub-btn {
+  font-family: var(--mono); font-size: .8rem; cursor: pointer;
+  background: transparent; color: var(--ink);
+  border: 1.5px solid var(--ink); border-radius: 999px;
+  padding: .38rem .85rem; margin-left: auto;
+}
+.hub-bar button:hover, .hub-btn:hover { background: var(--ink); color: var(--paper); }
+.hub-btn { margin-left: 0; }
+.hub-btn[aria-pressed="true"] { background: var(--cobalt); border-color: var(--cobalt); color: var(--paper); }
+html[data-theme="dark"] .hub-btn[aria-pressed="true"] { color: #171510; }
+
+/* Hero: titular con entrada, contadores y grafico real. */
+.masthead h1 { animation: hub-rise .9s var(--ease-out, ease) both; }
+.standfirst { animation: hub-rise .9s .12s var(--ease-out, ease) both; }
+@keyframes hub-rise {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+.hub-stats {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 1.2rem; margin: 1.8rem 0 0; padding: 1.2rem 0;
+  border-top: 1px solid var(--rule); border-bottom: 1px solid var(--hairline);
+}
+.hub-stat dt {
+  font-family: var(--mono); font-size: .74rem; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--muted);
+}
+.hub-stat dd {
+  margin: .15rem 0 0; font-family: var(--mono); font-weight: 700;
+  font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1;
+  color: var(--cobalt); font-variant-numeric: tabular-nums;
+}
+.hub-hero { margin-top: 1.6rem; }
+.hub-hero figcaption { display: flex; gap: 1rem; align-items: baseline; flex-wrap: wrap; }
+.hub-hero .hub-btn { margin-left: auto; }
+
+/* Ticker de titulares reales: una linea, pausa al hover/foco. */
+.ticker {
+  display: flex; align-items: stretch; gap: 0;
+  border-top: 3px solid var(--rule); border-bottom: 1px solid var(--rule);
+  margin-top: 1.6rem; overflow: hidden;
+}
+.ticker-label {
+  flex: 0 0 auto; display: flex; align-items: center;
+  font-family: var(--mono); font-size: .76rem; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase;
+  background: var(--cobalt); color: var(--paper);
+  padding: .55rem .9rem;
+}
+html[data-theme="dark"] .ticker-label { color: #171510; }
+.ticker-viewport { overflow: hidden; flex: 1 1 auto; display: flex; align-items: center; }
+.ticker-track {
+  display: inline-flex; gap: 2.6rem; white-space: nowrap;
+  padding-left: 1.2rem; font-family: var(--mono); font-size: .92rem;
+  animation: ticker-move 46s linear infinite; will-change: transform;
+}
+.ticker-track b { color: var(--cobalt); }
+.ticker-track .neg { color: var(--red); font-weight: 700; }
+.ticker:hover .ticker-track, .ticker:focus-within .ticker-track,
+.ticker-track.ticker-paused { animation-play-state: paused; }
+@keyframes ticker-move {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.ticker .hub-btn { flex: 0 0 auto; align-self: center; margin: .4rem .6rem; }
+
+/* Catalogo: tarjetas con sparkline real o lista clasica. */
+.catalog-tools { display: flex; gap: .5rem; align-items: end; }
+.index-list.catalog-cards {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 1rem; margin-top: 1.2rem;
+}
+.index-list.catalog-cards li.catalog-card {
+  display: flex; flex-direction: column; gap: .55rem;
+  border: 1.5px solid var(--hairline); border-top: 3px solid var(--rule);
+  padding: 1rem 1.1rem 1.1rem; background: var(--paper);
+  transition: transform .18s var(--ease-out, ease), border-color .18s;
+}
+.index-list.catalog-cards li.catalog-card:hover {
+  transform: translateY(-3px); border-color: var(--cobalt);
+}
+.catalog-card .spark { width: 100%; height: 30px; color: var(--cobalt); margin-top: auto; }
+.index-list.catalog-list .spark { display: none; }
+.catalog-card a { font-size: 1.18rem; }
+
+/* Grafico interactivo nivel x rival + descargas. */
+.chart-tools { display: flex; gap: .5rem; flex-wrap: wrap; margin: .8rem 0; }
+.chart-tip {
+  font-family: var(--mono); font-size: .92rem; min-height: 1.5em;
+  color: var(--ink-soft); margin: .5rem 0 0;
+}
+canvas.chart-interactive { cursor: crosshair; touch-action: pan-y; }
+
+/* Pie hub: tres sitios y atajos. */
+.footer-hub {
+  display: flex; gap: 1.4rem; flex-wrap: wrap; align-items: baseline;
+  border-top: 1px solid var(--hairline); padding-top: 1.1rem; margin-top: 1.4rem;
+  font-family: var(--mono); font-size: .86rem;
+}
+.footer-hub kbd {
+  border: 1px solid var(--hairline); border-bottom-width: 2px;
+  padding: 0 .35em; border-radius: 4px; font-family: var(--mono);
+}
+
+@media (max-width: 56rem) {
+  .hub-stats { grid-template-columns: repeat(2, 1fr); }
+  .hub-bar nav { display: none; }
+  .ticker-label { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .masthead h1, .standfirst { animation: none; }
+  .ticker-track { animation: none; flex-wrap: wrap; white-space: normal; }
+  .index-list.catalog-cards li.catalog-card { transition: none; }
+  .index-list.catalog-cards li.catalog-card:hover { transform: none; }
+}
+@media print {
+  .hub-bar, .ticker, .hub-hero .hub-btn, .chart-tools { display: none !important; }
+}
+
+/* Ola 72: lectura visual. Dato grande primero, una frase
+   llana, metodologia tras divulgacion progresiva. */
+.takeaway {
+  display: grid; grid-template-columns: minmax(10rem, 3fr) minmax(0, 7fr);
+  gap: 1.6rem; align-items: center;
+  border-top: 3px solid var(--rule); border-bottom: 1px solid var(--hairline);
+  padding: 1.4rem 0; margin-top: 1.6rem;
+}
+.takeaway .big {
+  font-family: var(--mono); font-weight: 700; color: var(--cobalt);
+  font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.takeaway .big.neg { color: var(--red); }
+.takeaway p { margin: 0; font-size: 1.22rem; max-width: 52ch; }
+.takeaway .diagram { color: var(--cobalt); }
+details.method {
+  border: 1px solid var(--hairline); padding: .9rem 1.1rem;
+  margin-top: 1.2rem; max-width: 72ch; background: var(--paper-2);
+}
+details.method summary {
+  font-family: var(--mono); font-size: .84rem; letter-spacing: .06em;
+  text-transform: uppercase; cursor: pointer; color: var(--cobalt);
+}
+details.method .sim-banner { border: none; background: transparent; padding: .8rem 0 0; margin: 0; }
+.funnel { display: grid; gap: .45rem; font-family: var(--mono); font-size: .9rem; }
+.funnel .bar { height: 1.15rem; background: var(--cobalt); min-width: 2px; }
+.funnel .bar.faint { opacity: .45; } .funnel .bar.fainter { opacity: .22; }
+@media (max-width: 56rem) { .takeaway { grid-template-columns: 1fr; gap: .6rem; } }
+
+/* Pulido ronda 70 (ola 73): cifras tabulares en el dato
+   grande, foco visible en graficas interactivas y
+   takeaway legible al imprimir. */
+.takeaway .big { font-variant-numeric: tabular-nums; }
+canvas.chart-interactive:focus-visible,
+canvas#hero-chart:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 3px; }
+@media print {
+  .takeaway { break-inside: avoid; }
+  .ticker, .hub-bar, .toc { display: none; } }
+
+/* Steer 09:58: tira de secciones por deporte (carpeta
+   madre sports-analytics) en el hub paraguas. */
+.sport-sections { display: flex; flex-wrap: wrap; gap: .6rem;
+  align-items: center; margin: 1rem 0; font-family: var(--mono);
+  font-size: .92rem; }
+.sport-sections-label { font-weight: 700; }
+.sport-sections a { border: 2px solid currentColor;
+  padding: .45rem .8rem; text-decoration: none;
+  min-height: 44px; display: inline-flex; align-items: center;
+  gap: .4rem; }
+.sport-sections a:hover, .sport-sections a:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.sport-sections-note { color: var(--muted); font-size: .85rem; }
+@media print { .sport-sections { display: none; } }
+
+/* Pulido ronda 71 (ola 74): foco visible en tarjetas del
+   catalogo y enlaces de seccion, ticker que se pausa al
+   enfocar, pie de hero con cifras tabulares. */
+.catalog-card a:focus-visible,
+.sport-sections a:focus-visible,
+.toc a:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.ticker:focus-within .ticker-track {
+  animation-play-state: paused; }
+.hub-hero figcaption { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track { animation: none; } }
+
+/* Pulido ronda 72 (ola 75): foco visible en controles
+   de grafica y enlaces del ticker, embudo legible al
+   imprimir y cifras tabulares en contadores. */
+.chart-tools .hub-btn:focus-visible,
+.ticker a:focus-visible,
+.catalog-tools .hub-btn:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.hub-stat dd { font-variant-numeric: tabular-nums; }
+@media print { .funnel { break-inside: avoid; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { transition: none; } }
+
+/* Pulido ronda 73 (ola 76): escaleras mes/copa con
+   respiro, foco visible en el selector de celda y
+   diagrama legible al imprimir. */
+.small-numbers dd { line-height: 1.55; }
+.controls input[type="range"]:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.takeaway .diagram { max-width: 100%; height: auto; }
+@media print { .takeaway .diagram { break-inside: avoid; } }
+@media (prefers-reduced-motion: reduce) {
+  .hub-hero canvas { animation: none; } }
+
+/* Pulido ronda 74 (ola 77): foco visible en botones de
+   periodo/descarga y tarjetas de ruta, embudo y diagrama
+   legibles al imprimir, cifras tabulares en el ticker. */
+.chart-tools .hub-btn:focus-visible,
+.tour-route a:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.ticker-track { font-variant-numeric: tabular-nums; }
+@media print { .funnel, .takeaway .diagram {
+  break-inside: avoid; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { transition: none; } }
+
+/* Pulido ronda 75 (ola 78): foco visible en enlaces de
+   ruta y del pie, embudo y diagrama legibles al
+   imprimir, cifras tabulares en el dato grande. */
+.tour-route a:focus-visible,
+.footer-hub a:focus-visible,
+.sport-sections a:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.takeaway .big { font-variant-numeric: tabular-nums; }
+@media print { .funnel, .takeaway .diagram {
+  break-inside: avoid; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { transition: none; } }
+
+/* Pulido ronda 76 (ola 79): foco visible en botones del
+   hub y enlace de salto, conteo del catalogo con cifras
+   tabulares, takeaway legible al imprimir. */
+.hub-btn:focus-visible,
+.skip-link:focus-visible,
+.hub-brand:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.catalog-count { font-variant-numeric: tabular-nums; }
+@media print { .takeaway { break-inside: avoid; } }
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track, .hub-hero canvas { animation: none; } }
+
+/* Pulido ronda 77 (ola 80): foco visible en filtros del
+   catalogo y enlaces de seccion, cifras tabulares en
+   contadores del hub, embudo y diagrama legibles al
+   imprimir. */
+.catalog-filters select:focus-visible,
+.catalog-filters input:focus-visible,
+.toc a:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.hub-stat dd { font-variant-numeric: tabular-nums; }
+@media print { .funnel, .takeaway .diagram {
+  break-inside: avoid; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { transition: none; } }
+
+/* Pulido ronda 78 (ola 81): foco visible en enlaces de
+   ruta guiada y botones de periodo/descarga, cifras
+   tabulares en el conteo del glosario, diagrama y
+   embudo legibles al imprimir. */
+.tour-route li a:focus-visible,
+.chart-tools .hub-btn:focus-visible,
+.catalog-tools .hub-btn:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.gloss-item dt { font-variant-numeric: tabular-nums; }
+@media print { .diagram, .funnel {
+  break-inside: avoid; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { transition: none; } }
+
+/* Pulido ronda 79 (ola 82): foco visible en enlaces de
+   seccion y del indice, cifras tabulares en el ticker
+   y el dato grande, diagrama y embudo legibles al
+   imprimir. */
+.toc a:focus-visible,
+.footer-hub a:focus-visible,
+.sport-sections a:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.ticker-track, .takeaway .big {
+  font-variant-numeric: tabular-nums; }
+@media print { .diagram, .funnel, .takeaway {
+  break-inside: avoid; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .ticker-track { transition: none; } }
+
+/* Pulido ronda 80 (ola 83): foco visible en resumen de
+   metodo, tarjetas del catalogo y enlaces por deporte,
+   cifras tabulares en contadores y conteos, metodo y
+   takeaway legibles al imprimir. */
+details.method summary:focus-visible,
+.catalog-card a:focus-visible,
+.sport-sections a:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.hub-stat dd, .catalog-count, .ticker-track {
+  font-variant-numeric: tabular-nums; }
+@media print { details.method, .takeaway, .diagram,
+  .funnel { break-inside: avoid; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .ticker-track, .hub-hero canvas {
+    transition: none; animation: none; } }
+
+/* Pulido ronda 81 (ola 84): foco visible en botones de
+   periodo/descarga y enlaces del pie, cifras tabulares
+   en ticker y conteos, takeaway y metodo legibles al
+   imprimir. */
+.chart-tools .hub-btn:focus-visible,
+.catalog-tools .hub-btn:focus-visible,
+.footer-hub a:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.ticker-track, .catalog-count, .hub-stat dd {
+  font-variant-numeric: tabular-nums; }
+@media print { .takeaway, details.method, .diagram,
+  .funnel { break-inside: avoid; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .ticker-track, .hub-hero canvas {
+    transition: none; animation: none; } }
+
+/* Pulido ronda 82 (ola 85): foco visible en rutas
+   guiadas, tarjetas hermanas y marca del hub, cifras
+   tabulares en numeros grandes y chicos, tarjetas del
+   catalogo y rutas legibles al imprimir. */
+.tour-route a:focus-visible,
+.sister:focus-visible,
+.hub-brand:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.big-numbers dd, .small-numbers dd {
+  font-variant-numeric: tabular-nums; }
+@media print { .catalog-card, .tour-route {
+  break-inside: avoid; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .ticker-track, .hub-hero canvas {
+    transition: none; animation: none; } }
+
+/* Pulido ronda 83 (ola 86): foco visible en indice
+   fijo y botones del ticker/hero, cifras tabulares en
+   embudo y diagrama, secciones nuevas legibles al
+   imprimir. */
+.toc a:focus-visible,
+#ticker-toggle:focus-visible,
+#hero-toggle:focus-visible {
+  outline: 3px solid var(--cobalt); outline-offset: 2px; }
+.funnel, .diagram, .takeaway .big {
+  font-variant-numeric: tabular-nums; }
+@media print { .ensemble-handedness-draw,
+  .kelly-both-score-exactly-one-half,
+  .preseason-match-sponsorship,
+  .kitchen-staff-data-rights { break-inside: avoid; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .ticker-track, .hub-hero canvas {
+    transition: none; animation: none; } }

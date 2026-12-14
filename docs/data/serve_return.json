@@ -1,0 +1,128 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, vía espejo Aneeshers/tennis-sackmann-archive (caché repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "cutoff": "2026-05-25",
+ "matches": 31860,
+ "missing_serve_stats": 1424,
+ "stack": "K=24 + decaimiento H=8 + margen alfa=0,4 + superficie w=0,4",
+ "sr_model": "sigmoide(mu + S - R), mu=logit(0,64); logit(p) = beta*(p_punto - 0,5)",
+ "k": 0.4,
+ "beta": 21.5,
+ "weight": 0.45,
+ "validation": {
+  "period": "2018-2021",
+  "n": 8465
+ },
+ "test": {
+  "period": "2022-2026",
+  "n": 11305
+ },
+ "p_correlation_test": 0.8364,
+ "rows": [
+  {
+   "method": "Elo final solo (ola 18)",
+   "val_brier": 0.21594,
+   "val_log_loss": 0.61919,
+   "test_brier": 0.21559,
+   "test_log_loss": 0.61887,
+   "test_accuracy": 0.6479
+  },
+  {
+   "method": "saque/resto solo (k=0,4)",
+   "val_brier": 0.21663,
+   "val_log_loss": 0.62094,
+   "test_brier": 0.21727,
+   "test_log_loss": 0.62327,
+   "test_accuracy": 0.6489
+  },
+  {
+   "method": "ensamble w=0,45 (validación)",
+   "val_brier": 0.21395,
+   "val_log_loss": 0.61494,
+   "test_brier": 0.21395,
+   "test_log_loss": 0.61546,
+   "test_accuracy": 0.6522
+  }
+ ],
+ "weight_curve": [
+  {
+   "w": 0.0,
+   "val_brier": 0.21594,
+   "test_brier": 0.21559
+  },
+  {
+   "w": 0.15,
+   "val_brier": 0.21486,
+   "test_brier": 0.21461
+  },
+  {
+   "w": 0.3,
+   "val_brier": 0.21419,
+   "test_brier": 0.21406
+  },
+  {
+   "w": 0.45,
+   "val_brier": 0.21395,
+   "test_brier": 0.21395
+  },
+  {
+   "w": 0.6,
+   "val_brier": 0.21412,
+   "test_brier": 0.21427
+  },
+  {
+   "w": 0.8,
+   "val_brier": 0.215,
+   "test_brier": 0.21538
+  },
+  {
+   "w": 1.0,
+   "val_brier": 0.21663,
+   "test_brier": 0.21727
+  }
+ ],
+ "k_curve": [
+  {
+   "k": 0.1,
+   "beta": 27.0,
+   "weight": 0.3,
+   "val_brier_ensemble": 0.21563
+  },
+  {
+   "k": 0.2,
+   "beta": 24.5,
+   "weight": 0.5,
+   "val_brier_ensemble": 0.21454
+  },
+  {
+   "k": 0.3,
+   "beta": 23.0,
+   "weight": 0.5,
+   "val_brier_ensemble": 0.21406
+  },
+  {
+   "k": 0.4,
+   "beta": 21.5,
+   "weight": 0.45,
+   "val_brier_ensemble": 0.21395
+  },
+  {
+   "k": 0.5,
+   "beta": 20.0,
+   "weight": 0.4,
+   "val_brier_ensemble": 0.214
+  },
+  {
+   "k": 0.6,
+   "beta": 19.0,
+   "weight": 0.4,
+   "val_brier_ensemble": 0.21406
+  },
+  {
+   "k": 0.8,
+   "beta": 17.0,
+   "weight": 0.35,
+   "val_brier_ensemble": 0.21427
+  }
+ ]
+}

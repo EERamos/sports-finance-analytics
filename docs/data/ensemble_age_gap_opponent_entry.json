@@ -1,0 +1,485 @@
+{
+ "source": "Jeff Sackmann / Tennis Abstract, ATP, via espejo Aneeshers/tennis-sackmann-archive (cache repo hermano)",
+ "license": "CC BY-NC-SA 4.0",
+ "proxy": "winner_age/loser_age y winner_entry/loser_entry del rival (no favorito) reales de la fuente, sin proxy; brecha de edad firmada del favorito",
+ "weights": {
+  "elo": 0.5,
+  "rank": 0.05,
+  "serve_return": 0.45
+ },
+ "matches": 31860,
+ "cutoff": "2026-05-25",
+ "sample": 19732,
+ "signed": [
+  {
+   "label": "favorito 4+ más joven rival directo",
+   "age_cat": "joven4",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 1747,
+   "brier": 0.210539,
+   "fav_win_rate": 0.6863,
+   "mean_p_fav": 0.6294,
+   "gap": 0.0569
+  },
+  {
+   "label": "favorito 4+ más joven rival Q",
+   "age_cat": "joven4",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 304,
+   "brier": 0.219666,
+   "fav_win_rate": 0.6546,
+   "mean_p_fav": 0.6496,
+   "gap": 0.005
+  },
+  {
+   "label": "favorito 4+ más joven rival WC",
+   "age_cat": "joven4",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 121,
+   "brier": 0.230316,
+   "fav_win_rate": 0.6116,
+   "mean_p_fav": 0.6525,
+   "gap": -0.0409
+  },
+  {
+   "label": "favorito 4+ más joven rival LL",
+   "age_cat": "joven4",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 76,
+   "brier": 0.178626,
+   "fav_win_rate": 0.7763,
+   "mean_p_fav": 0.6838,
+   "gap": 0.0925
+  },
+  {
+   "label": "brecha menor de 4 años rival directo",
+   "age_cat": "media",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 2815,
+   "brier": 0.211873,
+   "fav_win_rate": 0.6664,
+   "mean_p_fav": 0.6302,
+   "gap": 0.0362
+  },
+  {
+   "label": "brecha menor de 4 años rival Q",
+   "age_cat": "media",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 536,
+   "brier": 0.216554,
+   "fav_win_rate": 0.6343,
+   "mean_p_fav": 0.6578,
+   "gap": -0.0235
+  },
+  {
+   "label": "brecha menor de 4 años rival WC",
+   "age_cat": "media",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 210,
+   "brier": 0.201592,
+   "fav_win_rate": 0.6857,
+   "mean_p_fav": 0.6609,
+   "gap": 0.0248
+  },
+  {
+   "label": "brecha menor de 4 años rival LL",
+   "age_cat": "media",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 131,
+   "brier": 0.212689,
+   "fav_win_rate": 0.6947,
+   "mean_p_fav": 0.653,
+   "gap": 0.0417
+  },
+  {
+   "label": "favorito 4+ más viejo rival directo",
+   "age_cat": "viejo4",
+   "entry": "directo",
+   "period": "validación 2018-2021",
+   "n": 1764,
+   "brier": 0.219763,
+   "fav_win_rate": 0.602,
+   "mean_p_fav": 0.6449,
+   "gap": -0.0429
+  },
+  {
+   "label": "favorito 4+ más viejo rival Q",
+   "age_cat": "viejo4",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 334,
+   "brier": 0.215934,
+   "fav_win_rate": 0.6317,
+   "mean_p_fav": 0.6633,
+   "gap": -0.0316
+  },
+  {
+   "label": "favorito 4+ más viejo rival WC",
+   "age_cat": "viejo4",
+   "entry": "WC",
+   "period": "validación 2018-2021",
+   "n": 166,
+   "brier": 0.211613,
+   "fav_win_rate": 0.6627,
+   "mean_p_fav": 0.6554,
+   "gap": 0.0073
+  },
+  {
+   "label": "favorito 4+ más viejo rival LL",
+   "age_cat": "viejo4",
+   "entry": "LL",
+   "period": "validación 2018-2021",
+   "n": 66,
+   "brier": 0.22361,
+   "fav_win_rate": 0.6515,
+   "mean_p_fav": 0.6452,
+   "gap": 0.0063
+  },
+  {
+   "label": "favorito 4+ más joven rival directo",
+   "age_cat": "joven4",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 2132,
+   "brier": 0.196692,
+   "fav_win_rate": 0.7012,
+   "mean_p_fav": 0.6474,
+   "gap": 0.0538
+  },
+  {
+   "label": "favorito 4+ más joven rival Q",
+   "age_cat": "joven4",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 436,
+   "brier": 0.203829,
+   "fav_win_rate": 0.695,
+   "mean_p_fav": 0.6745,
+   "gap": 0.0205
+  },
+  {
+   "label": "favorito 4+ más joven rival WC",
+   "age_cat": "joven4",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 282,
+   "brier": 0.192508,
+   "fav_win_rate": 0.7305,
+   "mean_p_fav": 0.6584,
+   "gap": 0.0721
+  },
+  {
+   "label": "favorito 4+ más joven rival LL",
+   "age_cat": "joven4",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 108,
+   "brier": 0.18998,
+   "fav_win_rate": 0.7315,
+   "mean_p_fav": 0.6712,
+   "gap": 0.0603
+  },
+  {
+   "label": "brecha menor de 4 años rival directo",
+   "age_cat": "media",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 4441,
+   "brier": 0.214973,
+   "fav_win_rate": 0.6546,
+   "mean_p_fav": 0.6357,
+   "gap": 0.0189
+  },
+  {
+   "label": "brecha menor de 4 años rival Q",
+   "age_cat": "media",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 723,
+   "brier": 0.223692,
+   "fav_win_rate": 0.6169,
+   "mean_p_fav": 0.6601,
+   "gap": -0.0432
+  },
+  {
+   "label": "brecha menor de 4 años rival WC",
+   "age_cat": "media",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 267,
+   "brier": 0.220342,
+   "fav_win_rate": 0.6479,
+   "mean_p_fav": 0.6508,
+   "gap": -0.0029
+  },
+  {
+   "label": "brecha menor de 4 años rival LL",
+   "age_cat": "media",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 181,
+   "brier": 0.207943,
+   "fav_win_rate": 0.6685,
+   "mean_p_fav": 0.6667,
+   "gap": 0.0018
+  },
+  {
+   "label": "favorito 4+ más viejo rival directo",
+   "age_cat": "viejo4",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 1856,
+   "brier": 0.22561,
+   "fav_win_rate": 0.5948,
+   "mean_p_fav": 0.6329,
+   "gap": -0.0381
+  },
+  {
+   "label": "favorito 4+ más viejo rival Q",
+   "age_cat": "viejo4",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 370,
+   "brier": 0.231948,
+   "fav_win_rate": 0.6027,
+   "mean_p_fav": 0.6667,
+   "gap": -0.064
+  },
+  {
+   "label": "favorito 4+ más viejo rival WC",
+   "age_cat": "viejo4",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 182,
+   "brier": 0.231162,
+   "fav_win_rate": 0.5714,
+   "mean_p_fav": 0.6411,
+   "gap": -0.0697
+  },
+  {
+   "label": "favorito 4+ más viejo rival LL",
+   "age_cat": "viejo4",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 104,
+   "brier": 0.257823,
+   "fav_win_rate": 0.5962,
+   "mean_p_fav": 0.6444,
+   "gap": -0.0482
+  }
+ ],
+ "excluded_other": {
+  "validación 2018-2021": 175,
+  "test 2022-2026": 205
+ },
+ "bins": [
+  {
+   "label": "favorito 4+ más joven rival Q",
+   "age_cat": "joven4",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 304,
+   "brier": 0.219666,
+   "fav_win_rate": 0.6546,
+   "mean_p_fav": 0.6496,
+   "gap": 0.005
+  },
+  {
+   "label": "brecha menor de 4 años rival Q",
+   "age_cat": "media",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 536,
+   "brier": 0.216554,
+   "fav_win_rate": 0.6343,
+   "mean_p_fav": 0.6578,
+   "gap": -0.0235
+  },
+  {
+   "label": "favorito 4+ más viejo rival Q",
+   "age_cat": "viejo4",
+   "entry": "Q",
+   "period": "validación 2018-2021",
+   "n": 334,
+   "brier": 0.215934,
+   "fav_win_rate": 0.6317,
+   "mean_p_fav": 0.6633,
+   "gap": -0.0316
+  },
+  {
+   "label": "favorito 4+ más joven rival Q",
+   "age_cat": "joven4",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 436,
+   "brier": 0.203829,
+   "fav_win_rate": 0.695,
+   "mean_p_fav": 0.6745,
+   "gap": 0.0205
+  },
+  {
+   "label": "brecha menor de 4 años rival Q",
+   "age_cat": "media",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 723,
+   "brier": 0.223692,
+   "fav_win_rate": 0.6169,
+   "mean_p_fav": 0.6601,
+   "gap": -0.0432
+  },
+  {
+   "label": "favorito 4+ más viejo rival Q",
+   "age_cat": "viejo4",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 370,
+   "brier": 0.231948,
+   "fav_win_rate": 0.6027,
+   "mean_p_fav": 0.6667,
+   "gap": -0.064
+  }
+ ],
+ "headline": [
+  {
+   "label": "favorito 4+ más joven rival directo",
+   "age_cat": "joven4",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 2132,
+   "brier": 0.196692,
+   "fav_win_rate": 0.7012,
+   "mean_p_fav": 0.6474,
+   "gap": 0.0538
+  },
+  {
+   "label": "favorito 4+ más joven rival Q",
+   "age_cat": "joven4",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 436,
+   "brier": 0.203829,
+   "fav_win_rate": 0.695,
+   "mean_p_fav": 0.6745,
+   "gap": 0.0205
+  },
+  {
+   "label": "favorito 4+ más joven rival WC",
+   "age_cat": "joven4",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 282,
+   "brier": 0.192508,
+   "fav_win_rate": 0.7305,
+   "mean_p_fav": 0.6584,
+   "gap": 0.0721
+  },
+  {
+   "label": "favorito 4+ más joven rival LL",
+   "age_cat": "joven4",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 108,
+   "brier": 0.18998,
+   "fav_win_rate": 0.7315,
+   "mean_p_fav": 0.6712,
+   "gap": 0.0603
+  },
+  {
+   "label": "brecha menor de 4 años rival directo",
+   "age_cat": "media",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 4441,
+   "brier": 0.214973,
+   "fav_win_rate": 0.6546,
+   "mean_p_fav": 0.6357,
+   "gap": 0.0189
+  },
+  {
+   "label": "brecha menor de 4 años rival Q",
+   "age_cat": "media",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 723,
+   "brier": 0.223692,
+   "fav_win_rate": 0.6169,
+   "mean_p_fav": 0.6601,
+   "gap": -0.0432
+  },
+  {
+   "label": "brecha menor de 4 años rival WC",
+   "age_cat": "media",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 267,
+   "brier": 0.220342,
+   "fav_win_rate": 0.6479,
+   "mean_p_fav": 0.6508,
+   "gap": -0.0029
+  },
+  {
+   "label": "brecha menor de 4 años rival LL",
+   "age_cat": "media",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 181,
+   "brier": 0.207943,
+   "fav_win_rate": 0.6685,
+   "mean_p_fav": 0.6667,
+   "gap": 0.0018
+  },
+  {
+   "label": "favorito 4+ más viejo rival directo",
+   "age_cat": "viejo4",
+   "entry": "directo",
+   "period": "test 2022-2026",
+   "n": 1856,
+   "brier": 0.22561,
+   "fav_win_rate": 0.5948,
+   "mean_p_fav": 0.6329,
+   "gap": -0.0381
+  },
+  {
+   "label": "favorito 4+ más viejo rival Q",
+   "age_cat": "viejo4",
+   "entry": "Q",
+   "period": "test 2022-2026",
+   "n": 370,
+   "brier": 0.231948,
+   "fav_win_rate": 0.6027,
+   "mean_p_fav": 0.6667,
+   "gap": -0.064
+  },
+  {
+   "label": "favorito 4+ más viejo rival WC",
+   "age_cat": "viejo4",
+   "entry": "WC",
+   "period": "test 2022-2026",
+   "n": 182,
+   "brier": 0.231162,
+   "fav_win_rate": 0.5714,
+   "mean_p_fav": 0.6411,
+   "gap": -0.0697
+  },
+  {
+   "label": "favorito 4+ más viejo rival LL",
+   "age_cat": "viejo4",
+   "entry": "LL",
+   "period": "test 2022-2026",
+   "n": 104,
+   "brier": 0.257823,
+   "fav_win_rate": 0.5962,
+   "mean_p_fav": 0.6444,
+   "gap": -0.0482
+  }
+ ]
+}

@@ -35,9 +35,9 @@ if(typeof document!=="undefined"){
       +test.n.toLocaleString("es-MX")+", Brier "
       +fmt(test.brier,6)+")";
     $("out-eag-headline").textContent="test: favorito "
-      +"4+ anos mas viejo "+signed(old.gap)+" (n="
+      +"4+ años más viejo "+signed(old.gap)+" (n="
       +old.n.toLocaleString("es-MX")+", Brier "
-      +fmt(old.brier,6)+"); favorito 4+ anos mas "
+      +fmt(old.brier,6)+"); favorito 4+ años más "
       +"joven "+signed(young.gap)+" (n="
       +young.n.toLocaleString("es-MX")+", Brier "
       +fmt(young.brier,6)+")";

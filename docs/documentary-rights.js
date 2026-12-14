@@ -44,16 +44,16 @@ if(typeof document!=="undefined"){
     $("out-docr-breakeven").textContent="participacion "
       +"supuesta de equilibrio "
       +fmt(a.breakevenShare*100)+"% supuesta; ingreso "
-      +"bruto supuesto de equilibrio del primer ano "
+      +"bruto supuesto de equilibrio del primer año "
       +"supuesto $"+fmt(a.breakevenGrossYear1)
       +" M supuestos";
     $("out-docr-tail").textContent="la cola supuesta "
-      +"pesa poco: de 5 a 10 anos supuestos el PV "
+      +"pesa poco: de 5 a 10 años supuestos el PV "
       +"supuesto solo suma $"
       +fmt(a.ladder[4].pvShare-a.ladder[2].pvShare)
       +" M supuestos";
     $("out-docr-ladder").textContent=a.ladder.map((r)=>
-      r.years+" anos supuestos: PV supuesto $"
+      r.years+" años supuestos: PV supuesto $"
       +fmt(r.pvShare)+" M supuestos").join(" · ");
   }
   $("docr-upfront").addEventListener("input",render);

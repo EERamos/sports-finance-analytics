@@ -45,7 +45,7 @@ if(typeof document!=="undefined"){
     $("val-kwf-fee").textContent="comisión supuesta fija $"
       +fmt(fee,0)+" supuestos";
     $("out-kwf-main").textContent="óptimo supuesto: "
-      +a.best.k+" retiros supuestos/ano supuesto, PV "
+      +a.best.k+" retiros supuestos/año supuesto, PV "
       +"supuesto neto $"+fmt(a.best.pvNet,0)+" supuestos; "
       +"mensual supuesto $"+fmt(a.pvMonthly,0)
       +" supuestos, trimestral supuesto $"

@@ -56,7 +56,7 @@ if(typeof document!=="undefined"){
       +"supuesto la regalia supuesta vale $"
       +fmt(a.pvNoHazard)+" M supuestos";
     $("out-irb-ladder").textContent=a.ladder.map((r)=>
-      r.years+" anos supuestos: PV supuesto $"
+      r.years+" años supuestos: PV supuesto $"
       +fmt(r.pvRoyalty)+" M supuestos").join(" · ");
   }
   $("irb-buyout").addEventListener("input",render);

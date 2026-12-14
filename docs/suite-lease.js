@@ -53,11 +53,11 @@ if(typeof document!=="undefined"){
       +"supuestos, "+fmt(a.breakevenUsedResale,2)
       +" partidos supuestos (neto supuesto $"
       +fmt(a.leaseNetResale)+" supuestos)";
-    $("out-sl-pv").textContent="PV supuesto a 3 anos "
+    $("out-sl-pv").textContent="PV supuesto a 3 años "
       +"supuestos: arrendamiento supuesto $"
       +fmt(a.pvLease3y)+" supuestos contra renta "
       +"supuesta $"+fmt(a.pvRent3y)
-      +" supuestos a 30 usos supuestos/ano";
+      +" supuestos a 30 usos supuestos/año";
     $("out-sl-ladder").textContent=a.ladder.map((r)=>
       fmt(r.used,0)+" usos supuestos: renta supuesta $"
       +fmt(r.rentCost)+" supuestos").join(" · ");

@@ -39,7 +39,7 @@ if(typeof document!=="undefined"){
     const c=a.chosen;
     $("val-rc-index").textContent=label(c)
       +", salario supuesto $"+fmt(c.wage,1)
-      +" M supuestos/ano supuesto";
+      +" M supuestos/año supuesto";
     $("out-rc-main").textContent=label(c)+": total PV "
       +"supuesto $"+fmt(c.totalPv)+" M supuestos "
       +"(salario PV supuesto $"+fmt(c.wagePv)

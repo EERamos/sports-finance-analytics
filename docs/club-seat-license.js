@@ -39,7 +39,7 @@ if(typeof document!=="undefined"){
     const annual=Number($("csl-annual").value);
     const a=analyzeClubSeatLicense(annual);
     $("val-csl-annual").textContent="cuota club "
-      +"supuesta $"+fmt(annual)+" supuestos/ano supuesto";
+      +"supuesta $"+fmt(annual)+" supuestos/año supuesto";
     $("out-csl-main").textContent="CSL supuesta PV "
       +"supuesto $"+fmt(a.cslPv)+" supuestos (EAC "
       +"supuesto $"+fmt(a.cslEac)+" supuestos) contra "
@@ -48,10 +48,10 @@ if(typeof document!=="undefined"){
       +fmt(a.perGamePv)+" supuestos";
     $("out-csl-amenity").textContent="amenidades "
       +"supuestas de equilibrio: $"
-      +fmt(a.amenityBreakevenVsPsl)+" supuestos/ano "
+      +fmt(a.amenityBreakevenVsPsl)+" supuestos/año "
       +"supuesto sobre la PSL supuesta; $"
       +fmt(a.amenityBreakevenVsPerGame)
-      +" supuestos/ano supuesto sobre el premium "
+      +" supuestos/año supuesto sobre el premium "
       +"suelto supuesto";
     $("out-csl-upfront").textContent="upfront "
       +"supuesto $15.000 supuestos no transferible: "

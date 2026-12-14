@@ -43,7 +43,7 @@ if(typeof document!=="undefined"){
     const a=analyzeLoanObligation(obligation);
     $("val-lo-obligation").textContent="obligacion "
       +"supuesta $"+fmt(obligation,0)+" M supuestos en "
-      +"1 ano supuesto (cuota supuesta $2 M)";
+      +"1 año supuesto (cuota supuesta $2 M)";
     $("out-lo-main").textContent="costo PV supuesto $"
       +fmt(a.pvCost)+" M supuestos contra $20 M "
       +"supuestos hoy; cuota justa supuesta $"

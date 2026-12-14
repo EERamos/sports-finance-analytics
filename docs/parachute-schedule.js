@@ -42,7 +42,7 @@ if(typeof document!=="undefined"){
       +"$10 M)";
     $("out-ps-main").textContent="ingreso de medios "
       +"supuesto: "+a.years.map((y)=>"$"+fmt(y.income,0)
-      +" M").join(" / ")+" y ano 4 supuesto $"
+      +" M").join(" / ")+" y año 4 supuesto $"
       +fmt(a.year4Income,0)+" M";
     $("out-ps-pv").textContent="PV supuesto del "
       +"parachute $"+fmt(a.pvParachute,1)+" M; ventaja "
@@ -52,7 +52,7 @@ if(typeof document!=="undefined"){
       +"supuesta ($"+fmt(a.wageAfter,0)+" M tras recorte "
       +"supuesto): "+a.years.map((y)=>
       fmt(y.wageCoverage*100,0)+" %").join(" / ")
-      +" y ano 4 "+fmt(a.year4Coverage*100,0)+" %";
+      +" y año 4 "+fmt(a.year4Coverage*100,0)+" %";
     $("out-ps-ladder").textContent=a.ladder.map((r)=>
       fmt(r.scale*100,0)+" %: PV supuesto $"
       +fmt(r.pvParachute,1)+" M").join(" · ");

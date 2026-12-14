@@ -49,9 +49,9 @@ if(typeof document!=="undefined"){
       +fmt(a.breakevenGainPct*100,1)+" % de apreciacion "
       +"supuesta solo para empatar)";
     $("out-prf-cagr").textContent="en "+a.holdYears
-      +" anos supuestos: neto "+fmt(a.netCagr*100)
-      +" %/ano supuesto contra precio bruto "
-      +fmt(a.priceCagr*100)+" %/ano supuesto";
+      +" años supuestos: neto "+fmt(a.netCagr*100)
+      +" %/año supuesto contra precio bruto "
+      +fmt(a.priceCagr*100)+" %/año supuesto";
     $("out-prf-ladder").textContent=a.ladder.map((r)=>
       fmt(r.feeRate*100,0)+" %: neto $"
       +fmt(r.sellerNet,0)+", equilibrio $"

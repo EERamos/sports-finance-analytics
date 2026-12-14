@@ -43,7 +43,7 @@ g(f) = p·ln(1 + b·f) + q·ln(1 − f)   (crecimiento log esperado)
 
 ```bash
 python3 -m kelly --export docs/data/kelly.json   # tabla de escenarios + grid
-python3 -m unittest discover -s tests -v          # 324 tests
+python3 -m unittest discover -s tests -v          # suite completa (794 pruebas)
 python3 -m crossover --verify-sibling --export-corr docs/data/elo_correlation.json  # olas 4-10
 python3 -m crossover --export-momentum docs/data/elo_momentum.json  # ola 7
 python3 tools/a11y_audit.py                       # auditoría a11y estática (olas 6-8)

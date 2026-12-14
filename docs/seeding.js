@@ -6,7 +6,7 @@
    sobre subconjuntos (distribución del ganador de cada mitad,
    promediando biparticiones), idéntico valor que enumerar las
    40.320 permutaciones, como hace crossover/seeding.py. */
-const SEED_ORDER=[0,7,3,4,1,6,2,5];
+const SEEDING_ORDER=[0,7,3,4,1,6,2,5];
 function seedWinProb(a,b){return 1/(1+Math.pow(10,-(a-b)/400));}
 function seedMerge(A,B,ratings){
   const d=new Array(8).fill(0);
@@ -31,7 +31,7 @@ function seedRounds(order,ratings){
 }
 function analyzeSeeding(step=50){
   const ratings=Array.from({length:8},(_,i)=>2100-step*i);
-  const seededRounds=seedRounds(SEED_ORDER,ratings);
+  const seededRounds=seedRounds(SEEDING_ORDER,ratings);
   const seeded=seededRounds[2][0].slice();
   const top2Seeded=seededRounds[1][0][0]*seededRounds[1][1][1];
   // Distribución del ganador de un subconjunto bajo sorteo interno:
@@ -84,7 +84,7 @@ function analyzeSeeding(step=50){
     permutations:40320};
 }
 if(typeof module!=="undefined"&&module.exports){
-  module.exports={analyzeSeeding,SEED_ORDER};}
+  module.exports={analyzeSeeding,SEED_ORDER:SEEDING_ORDER};}
 if(typeof document!=="undefined"){
   const $=(id)=>document.getElementById(id);
   const fmt=(x,d=1)=>x.toLocaleString("es-MX",

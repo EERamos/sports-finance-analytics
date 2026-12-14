@@ -5,30 +5,30 @@
    supuesto, participacion supuesta 30 % supuesta,
    descuento supuesto 12 % supuesto. Identico a
    crossover/biometric_data_rights.py. */
-const BDR_GROSS=0.50,BDR_GROWTH=0.15,BDR_SHARE=0.30;
-const BDR_DISCOUNT=0.12,BDR_YEARS=6;
-const BDR_LADDER=[1,3,6,8,10];
-function bdrSharePv(share,years,gross=BDR_GROSS){
+const BIODR_GROSS=0.50,BIODR_GROWTH=0.15,BIODR_SHARE=0.30;
+const BIODR_DISCOUNT=0.12,BIODR_YEARS=6;
+const BIODR_LADDER=[1,3,6,8,10];
+function biodrSharePv(share,years,gross=BIODR_GROSS){
   if(!(share>0)||!Number.isInteger(years)||years<1)
     throw new Error("supuestos positivos, anos enteros");
   let pv=0;
   for(let t=1;t<=years;t++)
-    pv+=gross*Math.pow(1+BDR_GROWTH,t-1)*share
-      /Math.pow(1+BDR_DISCOUNT,t);
+    pv+=gross*Math.pow(1+BIODR_GROWTH,t-1)*share
+      /Math.pow(1+BIODR_DISCOUNT,t);
   return pv;}
 function analyzeBiometricDataRights(upfront=0.70){
   if(!(upfront>0))
     throw new Error("licencia supuesta positiva");
-  const pv=bdrSharePv(BDR_SHARE,BDR_YEARS);
-  const pvGross=bdrSharePv(1,BDR_YEARS);
-  const pvFirst1=bdrSharePv(BDR_SHARE,1);
+  const pv=biodrSharePv(BIODR_SHARE,BIODR_YEARS);
+  const pvGross=biodrSharePv(1,BIODR_YEARS);
+  const pvFirst1=biodrSharePv(BIODR_SHARE,1);
   return {upfront,pvShare:pv,gap:pv-upfront,
     breakevenShare:upfront/pvGross,
-    breakevenGrossYear1:BDR_GROSS*upfront/pv,
+    breakevenGrossYear1:BIODR_GROSS*upfront/pv,
     tailShareAfterYear1:(pv-pvFirst1)/pv,
-    extension6To10:bdrSharePv(BDR_SHARE,10)-pv,
-    ladder:BDR_LADDER.map((y)=>({years:y,
-      pvShare:bdrSharePv(BDR_SHARE,y)}))};}
+    extension6To10:biodrSharePv(BIODR_SHARE,10)-pv,
+    ladder:BIODR_LADDER.map((y)=>({years:y,
+      pvShare:biodrSharePv(BIODR_SHARE,y)}))};}
 if(typeof module!=="undefined"&&module.exports){
   module.exports={analyzeBiometricDataRights};}
 if(typeof document!=="undefined"){

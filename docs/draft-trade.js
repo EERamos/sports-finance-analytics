@@ -4,12 +4,12 @@
    77,2212-13,2226·ln(pick); tabla normalizada pick 1=1.000.
    Canjes HIPOTÉTICOS etiquetados. Mismas fórmulas que
    crossover/draft_trade.py. */
-const DRAFT_FIT={a:77.2212,b:-13.2226};
+const DRAFT_TRADE_FIT={a:77.2212,b:-13.2226};
 const PRO_BOWL=[[1,1,0.6944],[2,5,0.5694],[6,10,0.4722],
   [11,20,0.3833],[21,32,0.2940],[33,64,0.1927],[65,100,0.1119],
   [101,150,0.0611],[151,200,0.0456],[201,256,0.0303]];
 function pickValue(pick){
-  return Math.max(0,DRAFT_FIT.a+DRAFT_FIT.b*Math.log(pick));}
+  return Math.max(0,DRAFT_TRADE_FIT.a+DRAFT_TRADE_FIT.b*Math.log(pick));}
 function chartPoints(pick){return 1000*pickValue(pick)/pickValue(1);}
 function pProBowl(pick){
   for(const [lo,hi,p] of PRO_BOWL)if(pick>=lo&&pick<=hi)return p;

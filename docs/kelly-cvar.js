@@ -12,7 +12,7 @@ function kcCdf(x){
     +t*(1.781477937+t*(-1.821255978+t*1.330274429))));
   return x>=0?1-p:p;}
 function kcTail(){return KC_SIGMA*kcPhi(KC_Z95)/(1-KC_ALPHA)-KC_MU;}
-function kcGrowth(f){return f*KC_MU-0.5*f*f*KC_SIGMA*KC_SIGMA;}
+function kcvGrowth(f){return f*KC_MU-0.5*f*f*KC_SIGMA*KC_SIGMA;}
 function kcOptimal(limit){
   if(limit<0) throw new Error("limite CVaR supuesto >= 0");
   return Math.min(KC_MU/(KC_SIGMA*KC_SIGMA),limit/kcTail());}
@@ -23,15 +23,15 @@ function analyzeKellyCvar(limit=0.30){
   const pLoss=(f)=>f<=0?0:kcCdf((-0.30/f-KC_MU)/KC_SIGMA);
   return {limit,mu:KC_MU,sigma:KC_SIGMA,tailPerUnit:kcTail(),
     fKelly,fStar,binding:fStar<fKelly,
-    growthStar:kcGrowth(fStar),growthKelly:kcGrowth(fKelly),
-    growthCost:kcGrowth(fKelly)-kcGrowth(fStar),
+    growthStar:kcvGrowth(fStar),growthKelly:kcvGrowth(fKelly),
+    growthCost:kcvGrowth(fKelly)-kcvGrowth(fStar),
     cvarStar:fStar*kcTail(),cvarKelly:fKelly*kcTail(),
     varStar:fStar*(KC_Z95*KC_SIGMA-KC_MU),
     varKelly:fKelly*(KC_Z95*KC_SIGMA-KC_MU),
     pLoss30Star:pLoss(fStar),pLoss30Kelly:pLoss(fKelly),
     ladder:[0.10,0.20,0.30,0.40,0.50].map((x)=>({
       limit:x,fStar:kcOptimal(x),
-      growthStar:kcGrowth(kcOptimal(x))}))};}
+      growthStar:kcvGrowth(kcOptimal(x))}))};}
 if(typeof module!=="undefined"&&module.exports){
   module.exports={analyzeKellyCvar};}
 if(typeof document!=="undefined"){

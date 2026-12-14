@@ -5,33 +5,33 @@
    logo supuesto legible supuesto 58 % supuesto,
    atencion supuesta 64 % supuesta. Identico a
    crossover/alumni_match_sponsorship.py. */
-const AMS_FEE=0.13,AMS_IN_FRAME=0.33,AMS_LEGIBLE=0.58;
-const AMS_ATTENTION=0.64,AMS_BENCHMARK=25;
-const AMS_LADDER=[20,27,34,44,56];
-function amsImplied(impressions){
+const ALMS_FEE=0.13,ALMS_IN_FRAME=0.33,ALMS_LEGIBLE=0.58;
+const ALMS_ATTENTION=0.64,ALMS_BENCHMARK=25;
+const ALMS_LADDER=[20,27,34,44,56];
+function almsImplied(impressions){
   if(!(impressions>0))
     throw new Error("supuestos positivos");
-  const visibility=AMS_IN_FRAME*AMS_LEGIBLE;
-  const attentive=impressions*visibility*AMS_ATTENTION;
+  const visibility=ALMS_IN_FRAME*ALMS_LEGIBLE;
+  const attentive=impressions*visibility*ALMS_ATTENTION;
   return {impressionsMillions:impressions,
     effectiveVisibility:visibility,
     attentiveMillions:attentive,
-    rawCpm:AMS_FEE*1000/impressions,
-    alumniAttentiveCpm:AMS_FEE*1000/attentive};}
+    rawCpm:ALMS_FEE*1000/impressions,
+    alumniAttentiveCpm:ALMS_FEE*1000/attentive};}
 function analyzeAlumniMatchSponsorship(impressions=34){
   if(!(impressions>0))
     throw new Error("impresiones supuestas positivas");
-  const chosen=amsImplied(impressions);
-  const requiredAttentive=AMS_FEE*1000/AMS_BENCHMARK;
+  const chosen=almsImplied(impressions);
+  const requiredAttentive=ALMS_FEE*1000/ALMS_BENCHMARK;
   const visBe=requiredAttentive
-    /(impressions*AMS_ATTENTION);
+    /(impressions*ALMS_ATTENTION);
   return {chosen,
     valueAtBenchmark:chosen.attentiveMillions
-      *AMS_BENCHMARK/1000,
+      *ALMS_BENCHMARK/1000,
     requiredRawMillions:requiredAttentive
-      /(chosen.effectiveVisibility*AMS_ATTENTION),
-    breakevenLegible:visBe/AMS_IN_FRAME,
-    ladder:AMS_LADDER.map(amsImplied)};}
+      /(chosen.effectiveVisibility*ALMS_ATTENTION),
+    breakevenLegible:visBe/ALMS_IN_FRAME,
+    ladder:ALMS_LADDER.map(almsImplied)};}
 if(typeof module!=="undefined"&&module.exports){
   module.exports={analyzeAlumniMatchSponsorship};}
 if(typeof document!=="undefined"){

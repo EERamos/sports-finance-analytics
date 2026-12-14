@@ -7,33 +7,33 @@
    de homenaje supuesto no entra supuesto en el CPM
    supuesto. Identico a
    crossover/tribute_match_sponsorship.py. */
-const TMS_FEE=0.10,TMS_IN_FRAME=0.30,TMS_LEGIBLE=0.55;
-const TMS_ATTENTION=0.68,TMS_BENCHMARK=25;
-const TMS_LADDER=[10,15,22,32,45];
-function tmsImplied(impressions){
+const TRMS_FEE=0.10,TRMS_IN_FRAME=0.30,TRMS_LEGIBLE=0.55;
+const TRMS_ATTENTION=0.68,TRMS_BENCHMARK=25;
+const TRMS_LADDER=[10,15,22,32,45];
+function trmsImplied(impressions){
   if(!(impressions>0))
     throw new Error("supuestos positivos");
-  const visibility=TMS_IN_FRAME*TMS_LEGIBLE;
-  const attentive=impressions*visibility*TMS_ATTENTION;
+  const visibility=TRMS_IN_FRAME*TRMS_LEGIBLE;
+  const attentive=impressions*visibility*TRMS_ATTENTION;
   return {impressionsMillions:impressions,
     effectiveVisibility:visibility,
     attentiveMillions:attentive,
-    rawCpm:TMS_FEE*1000/impressions,
-    tributeAttentiveCpm:TMS_FEE*1000/attentive};}
+    rawCpm:TRMS_FEE*1000/impressions,
+    tributeAttentiveCpm:TRMS_FEE*1000/attentive};}
 function analyzeTributeMatchSponsorship(impressions=22){
   if(!(impressions>0))
     throw new Error("impresiones supuestas positivas");
-  const chosen=tmsImplied(impressions);
-  const requiredAttentive=TMS_FEE*1000/TMS_BENCHMARK;
+  const chosen=trmsImplied(impressions);
+  const requiredAttentive=TRMS_FEE*1000/TRMS_BENCHMARK;
   const visBe=requiredAttentive
-    /(impressions*TMS_ATTENTION);
+    /(impressions*TRMS_ATTENTION);
   return {chosen,
     valueAtBenchmark:chosen.attentiveMillions
-      *TMS_BENCHMARK/1000,
+      *TRMS_BENCHMARK/1000,
     requiredRawMillions:requiredAttentive
-      /(chosen.effectiveVisibility*TMS_ATTENTION),
-    breakevenLegible:visBe/TMS_IN_FRAME,
-    ladder:TMS_LADDER.map(tmsImplied)};}
+      /(chosen.effectiveVisibility*TRMS_ATTENTION),
+    breakevenLegible:visBe/TRMS_IN_FRAME,
+    ladder:TRMS_LADDER.map(trmsImplied)};}
 if(typeof module!=="undefined"&&module.exports){
   module.exports={analyzeTributeMatchSponsorship};}
 if(typeof document!=="undefined"){

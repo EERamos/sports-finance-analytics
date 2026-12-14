@@ -7,37 +7,37 @@
    supuesta, descuento supuesto 10 % supuesto, plazo
    supuesto 6 anos supuestos. Identico a
    crossover/medical_data_rights.py. */
-const MDR_GROSS=1.10,MDR_CONSENT=0.45,MDR_GROWTH=0.06;
-const MDR_SHARE=0.14,MDR_DISCOUNT=0.10,MDR_YEARS=6;
-const MDR_LADDER=[1,2,4,6,8,10];
-function mdrSharePv(share,years,gross=MDR_GROSS,
+const MEDDR_GROSS=1.10,MDR_CONSENT=0.45,MEDDR_GROWTH=0.06;
+const MEDDR_SHARE=0.14,MEDDR_DISCOUNT=0.10,MEDDR_YEARS=6;
+const MEDDR_LADDER=[1,2,4,6,8,10];
+function meddrSharePv(share,years,gross=MEDDR_GROSS,
                     consent=MDR_CONSENT){
   if(!(share>0)||!Number.isInteger(years)||years<1
      ||!(consent>0&&consent<=1))
     throw new Error("supuestos positivos, anos enteros");
   let pv=0;
   for(let t=1;t<=years;t++)
-    pv+=gross*consent*Math.pow(1+MDR_GROWTH,t-1)*share
-      /Math.pow(1+MDR_DISCOUNT,t);
+    pv+=gross*consent*Math.pow(1+MEDDR_GROWTH,t-1)*share
+      /Math.pow(1+MEDDR_DISCOUNT,t);
   return pv;}
 function analyzeMedicalDataRights(upfront=0.42){
   if(!(upfront>0))
     throw new Error("licencia supuesta positiva");
-  const pv=mdrSharePv(MDR_SHARE,MDR_YEARS);
-  const pvGross=mdrSharePv(1,MDR_YEARS);
-  const pvFirst1=mdrSharePv(MDR_SHARE,1);
-  const pvNoConsent=mdrSharePv(MDR_SHARE,MDR_YEARS,
-                               MDR_GROSS,1);
+  const pv=meddrSharePv(MEDDR_SHARE,MEDDR_YEARS);
+  const pvGross=meddrSharePv(1,MEDDR_YEARS);
+  const pvFirst1=meddrSharePv(MEDDR_SHARE,1);
+  const pvNoConsent=meddrSharePv(MEDDR_SHARE,MEDDR_YEARS,
+                               MEDDR_GROSS,1);
   return {upfront,pvShare:pv,gap:pv-upfront,
     breakevenShare:upfront/pvGross,
-    breakevenGrossYear1:MDR_GROSS*upfront/pv,
+    breakevenGrossYear1:MEDDR_GROSS*upfront/pv,
     breakevenConsent:MDR_CONSENT*upfront/pv,
     pvNoConsentHaircut:pvNoConsent,
     consentCost:pvNoConsent-pv,
     tailShareAfterYear1:(pv-pvFirst1)/pv,
-    extension6To8:mdrSharePv(MDR_SHARE,8)-pv,
-    ladder:MDR_LADDER.map((y)=>({years:y,
-      pvShare:mdrSharePv(MDR_SHARE,y)}))};}
+    extension6To8:meddrSharePv(MEDDR_SHARE,8)-pv,
+    ladder:MEDDR_LADDER.map((y)=>({years:y,
+      pvShare:meddrSharePv(MEDDR_SHARE,y)}))};}
 if(typeof module!=="undefined"&&module.exports){
   module.exports={analyzeMedicalDataRights};}
 if(typeof document!=="undefined"){

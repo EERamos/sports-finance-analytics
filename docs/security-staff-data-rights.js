@@ -7,37 +7,37 @@
    supuesta 11 % supuesta, descuento supuesto 10 %
    supuesto, plazo supuesto 6 anos supuestos. Identico a
    crossover/security_staff_data_rights.py. */
-const SSDR_GROSS=0.58,SSDR_OPTIN=0.58,SSDR_GROWTH=0.05;
-const SSDR_SHARE=0.11,SSDR_DISCOUNT=0.10,SSDR_YEARS=6;
-const SSDR_LADDER=[1,2,3,6,8,10];
-function ssdrSharePv(share,years,gross=SSDR_GROSS,
-                    optIn=SSDR_OPTIN){
+const SECDR_GROSS=0.58,SECDR_OPTIN=0.58,SECDR_GROWTH=0.05;
+const SECDR_SHARE=0.11,SECDR_DISCOUNT=0.10,SECDR_YEARS=6;
+const SECDR_LADDER=[1,2,3,6,8,10];
+function secdrSharePv(share,years,gross=SECDR_GROSS,
+                    optIn=SECDR_OPTIN){
   if(!(share>0)||!Number.isInteger(years)||years<1
      ||!(optIn>0&&optIn<=1))
     throw new Error("supuestos positivos, anos enteros");
   let pv=0;
   for(let t=1;t<=years;t++)
-    pv+=gross*optIn*Math.pow(1+SSDR_GROWTH,t-1)*share
-      /Math.pow(1+SSDR_DISCOUNT,t);
+    pv+=gross*optIn*Math.pow(1+SECDR_GROWTH,t-1)*share
+      /Math.pow(1+SECDR_DISCOUNT,t);
   return pv;}
 function analyzeSecurityStaffDataRights(upfront=0.17){
   if(!(upfront>0))
     throw new Error("licencia supuesta positiva");
-  const pv=ssdrSharePv(SSDR_SHARE,SSDR_YEARS);
-  const pvGross=ssdrSharePv(1,SSDR_YEARS);
-  const pvFirst1=ssdrSharePv(SSDR_SHARE,1);
-  const pvNoOptIn=ssdrSharePv(SSDR_SHARE,SSDR_YEARS,
-                               SSDR_GROSS,1);
+  const pv=secdrSharePv(SECDR_SHARE,SECDR_YEARS);
+  const pvGross=secdrSharePv(1,SECDR_YEARS);
+  const pvFirst1=secdrSharePv(SECDR_SHARE,1);
+  const pvNoOptIn=secdrSharePv(SECDR_SHARE,SECDR_YEARS,
+                               SECDR_GROSS,1);
   return {upfront,pvShare:pv,gap:pv-upfront,
     breakevenShare:upfront/pvGross,
-    breakevenGrossYear1:SSDR_GROSS*upfront/pv,
-    breakevenOptIn:SSDR_OPTIN*upfront/pv,
+    breakevenGrossYear1:SECDR_GROSS*upfront/pv,
+    breakevenOptIn:SECDR_OPTIN*upfront/pv,
     pvNoOptInHaircut:pvNoOptIn,
     optInCost:pvNoOptIn-pv,
     tailShareAfterYear1:(pv-pvFirst1)/pv,
-    extension6To8:ssdrSharePv(SSDR_SHARE,8)-pv,
-    ladder:SSDR_LADDER.map((y)=>({years:y,
-      pvShare:ssdrSharePv(SSDR_SHARE,y)}))};}
+    extension6To8:secdrSharePv(SECDR_SHARE,8)-pv,
+    ladder:SECDR_LADDER.map((y)=>({years:y,
+      pvShare:secdrSharePv(SECDR_SHARE,y)}))};}
 if(typeof module!=="undefined"&&module.exports){
   module.exports={analyzeSecurityStaffDataRights};}
 if(typeof document!=="undefined"){

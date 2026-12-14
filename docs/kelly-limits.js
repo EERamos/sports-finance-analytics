@@ -2,7 +2,7 @@
 /* Kelly con límite de stake (ola 19). SIMULACIÓN etiquetada:
    p, cuota, bankroll y tope son supuestos del lector; ninguna
    casa ni límite real. Idéntico a crossover/kelly_limits.py. */
-function klGrowth(f,p,odds){
+function klimGrowth(f,p,odds){
   if(f<=0)return 0;
   return p*Math.log(1+(odds-1)*f)+(1-p)*Math.log(1-f);}
 function analyzeKellyLimits(p=0.55,odds=2,bankroll=10000,maxStake=500){
@@ -12,13 +12,13 @@ function analyzeKellyLimits(p=0.55,odds=2,bankroll=10000,maxStake=500){
   const fStar=Math.max(0,(b*p-(1-p))/b);
   const fCap=maxStake/bankroll;
   const fUsed=Math.min(fStar,fCap);
-  const gFree=klGrowth(fStar,p,odds),gUsed=klGrowth(fUsed,p,odds);
+  const gFree=klimGrowth(fStar,p,odds),gUsed=klimGrowth(fUsed,p,odds);
   const edge=p*odds-1;
   const ladder=[0.5,1,2,4].map((mult)=>{
     const bank=bankroll*mult;
     const f=Math.min(fStar,maxStake/bank);
     return {bankroll:bank,fUsed:f,stake:f*bank,
-      growth:klGrowth(f,p,odds),
+      growth:klimGrowth(f,p,odds),
       binds:maxStake/bank<fStar-1e-12};});
   return {p,odds,bankroll,maxStake,edge,fStar,
     stakeStar:fStar*bankroll,fCap,fUsed,

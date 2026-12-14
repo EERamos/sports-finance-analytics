@@ -7,7 +7,7 @@ const KT_LADDER=[250,500,999,1000,2500,4999,5000,10000,50000];
 function ktKellyFull(p,odds){
   if(odds<=1||!(p>0&&p<1))throw new Error("cuota > 1 y p en (0,1)");
   const b=odds-1;return Math.max(0,(b*p-(1-p))/b);}
-function ktGrowth(f,p,odds){
+function kbtGrowth(f,p,odds){
   if(f<=0)return 0;
   if(f>=1)return -Infinity;
   return p*Math.log(1+(odds-1)*f)+(1-p)*Math.log(1-f);}
@@ -25,7 +25,7 @@ function ktSmoothLambda(bankroll){
   return 0.25+0.5*t;}
 function ktRow(bankroll,lam,p,odds){
   const fFull=ktKellyFull(p,odds),f=lam*fFull;
-  const g=ktGrowth(f,p,odds),gMax=ktGrowth(fFull,p,odds);
+  const g=kbtGrowth(f,p,odds),gMax=kbtGrowth(fFull,p,odds);
   const up=Math.log(1+(odds-1)*f),down=Math.log(1-f);
   const variance=p*(up-g)**2+(1-p)*(down-g)**2;
   return {bankroll,lam,f,fFull,stake:f*bankroll,g,gMax,

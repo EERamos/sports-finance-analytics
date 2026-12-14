@@ -7,37 +7,37 @@
    supuesta, descuento supuesto 10 % supuesto, plazo
    supuesto 6 anos supuestos. Identico a
    crossover/volunteer_data_rights.py. */
-const VDR_GROSS=0.42,VDR_OPT_IN=0.66,VDR_GROWTH=0.07;
-const VDR_SHARE=0.13,VDR_DISCOUNT=0.10,VDR_YEARS=6;
-const VDR_LADDER=[1,2,4,6,8,10];
-function vdrSharePv(share,years,gross=VDR_GROSS,
+const VOLDR_GROSS=0.42,VDR_OPT_IN=0.66,VOLDR_GROWTH=0.07;
+const VOLDR_SHARE=0.13,VOLDR_DISCOUNT=0.10,VOLDR_YEARS=6;
+const VOLDR_LADDER=[1,2,4,6,8,10];
+function voldrSharePv(share,years,gross=VOLDR_GROSS,
                     optIn=VDR_OPT_IN){
   if(!(share>0)||!Number.isInteger(years)||years<1
      ||!(optIn>0&&optIn<=1))
     throw new Error("supuestos positivos, anos enteros");
   let pv=0;
   for(let t=1;t<=years;t++)
-    pv+=gross*optIn*Math.pow(1+VDR_GROWTH,t-1)*share
-      /Math.pow(1+VDR_DISCOUNT,t);
+    pv+=gross*optIn*Math.pow(1+VOLDR_GROWTH,t-1)*share
+      /Math.pow(1+VOLDR_DISCOUNT,t);
   return pv;}
 function analyzeVolunteerDataRights(upfront=0.18){
   if(!(upfront>0))
     throw new Error("licencia supuesta positiva");
-  const pv=vdrSharePv(VDR_SHARE,VDR_YEARS);
-  const pvGross=vdrSharePv(1,VDR_YEARS);
-  const pvFirst1=vdrSharePv(VDR_SHARE,1);
-  const pvNoOptIn=vdrSharePv(VDR_SHARE,VDR_YEARS,
-                             VDR_GROSS,1);
+  const pv=voldrSharePv(VOLDR_SHARE,VOLDR_YEARS);
+  const pvGross=voldrSharePv(1,VOLDR_YEARS);
+  const pvFirst1=voldrSharePv(VOLDR_SHARE,1);
+  const pvNoOptIn=voldrSharePv(VOLDR_SHARE,VOLDR_YEARS,
+                             VOLDR_GROSS,1);
   return {upfront,pvShare:pv,gap:pv-upfront,
     breakevenShare:upfront/pvGross,
-    breakevenGrossYear1:VDR_GROSS*upfront/pv,
+    breakevenGrossYear1:VOLDR_GROSS*upfront/pv,
     breakevenOptIn:VDR_OPT_IN*upfront/pv,
     pvNoOptInHaircut:pvNoOptIn,
     optInCost:pvNoOptIn-pv,
     tailShareAfterYear1:(pv-pvFirst1)/pv,
-    extension6To8:vdrSharePv(VDR_SHARE,8)-pv,
-    ladder:VDR_LADDER.map((y)=>({years:y,
-      pvShare:vdrSharePv(VDR_SHARE,y)}))};}
+    extension6To8:voldrSharePv(VOLDR_SHARE,8)-pv,
+    ladder:VOLDR_LADDER.map((y)=>({years:y,
+      pvShare:voldrSharePv(VOLDR_SHARE,y)}))};}
 if(typeof module!=="undefined"&&module.exports){
   module.exports={analyzeVolunteerDataRights};}
 if(typeof document!=="undefined"){

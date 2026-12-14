@@ -9,7 +9,7 @@
    crossover/kelly_correct_score.py. */
 const KCS_LINES=[["1-0",1,0,10.50],["2-1",2,1,11.50],
   ["1-1",1,1,8.00],["2-0",2,0,13.00],["0-0",0,0,15.50]];
-const KCS_AWAY=1.15,KCS_LADDER=[1.15,1.35,1.55,1.75,1.95];
+const KCS_AWAY=1.15,KCSC_LADDER=[1.15,1.35,1.55,1.75,1.95];
 function kcsPmf(lam,k){
   let fact=1;
   for(let i=2;i<=k;i++) fact*=i;
@@ -37,7 +37,7 @@ function analyzeKellyCorrectScore(lamHome=1.55,lamAway=KCS_AWAY){
     chosen[r[0]]=kcsLine(r[0],lamHome,lamAway);});
   return {lamHome,lamAway,chosen,
     top5Prob:KCS_LINES.reduce((s,r)=>s+chosen[r[0]].prob,0),
-    ladder:KCS_LADDER.map((x)=>{
+    ladder:KCSC_LADDER.map((x)=>{
       const row={lamHome:x};
       KCS_LINES.forEach((r)=>{
         row[r[0]]=kcsLine(r[0],x,lamAway);});

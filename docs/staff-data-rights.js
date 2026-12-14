@@ -7,37 +7,37 @@
    supuesta, descuento supuesto 10 % supuesto, plazo
    supuesto 7 anos supuestos. Identico a
    crossover/staff_data_rights.py. */
-const SDR_GROSS=0.75,SDR_OPT_IN=0.60,SDR_GROWTH=0.08;
-const SDR_SHARE=0.11,SDR_DISCOUNT=0.10,SDR_YEARS=7;
-const SDR_LADDER=[1,2,4,6,8,10];
-function sdrSharePv(share,years,gross=SDR_GROSS,
+const STDR_GROSS=0.75,SDR_OPT_IN=0.60,STDR_GROWTH=0.08;
+const STDR_SHARE=0.11,STDR_DISCOUNT=0.10,STDR_YEARS=7;
+const STDR_LADDER=[1,2,4,6,8,10];
+function stdrSharePv(share,years,gross=STDR_GROSS,
                     optIn=SDR_OPT_IN){
   if(!(share>0)||!Number.isInteger(years)||years<1
      ||!(optIn>0&&optIn<=1))
     throw new Error("supuestos positivos, anos enteros");
   let pv=0;
   for(let t=1;t<=years;t++)
-    pv+=gross*optIn*Math.pow(1+SDR_GROWTH,t-1)*share
-      /Math.pow(1+SDR_DISCOUNT,t);
+    pv+=gross*optIn*Math.pow(1+STDR_GROWTH,t-1)*share
+      /Math.pow(1+STDR_DISCOUNT,t);
   return pv;}
 function analyzeStaffDataRights(upfront=0.30){
   if(!(upfront>0))
     throw new Error("licencia supuesta positiva");
-  const pv=sdrSharePv(SDR_SHARE,SDR_YEARS);
-  const pvGross=sdrSharePv(1,SDR_YEARS);
-  const pvFirst1=sdrSharePv(SDR_SHARE,1);
-  const pvNoOptIn=sdrSharePv(SDR_SHARE,SDR_YEARS,
-                             SDR_GROSS,1);
+  const pv=stdrSharePv(STDR_SHARE,STDR_YEARS);
+  const pvGross=stdrSharePv(1,STDR_YEARS);
+  const pvFirst1=stdrSharePv(STDR_SHARE,1);
+  const pvNoOptIn=stdrSharePv(STDR_SHARE,STDR_YEARS,
+                             STDR_GROSS,1);
   return {upfront,pvShare:pv,gap:pv-upfront,
     breakevenShare:upfront/pvGross,
-    breakevenGrossYear1:SDR_GROSS*upfront/pv,
+    breakevenGrossYear1:STDR_GROSS*upfront/pv,
     breakevenOptIn:SDR_OPT_IN*upfront/pv,
     pvNoOptInHaircut:pvNoOptIn,
     optInCost:pvNoOptIn-pv,
     tailShareAfterYear1:(pv-pvFirst1)/pv,
-    extension7To9:sdrSharePv(SDR_SHARE,9)-pv,
-    ladder:SDR_LADDER.map((y)=>({years:y,
-      pvShare:sdrSharePv(SDR_SHARE,y)}))};}
+    extension7To9:stdrSharePv(STDR_SHARE,9)-pv,
+    ladder:STDR_LADDER.map((y)=>({years:y,
+      pvShare:stdrSharePv(STDR_SHARE,y)}))};}
 if(typeof module!=="undefined"&&module.exports){
   module.exports={analyzeStaffDataRights};}
 if(typeof document!=="undefined"){

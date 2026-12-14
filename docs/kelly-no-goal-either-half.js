@@ -12,51 +12,51 @@
    supuesta con gol supuesto a 2,60 supuesta, gol
    supuesto en ambas supuestas a 1,86 supuesta.
    Identico a crossover/kelly_no_goal_either_half.py. */
-const KNG_TEAM=1.55,KNG_RIVAL=1.15,KNG_SHARE=0.45;
-const KNG_LINES=[["sin_gol_en_ninguna",15.4],
+const KNGE_TEAM=1.55,KNGE_RIVAL=1.15,KNGE_SHARE=0.45;
+const KNGE_LINES=[["sin_gol_en_ninguna",15.4],
   ["gol_en_alguna",1.073],["exactamente_una_con_gol",2.60],
   ["gol_en_ambas",1.86]];
-const KNG_LADDER=[0.35,0.40,0.45,0.50,0.55];
-function kngPoisson(lam,k){
+const KNGE_LADDER=[0.35,0.40,0.45,0.50,0.55];
+function kngePoisson(lam,k){
   let f=1; for(let i=2;i<=k;i++) f*=i;
   return Math.exp(-lam)*Math.pow(lam,k)/f;}
-function kngProbabilities(teamLambda,rivalLambda,share){
+function kngeProbabilities(teamLambda,rivalLambda,share){
   if(!(teamLambda>0)||!(rivalLambda>=0)
      ||!(share>0&&share<1))
     throw new Error("supuestos positivos, fraccion en (0,1)");
   const out={sin_gol_en_ninguna:0,gol_en_alguna:0,
     exactamente_una_con_gol:0,gol_en_ambas:0};
   for(let a=0;a<15;a++)for(let b=0;b<15;b++){
-    const p1=kngPoisson(teamLambda*share,a)
-      *kngPoisson(rivalLambda*share,b);
+    const p1=kngePoisson(teamLambda*share,a)
+      *kngePoisson(rivalLambda*share,b);
     for(let c=0;c<15;c++)for(let d=0;d<15;d++){
-      const p=p1*kngPoisson(teamLambda*(1-share),c)
-        *kngPoisson(rivalLambda*(1-share),d);
+      const p=p1*kngePoisson(teamLambda*(1-share),c)
+        *kngePoisson(rivalLambda*(1-share),d);
       const first=a+b>0,second=c+d>0;
       if(first||second) out.gol_en_alguna+=p;
       if(first&&second) out.gol_en_ambas+=p;
       if(first!==second) out.exactamente_una_con_gol+=p;
       if(!first&&!second) out.sin_gol_en_ninguna+=p;}}
   return out;}
-function kngLine(key,share){
-  const row=KNG_LINES.find((r)=>r[0]===key);
+function kngeLine(key,share){
+  const row=KNGE_LINES.find((r)=>r[0]===key);
   if(!row) throw new Error("linea supuesta no soportada");
-  const prob=kngProbabilities(KNG_TEAM,KNG_RIVAL,share)[key];
+  const prob=kngeProbabilities(KNGE_TEAM,KNGE_RIVAL,share)[key];
   const odds=row[1],b=odds-1;
   const ev=prob*b-(1-prob);
   return {key,odds,prob,evPerUnit:ev,
     kelly:Math.max(0,ev/b),breakevenOdds:1/prob};}
-function analyzeKellyNoGoalEitherHalf(share=KNG_SHARE){
+function analyzeKellyNoGoalEitherHalf(share=KNGE_SHARE){
   if(!(share>0&&share<1))
     throw new Error("fraccion supuesta en (0,1)");
   const chosen={};
-  KNG_LINES.forEach((r)=>{chosen[r[0]]=kngLine(r[0],share);});
-  return {teamLambda:KNG_TEAM,rivalLambda:KNG_RIVAL,
+  KNGE_LINES.forEach((r)=>{chosen[r[0]]=kngeLine(r[0],share);});
+  return {teamLambda:KNGE_TEAM,rivalLambda:KNGE_RIVAL,
     firstHalfShare:share,chosen,
-    all:kngProbabilities(KNG_TEAM,KNG_RIVAL,share),
-    ladder:KNG_LADDER.map((x)=>{
+    all:kngeProbabilities(KNGE_TEAM,KNGE_RIVAL,share),
+    ladder:KNGE_LADDER.map((x)=>{
       const row={firstHalfShare:x};
-      KNG_LINES.forEach((r)=>{row[r[0]]=kngLine(r[0],x);});
+      KNGE_LINES.forEach((r)=>{row[r[0]]=kngeLine(r[0],x);});
       return row;})};}
 if(typeof module!=="undefined"&&module.exports){
   module.exports={analyzeKellyNoGoalEitherHalf};}
@@ -74,7 +74,7 @@ if(typeof document!=="undefined"){
     $("val-knge-share").textContent="fraccion supuesta de "
       +"primer tiempo supuesto "+fmt(share*100,0)
       +" % supuesto";
-    $("out-knge-main").textContent=KNG_LINES.map((r)=>{
+    $("out-knge-main").textContent=KNGE_LINES.map((r)=>{
       const t=c[r[0]];
       return names[r[0]]+" a cuota supuesta "
         +fmt(t.odds,3)+" supuesta: "
@@ -83,7 +83,7 @@ if(typeof document!=="undefined"){
         +fmt(t.kelly*100,2)+" % supuesto";
       }).join(" · ");
     $("out-knge-breakeven").textContent="cuotas supuestas "
-      +"de equilibrio supuesto: "+KNG_LINES.map((r)=>
+      +"de equilibrio supuesto: "+KNGE_LINES.map((r)=>
       names[r[0]]+" "+fmt(c[r[0]].breakevenOdds,3)
       +" supuesta").join(" · ");
     $("out-knge-share").textContent="sin gol supuesto en "

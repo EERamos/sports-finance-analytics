@@ -5,33 +5,33 @@
    logo supuesto legible supuesto 66 % supuesto,
    atencion supuesta 78 % supuesta. Identico a
    crossover/centenary_match_sponsorship.py. */
-const CMS_FEE=0.21,CMS_IN_FRAME=0.40,CMS_LEGIBLE=0.66;
-const CMS_ATTENTION=0.78,CMS_BENCHMARK=25;
-const CMS_LADDER=[38,50,62,78,96];
-function cmsImplied(impressions){
+const CENMS_FEE=0.21,CENMS_IN_FRAME=0.40,CENMS_LEGIBLE=0.66;
+const CENMS_ATTENTION=0.78,CENMS_BENCHMARK=25;
+const CENMS_LADDER=[38,50,62,78,96];
+function cenmsImplied(impressions){
   if(!(impressions>0))
     throw new Error("supuestos positivos");
-  const visibility=CMS_IN_FRAME*CMS_LEGIBLE;
-  const attentive=impressions*visibility*CMS_ATTENTION;
+  const visibility=CENMS_IN_FRAME*CENMS_LEGIBLE;
+  const attentive=impressions*visibility*CENMS_ATTENTION;
   return {impressionsMillions:impressions,
     effectiveVisibility:visibility,
     attentiveMillions:attentive,
-    rawCpm:CMS_FEE*1000/impressions,
-    centenaryAttentiveCpm:CMS_FEE*1000/attentive};}
+    rawCpm:CENMS_FEE*1000/impressions,
+    centenaryAttentiveCpm:CENMS_FEE*1000/attentive};}
 function analyzeCentenaryMatchSponsorship(impressions=62){
   if(!(impressions>0))
     throw new Error("impresiones supuestas positivas");
-  const chosen=cmsImplied(impressions);
-  const requiredAttentive=CMS_FEE*1000/CMS_BENCHMARK;
+  const chosen=cenmsImplied(impressions);
+  const requiredAttentive=CENMS_FEE*1000/CENMS_BENCHMARK;
   const visBe=requiredAttentive
-    /(impressions*CMS_ATTENTION);
+    /(impressions*CENMS_ATTENTION);
   return {chosen,
     valueAtBenchmark:chosen.attentiveMillions
-      *CMS_BENCHMARK/1000,
+      *CENMS_BENCHMARK/1000,
     requiredRawMillions:requiredAttentive
-      /(chosen.effectiveVisibility*CMS_ATTENTION),
-    breakevenLegible:visBe/CMS_IN_FRAME,
-    ladder:CMS_LADDER.map(cmsImplied)};}
+      /(chosen.effectiveVisibility*CENMS_ATTENTION),
+    breakevenLegible:visBe/CENMS_IN_FRAME,
+    ladder:CENMS_LADDER.map(cenmsImplied)};}
 if(typeof module!=="undefined"&&module.exports){
   module.exports={analyzeCentenaryMatchSponsorship};}
 if(typeof document!=="undefined"){

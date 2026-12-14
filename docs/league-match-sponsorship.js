@@ -7,33 +7,33 @@
    de la tabla supuesta no entra supuesto en el CPM
    supuesto. Identico a
    crossover/league_match_sponsorship.py. */
-const LMS_FEE=0.18,LMS_IN_FRAME=0.38,LMS_LEGIBLE=0.66;
-const LMS_ATTENTION=0.74,LMS_BENCHMARK=25;
-const LMS_LADDER=[22,33,44,55,66];
-function lmsImplied(impressions){
+const LGMS_FEE=0.18,LGMS_IN_FRAME=0.38,LGMS_LEGIBLE=0.66;
+const LGMS_ATTENTION=0.74,LGMS_BENCHMARK=25;
+const LGMS_LADDER=[22,33,44,55,66];
+function lgmsImplied(impressions){
   if(!(impressions>0))
     throw new Error("supuestos positivos");
-  const visibility=LMS_IN_FRAME*LMS_LEGIBLE;
-  const attentive=impressions*visibility*LMS_ATTENTION;
+  const visibility=LGMS_IN_FRAME*LGMS_LEGIBLE;
+  const attentive=impressions*visibility*LGMS_ATTENTION;
   return {impressionsMillions:impressions,
     effectiveVisibility:visibility,
     attentiveMillions:attentive,
-    rawCpm:LMS_FEE*1000/impressions,
-    leagueMatchAttentiveCpm:LMS_FEE*1000/attentive};}
+    rawCpm:LGMS_FEE*1000/impressions,
+    leagueMatchAttentiveCpm:LGMS_FEE*1000/attentive};}
 function analyzeLeagueMatchSponsorship(impressions=44){
   if(!(impressions>0))
     throw new Error("impresiones supuestas positivas");
-  const chosen=lmsImplied(impressions);
-  const requiredAttentive=LMS_FEE*1000/LMS_BENCHMARK;
+  const chosen=lgmsImplied(impressions);
+  const requiredAttentive=LGMS_FEE*1000/LGMS_BENCHMARK;
   const visBe=requiredAttentive
-    /(impressions*LMS_ATTENTION);
+    /(impressions*LGMS_ATTENTION);
   return {chosen,
     valueAtBenchmark:chosen.attentiveMillions
-      *LMS_BENCHMARK/1000,
+      *LGMS_BENCHMARK/1000,
     requiredRawMillions:requiredAttentive
-      /(chosen.effectiveVisibility*LMS_ATTENTION),
-    breakevenLegible:visBe/LMS_IN_FRAME,
-    ladder:LMS_LADDER.map(lmsImplied)};}
+      /(chosen.effectiveVisibility*LGMS_ATTENTION),
+    breakevenLegible:visBe/LGMS_IN_FRAME,
+    ladder:LGMS_LADDER.map(lgmsImplied)};}
 if(typeof module!=="undefined"&&module.exports){
   module.exports={analyzeLeagueMatchSponsorship};}
 if(typeof document!=="undefined"){

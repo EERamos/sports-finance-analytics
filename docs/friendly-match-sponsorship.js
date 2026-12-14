@@ -6,33 +6,33 @@
    atencion supuesta 68 % supuesta; sin valor supuesto
    deportivo supuesto. Identico a
    crossover/friendly_match_sponsorship.py. */
-const FMS_FEE=0.12,FMS_IN_FRAME=0.34,FMS_LEGIBLE=0.62;
-const FMS_ATTENTION=0.68,FMS_BENCHMARK=25;
-const FMS_LADDER=[15,22.5,30,37.5,45];
-function fmsImplied(impressions){
+const FRMS_FEE=0.12,FRMS_IN_FRAME=0.34,FRMS_LEGIBLE=0.62;
+const FRMS_ATTENTION=0.68,FRMS_BENCHMARK=25;
+const FRMS_LADDER=[15,22.5,30,37.5,45];
+function frmsImplied(impressions){
   if(!(impressions>0))
     throw new Error("supuestos positivos");
-  const visibility=FMS_IN_FRAME*FMS_LEGIBLE;
-  const attentive=impressions*visibility*FMS_ATTENTION;
+  const visibility=FRMS_IN_FRAME*FRMS_LEGIBLE;
+  const attentive=impressions*visibility*FRMS_ATTENTION;
   return {impressionsMillions:impressions,
     effectiveVisibility:visibility,
     attentiveMillions:attentive,
-    rawCpm:FMS_FEE*1000/impressions,
-    friendlyMatchAttentiveCpm:FMS_FEE*1000/attentive};}
+    rawCpm:FRMS_FEE*1000/impressions,
+    friendlyMatchAttentiveCpm:FRMS_FEE*1000/attentive};}
 function analyzeFriendlyMatchSponsorship(impressions=30){
   if(!(impressions>0))
     throw new Error("impresiones supuestas positivas");
-  const chosen=fmsImplied(impressions);
-  const requiredAttentive=FMS_FEE*1000/FMS_BENCHMARK;
+  const chosen=frmsImplied(impressions);
+  const requiredAttentive=FRMS_FEE*1000/FRMS_BENCHMARK;
   const visBe=requiredAttentive
-    /(impressions*FMS_ATTENTION);
+    /(impressions*FRMS_ATTENTION);
   return {chosen,
     valueAtBenchmark:chosen.attentiveMillions
-      *FMS_BENCHMARK/1000,
+      *FRMS_BENCHMARK/1000,
     requiredRawMillions:requiredAttentive
-      /(chosen.effectiveVisibility*FMS_ATTENTION),
-    breakevenLegible:visBe/FMS_IN_FRAME,
-    ladder:FMS_LADDER.map(fmsImplied)};}
+      /(chosen.effectiveVisibility*FRMS_ATTENTION),
+    breakevenLegible:visBe/FRMS_IN_FRAME,
+    ladder:FRMS_LADDER.map(frmsImplied)};}
 if(typeof module!=="undefined"&&module.exports){
   module.exports={analyzeFriendlyMatchSponsorship};}
 if(typeof document!=="undefined"){

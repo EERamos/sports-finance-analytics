@@ -9,37 +9,37 @@
    supuestos. Distinto del personal supuesto de
    logistica supuesta (ola 79). Identico a
    crossover/transport_staff_data_rights.py. */
-const TSDR_GROSS=0.46,TSDR_OPTIN=0.55,TSDR_GROWTH=0.04;
-const TSDR_SHARE=0.10,TSDR_DISCOUNT=0.10,TSDR_YEARS=6;
-const TSDR_LADDER=[1,2,3,6,8,10];
-function tsdrSharePv(share,years,gross=TSDR_GROSS,
-                    optIn=TSDR_OPTIN){
+const TRSDR_GROSS=0.46,TRSDR_OPTIN=0.55,TRSDR_GROWTH=0.04;
+const TRSDR_SHARE=0.10,TRSDR_DISCOUNT=0.10,TRSDR_YEARS=6;
+const TRSDR_LADDER=[1,2,3,6,8,10];
+function trsdrSharePv(share,years,gross=TRSDR_GROSS,
+                    optIn=TRSDR_OPTIN){
   if(!(share>0)||!Number.isInteger(years)||years<1
      ||!(optIn>0&&optIn<=1))
     throw new Error("supuestos positivos, anos enteros");
   let pv=0;
   for(let t=1;t<=years;t++)
-    pv+=gross*optIn*Math.pow(1+TSDR_GROWTH,t-1)*share
-      /Math.pow(1+TSDR_DISCOUNT,t);
+    pv+=gross*optIn*Math.pow(1+TRSDR_GROWTH,t-1)*share
+      /Math.pow(1+TRSDR_DISCOUNT,t);
   return pv;}
 function analyzeTransportStaffDataRights(upfront=0.12){
   if(!(upfront>0))
     throw new Error("licencia supuesta positiva");
-  const pv=tsdrSharePv(TSDR_SHARE,TSDR_YEARS);
-  const pvGross=tsdrSharePv(1,TSDR_YEARS);
-  const pvFirst1=tsdrSharePv(TSDR_SHARE,1);
-  const pvNoOptIn=tsdrSharePv(TSDR_SHARE,TSDR_YEARS,
-                               TSDR_GROSS,1);
+  const pv=trsdrSharePv(TRSDR_SHARE,TRSDR_YEARS);
+  const pvGross=trsdrSharePv(1,TRSDR_YEARS);
+  const pvFirst1=trsdrSharePv(TRSDR_SHARE,1);
+  const pvNoOptIn=trsdrSharePv(TRSDR_SHARE,TRSDR_YEARS,
+                               TRSDR_GROSS,1);
   return {upfront,pvShare:pv,gap:pv-upfront,
     breakevenShare:upfront/pvGross,
-    breakevenGrossYear1:TSDR_GROSS*upfront/pv,
-    breakevenOptIn:TSDR_OPTIN*upfront/pv,
+    breakevenGrossYear1:TRSDR_GROSS*upfront/pv,
+    breakevenOptIn:TRSDR_OPTIN*upfront/pv,
     pvNoOptInHaircut:pvNoOptIn,
     optInCost:pvNoOptIn-pv,
     tailShareAfterYear1:(pv-pvFirst1)/pv,
-    extension6To8:tsdrSharePv(TSDR_SHARE,8)-pv,
-    ladder:TSDR_LADDER.map((y)=>({years:y,
-      pvShare:tsdrSharePv(TSDR_SHARE,y)}))};}
+    extension6To8:trsdrSharePv(TRSDR_SHARE,8)-pv,
+    ladder:TRSDR_LADDER.map((y)=>({years:y,
+      pvShare:trsdrSharePv(TRSDR_SHARE,y)}))};}
 if(typeof module!=="undefined"&&module.exports){
   module.exports={analyzeTransportStaffDataRights};}
 if(typeof document!=="undefined"){

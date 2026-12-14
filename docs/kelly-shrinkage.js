@@ -4,10 +4,10 @@
    posterior p̃=(k+p0·s)/(n+s), stake plug-in f(p̂) vs
    shrinkage f(p̃) vs medio Kelly, crecimiento g evaluado en
    p̃. Idéntico a crossover/kelly_shrinkage.py. */
-function kellyFraction(p,odds){
+function ksKellyFraction(p,odds){
   if(odds<=1||p<=0||p>=1)throw new Error("cuota > 1 y p en (0,1)");
   const b=odds-1; return Math.max(0,(b*p-(1-p))/b);}
-function kellyGrowth(f,p,odds){
+function ksKellyGrowth(f,p,odds){
   if(f<=0)return 0; if(f>=1)return -Infinity;
   return p*Math.log(1+(odds-1)*f)+(1-p)*Math.log(1-f);}
 function analyzeKellyShrinkage(pHat=0.58,n=50,priorMean=0.5,
@@ -18,19 +18,19 @@ function analyzeKellyShrinkage(pHat=0.58,n=50,priorMean=0.5,
     b=(n-k)+(1-priorMean)*priorStrength;
   const pPost=a/(a+b);
   const sdPost=Math.sqrt(a*b/((a+b)*(a+b)*(a+b+1)));
-  const fPlugin=kellyFraction(pHat,odds);
-  const fShrink=kellyFraction(pPost,odds);
+  const fPlugin=ksKellyFraction(pHat,odds);
+  const fShrink=ksKellyFraction(pPost,odds);
   const fHalf=fPlugin/2;
   return {pHat,n,priorMean,priorStrength,odds,pPost,sdPost,
     shrinkWeightData:n/(n+priorStrength),fPlugin,fShrink,
     fHalfPlugin:fHalf,
-    gPluginAtPost:kellyGrowth(fPlugin,pPost,odds),
-    gShrinkAtPost:kellyGrowth(fShrink,pPost,odds),
-    gHalfAtPost:kellyGrowth(fHalf,pPost,odds),
-    gPluginAtHat:kellyGrowth(fPlugin,pHat,odds),
+    gPluginAtPost:ksKellyGrowth(fPlugin,pPost,odds),
+    gShrinkAtPost:ksKellyGrowth(fShrink,pPost,odds),
+    gHalfAtPost:ksKellyGrowth(fHalf,pPost,odds),
+    gPluginAtHat:ksKellyGrowth(fPlugin,pHat,odds),
     edgePost:pPost*odds-1};}
 if(typeof module!=="undefined"&&module.exports){
-  module.exports={analyzeKellyShrinkage,kellyFraction,kellyGrowth};}
+  module.exports={analyzeKellyShrinkage,kellyFraction:ksKellyFraction,kellyGrowth:ksKellyGrowth};}
 if(typeof document!=="undefined"){
   const $=(id)=>document.getElementById(id);
   const fmt=(x,d=1)=>x.toLocaleString("es-MX",
